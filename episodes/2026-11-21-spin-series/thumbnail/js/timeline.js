@@ -1,0 +1,10 @@
+const P = { c1: [122, 739 + DY, 0.52], c2: [300, 661 + DY, 0.54], c3: [531, 565 + DY, 1.02], c4: [783, 687 + DY, 0.52], c5: [957, 704 + DY, 0.52] };
+Object.entries(P).forEach(([id, [x, y, s]]) => { gsap.set(`#${id}w`, { x, y, scale: s, svgOrigin: "0 0" }); prep(id, { m: "flat" }); });
+face("c1", 0, { m: "o", brow: [-8, 8, -12], look: [16, -16], head: [-3, 0] }, 0.01);
+face("c2", 0, { m: "grin", brow: [-6, 6, -10], look: [14, -16], head: [4, 0] }, 0.01);
+face("c3", 0, { m: "frown", brow: [8, -14, -6], look: [24, -24], head: [4, 0] }, 0.01);
+face("c4", 0, { m: "frown", brow: [-12, 12, -4], look: [-12, -14], head: [-3, 0] }, 0.01);
+face("c5", 0, { m: "o", brow: [-8, 8, -12], look: [-14, -16], head: [3, 0] }, 0.01);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+tl.seek(0);

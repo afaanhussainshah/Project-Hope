@@ -1,0 +1,18 @@
+{"dur": 34.45, "vo": 33.72, "sfxVol": 0.5,
+"scenes": [["sA",0,5.9],["sB",5.9,11.7],["sC",11.7,15.2],["sD",15.2,19.0],["sE",19.0,22.5],["sF",22.5,26.2],["sG",26.2,30.4],["sQ",30.4,34.45]],
+"caps": [
+[0.0,3.9,"EVERYONE SAYS <b>WINNING AWAY</b> IS IMPOSSIBLE"],
+[3.9,5.9,"THE <b>NUMBERS</b> SAY THE OPPOSITE"],
+[5.9,8.4,"<b>2013–19:</b> HOME TEAMS"],
+[8.4,11.7,"WON <b>TWICE</b> AS MANY AS THEY LOST"],
+[11.7,15.2,"SINCE 2019: DOWN TO <b>ABOUT 1.5</b>"],
+[15.2,17.5,"LAST <b>TEST CHAMPIONSHIP</b> CYCLE"],
+[17.5,19.0,"BARELY <b>MORE THAN ONE</b>"],
+[19.0,21.3,"HOME TEAMS WON <b>11</b> SERIES"],
+[21.3,22.5,"AND LOST <b>10</b>"],
+[22.5,24.6,"FEWER <b>DRAWS</b>, FASTER <b>TESTS</b>"],
+[24.6,26.2,"MORE <b>RESULT PITCHES</b>"],
+[26.2,28.1,"VISITORS ARE <b>WINNING MORE</b>"],
+[28.1,30.4,"FORTRESS HOME IS <b>CRACKING</b>"],
+[30.4,34.45,"GREATEST <b>AWAY SERIES WIN</b> YOU'VE EVER SEEN?"]
+]}

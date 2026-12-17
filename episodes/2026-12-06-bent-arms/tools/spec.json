@@ -1,0 +1,209 @@
+{
+ "dur": 43.0,
+ "vo": 41.64,
+ "sfxVol": 0.5,
+ "scenes": [
+  [
+   "sA",
+   0,
+   5.9
+  ],
+  [
+   "sB",
+   5.9,
+   8.06
+  ],
+  [
+   "sL",
+   8.06,
+   17.34
+  ],
+  [
+   "sS",
+   17.34,
+   20.46
+  ],
+  [
+   "sO",
+   20.46,
+   22.7
+  ],
+  [
+   "sM",
+   22.7,
+   25.66
+  ],
+  [
+   "sF",
+   25.66,
+   27.18
+  ],
+  [
+   "sE",
+   27.18,
+   29.97
+  ],
+  [
+   "sZ",
+   29.97,
+   32.62
+  ],
+  [
+   "sR",
+   32.62,
+   35.5
+  ],
+  [
+   "sH",
+   35.5,
+   37.9
+  ],
+  [
+   "sQ",
+   37.9,
+   42.55
+  ],
+  [
+   "sX",
+   42.55,
+   43.0
+  ]
+ ],
+ "caps": [
+  [
+   0.0,
+   1.6,
+   "EVERYONE SAYS A <b>LEGAL</b> ACTION"
+  ],
+  [
+   1.6,
+   3.0,
+   "MEANS A <b>STRAIGHT</b> ARM"
+  ],
+  [
+   3.04,
+   3.8,
+   "<b>WRONG.</b>"
+  ],
+  [
+   3.84,
+   5.88,
+   "ALMOST EVERY BOWLER <b>BENDS</b> IT"
+  ],
+  [
+   5.92,
+   8.04,
+   "IN <b>2004</b> THE ICC FILMED"
+  ],
+  [
+   8.08,
+   10.6,
+   "THE WORLD'S BEST AT THE <b>CHAMPIONS TROPHY</b>"
+  ],
+  [
+   10.64,
+   12.28,
+   "MEASURED EVERY <b>ELBOW</b>"
+  ],
+  [
+   12.32,
+   13.8,
+   "<b>13</b> OF 23"
+  ],
+  [
+   13.84,
+   15.24,
+   "BENT PAST THE <b>LIMIT</b>"
+  ],
+  [
+   15.28,
+   17.32,
+   "ONLY <b>ONE</b> STAYED <b>STRAIGHT</b>"
+  ],
+  [
+   17.36,
+   19.0,
+   "RAMNARESH <b>SARWAN</b>"
+  ],
+  [
+   19.04,
+   20.46,
+   "PART-TIME <b>LEG SPINNER</b>"
+  ],
+  [
+   20.48,
+   22.68,
+   "SPINNERS WERE ALLOWED <b>5°</b>"
+  ],
+  [
+   22.72,
+   24.6,
+   "MURALITHARAN'S <b>DOOSRA</b>"
+  ],
+  [
+   24.64,
+   25.64,
+   "MEASURED <b>14°</b>"
+  ],
+  [
+   25.68,
+   27.16,
+   "SO THE SCIENTISTS <b>ASKED</b>"
+  ],
+  [
+   27.2,
+   28.6,
+   "WHY PUNISH A <b>BEND</b>"
+  ],
+  [
+   28.64,
+   29.96,
+   "THE EYE CAN'T EVEN <b>SEE</b>?"
+  ],
+  [
+   30.0,
+   31.8,
+   "ANYTHING UNDER <b>15°</b>"
+  ],
+  [
+   31.84,
+   32.6,
+   "IS <b>INVISIBLE</b>"
+  ],
+  [
+   32.64,
+   34.6,
+   "THE ICC MADE IT <b>15°</b>"
+  ],
+  [
+   34.64,
+   35.48,
+   "FOR <b>EVERYONE</b>"
+  ],
+  [
+   35.52,
+   36.84,
+   "SOUNDS LIKE A MYTH."
+  ],
+  [
+   36.88,
+   37.88,
+   "<b>IT HAPPENED.</b>"
+  ],
+  [
+   37.92,
+   39.32,
+   "MURALI: <b>LEGEND</b>"
+  ],
+  [
+   39.36,
+   40.44,
+   "OR <b>LOOPHOLE</b>?"
+  ],
+  [
+   40.48,
+   42.55,
+   "<b>1 OR 2</b>"
+  ]
+ ]
+}

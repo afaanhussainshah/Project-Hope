@@ -1,0 +1,19 @@
+{
+  "video": "renders/banned-field-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "One fielding position is illegal in cricket, and a diplomatic crisis is why. Tag the Ashes fan who needs this.\n#cricket #bodyline #ashes #cricketfacts #mythcheck"
+  },
+  "youtube": {
+    "title": "The Fielder Cricket Banned After Bodyline",
+    "description": "Why you cannot put three fielders behind square on the leg side: Bodyline, 1932-33.",
+    "tags": [
+      "cricket",
+      "bodyline",
+      "ashes",
+      "cricket facts"
+    ]
+  },
+  "pinned_comment": "Sources: MCC Laws of Cricket (leg-side fielder limit); Wisden and Cricinfo accounts of the 1932-33 Ashes. The limit of two behind square is usually dated to 1957. Should Bodyline be legal today?",
+  "publish_at": null
+}

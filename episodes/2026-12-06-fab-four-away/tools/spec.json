@@ -1,0 +1,159 @@
+{
+"dur": 38.9,
+"vo": 38.43,
+"sfxVol": 0.5,
+"scenes": [
+[
+"sA",
+0,
+5.92
+],
+[
+"sB",
+5.92,
+14.4
+],
+[
+"sC",
+14.4,
+16.7
+],
+[
+"sD",
+16.7,
+25.5
+],
+[
+"sE",
+25.5,
+32.3
+],
+[
+"sF",
+32.3,
+36.1
+],
+[
+"sQ",
+36.1,
+38.6
+],
+[
+"sX",
+38.6,
+38.9
+]
+],
+"caps": [
+[
+0.0,
+1.62,
+"RANK <b>KOHLI</b>, SMITH,"
+],
+[
+1.62,
+2.78,
+"ROOT, <b>WILLIAMSON</b>"
+],
+[
+2.78,
+4.2,
+"BY <b>AWAY</b> TESTS ONLY"
+],
+[
+4.2,
+5.92,
+"THE <b>ORDER CHANGES</b>"
+],
+[
+5.92,
+7.6,
+"<b>CAREER</b> AVERAGES FIRST"
+],
+[
+7.6,
+9.28,
+"SMITH <b>55</b>"
+],
+[
+9.28,
+11.04,
+"WILLIAMSON <b>54</b>"
+],
+[
+11.04,
+12.4,
+"ROOT <b>50</b>"
+],
+[
+12.4,
+14.4,
+"KOHLI <b>47</b>"
+],
+[
+14.4,
+16.7,
+"NOW REMOVE EVERY <b>HOME</b> TEST"
+],
+[
+16.7,
+19.5,
+"SMITH BARELY MOVES: <b>53</b>"
+],
+[
+19.5,
+21.9,
+"ROOT HOLDS: <b>46.5</b>"
+],
+[
+21.9,
+23.3,
+"AND CLIMBS TO <b>SECOND</b>"
+],
+[
+23.3,
+25.5,
+"KOHLI <b>41.5</b>"
+],
+[
+25.5,
+26.7,
+"AND <b>WILLIAMSON</b>?"
+],
+[
+26.7,
+28.3,
+"<b>66</b> AT HOME"
+],
+[
+28.3,
+29.95,
+"<b>41</b> AWAY"
+],
+[
+29.95,
+31.25,
+"FROM <b>SECOND</b>"
+],
+[
+31.25,
+32.3,
+"TO <b>LAST</b>"
+],
+[
+32.3,
+33.8,
+"<b>HOME</b> RUNS COUNT"
+],
+[
+33.8,
+36.1,
+"BUT THE <b>HARDEST</b> RUNS ARE MADE <b>AWAY</b>"
+],
+[
+36.1,
+38.6,
+"WHO'S THE BEST <b>TRAVELLER</b> OF THE FOUR?"
+]
+]
+}

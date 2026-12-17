@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>God's Toolkit cover</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Anton";src:url("../assets/fonts/Anton-Regular.ttf") format("truetype");}
+@font-face{font-family:"Special Elite";src:url("../assets/fonts/SpecialElite-Regular.ttf") format("truetype");}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#A9C8D8}
+.cut{filter:drop-shadow(9px 11px 0 rgba(0,0,0,.3))}
+</style></head><body><div id="stage"></div>
+<script src="../js/lib.js"></script>
+<script src="../js/props.js"></script>
+<script>
+const PAT={cap:"#174D3A",band:"#0F3B2C",shirt:C.paper,hair:"#3A2616"};
+const halo=`<g class="halo cut"><ellipse cx="0" cy="-318" rx="120" ry="28" fill="none" stroke="${C.gold}" stroke-width="22"/></g>`;
+const clasped=`<g class="cut"><path d="M-185 300 Q-205 395 -40 402" stroke="#E7DFC9" stroke-width="82" fill="none" stroke-linecap="round"/><path d="M185 300 Q205 395 40 402" stroke="#E7DFC9" stroke-width="82" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="398" rx="84" ry="54" fill="#E9B990"/><path d="M-34 372V424M0 366V428M34 372V424" stroke="#D69E73" stroke-width="6" stroke-linecap="round"/></g>`;
+const card=(x,y,w,h,fill)=>`<g class="cut"><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}"/></g>`;
+const inner=heavenBg()
+ + at(540,1190,1.3,guy("pat",{...PAT,m:"smile",extra:halo,fg:clasped}))
+ + card(70,300,940,180,C.paper) + tape(450,284,180) + tx(540,440,150,"GOD HAS A",C.ink)
+ + card(40,500,1000,200,C.stamp) + tx(540,652,140,"CRIMINAL RECORD",C.paper)
+ + `<g transform="translate(850 1500) rotate(-8)"><g class="cut"><rect x="-190" y="-48" width="380" height="96" fill="${C.paper}"/></g>${tw(0,20,44,"PAT: &ldquo;IT WAS GOD&rdquo;",C.ink)}</g>`
+ + `<g transform="translate(230 1560) rotate(-4)"><g class="cut"><rect x="-210" y="-48" width="420" height="96" fill="${C.gold}"/></g>${tx(0,28,74,"6 EXHIBITS",C.ink)}</g>`;
+document.getElementById("stage").innerHTML=`<svg viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg">${inner}</svg>`;
+// side-eye, worried brows, sweat
+document.querySelectorAll("#pat .pupil").forEach(p=>p.setAttribute("transform","translate(26 4)"));
+document.querySelector("#pat .browL").setAttribute("transform","rotate(-10 -62 -53)");
+document.querySelector("#pat .browR").setAttribute("transform","rotate(10 62 -53)");
+document.querySelectorAll("#pat .lid,#pat .lidB").forEach(l=>l.setAttribute("display","none"));
+document.querySelectorAll("#pat .m").forEach(m=>m.setAttribute("opacity",0));
+document.querySelector("#pat .m-wobble").setAttribute("opacity",1);
+document.querySelectorAll("#pat .sw").forEach(s=>s.setAttribute("opacity",1));
+</script></body></html>

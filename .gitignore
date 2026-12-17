@@ -1,0 +1,15 @@
+# HyperFrames caches and Studio state (rebuilt on check/preview)
+.hyperframes/
+node_modules/
+# Big binaries: renders and raw takes live on disk, not in git
+1080/
+4k/
+**/renders/*.mp4
+**/renders/*.mov
+**/renders/*.zip
+*.mp4
+*.mov
+assets/vo-takes/
+_trash/
+inbox/
+desktop.ini

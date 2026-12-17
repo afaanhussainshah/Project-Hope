@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #C9B48A; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .cam, .cam > svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      /* papercut depth: every cut layer casts a real contact shadow + a soft lift shadow. No light sources. */
+      .cut { filter: drop-shadow(0 2px 1px rgba(25,15,5,.38)) drop-shadow(6px 12px 9px rgba(25,15,5,.3)); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 6;
+        filter: drop-shadow(-10px 0 12px rgba(25,15,5,.35)) drop-shadow(10px 0 12px rgba(25,15,5,.35)); }
+      /* flat paper fibre texture over everything (multiply, no light direction) */
+      #tex { position: absolute; inset: 0; z-index: 7; opacity: .22; mix-blend-mode: multiply; pointer-events: none;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='420'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='9'/><feColorMatrix values='0 0 0 0 .42  0 0 0 0 .36  0 0 0 0 .28  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+      #fibre { position: absolute; inset: 0; z-index: 7; opacity: .16; mix-blend-mode: multiply; pointer-events: none;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='600'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='.012 .2' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 .4  0 0 0 0 .33  0 0 0 0 .25  0 0 0 1.4 -.45'/></filter><rect width='100%' height='100%' filter='url(%23f)'/></svg>"); }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1520px; height: 230px; z-index: 10; text-align: center; }
+      .cap span { display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #f6f1e4; color: #1b1b1b; font-size: 84px; line-height: 1.12; letter-spacing: 1px; text-transform: uppercase;
+        clip-path: polygon(0 4%, 3% 0, 22% 3%, 41% 0, 63% 2%, 82% 0, 100% 3%, 99% 52%, 100% 97%, 78% 100%, 57% 97%, 36% 100%, 17% 97%, 0 100%, 1% 48%);
+        filter: drop-shadow(0 2px 1.5px rgba(20,12,4,.35)); }
+      .capw { filter: drop-shadow(6px 14px 10px rgba(20,12,4,.4)); display: inline-block; }
+      .cap b { font-weight: 400; color: #940e18; }
+      .cap i { font-style: normal; background: #e3b23c; padding: 0 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="39.6" data-width="1080" data-height="1920">
+      <div id="sA" class="clip scene" data-start="0" data-duration="3.26" data-track-index="0"><div class="cam"></div></div>
+      <div id="sB" class="clip scene" data-start="3.26" data-duration="5.1" data-track-index="0"><div class="cam"></div></div>
+      <div id="sC" class="clip scene" data-start="8.36" data-duration="2.44" data-track-index="0"><div class="cam"></div></div>
+      <div id="sD" class="clip scene" data-start="10.8" data-duration="2.37" data-track-index="0"><div class="cam"></div></div>
+      <div id="sE" class="clip scene" data-start="13.17" data-duration="3.51" data-track-index="0"><div class="cam"></div></div>
+      <div id="sF" class="clip scene" data-start="16.68" data-duration="3.94" data-track-index="0"><div class="cam"></div></div>
+      <div id="sG" class="clip scene" data-start="20.62" data-duration="2.41" data-track-index="0"><div class="cam"></div></div>
+      <div id="sH" class="clip scene" data-start="23.03" data-duration="2.88" data-track-index="0"><div class="cam"></div></div>
+      <div id="sI" class="clip scene" data-start="25.91" data-duration="2.73" data-track-index="0"><div class="cam"></div></div>
+      <div id="sJ" class="clip scene" data-start="28.64" data-duration="1.79" data-track-index="0"><div class="cam"></div></div>
+      <div id="sK" class="clip scene" data-start="30.43" data-duration="2.63" data-track-index="0"><div class="cam"></div></div>
+      <div id="sL" class="clip scene" data-start="33.06" data-duration="2.29" data-track-index="0"><div class="cam"></div></div>
+      <div id="sL2" class="clip scene" data-start="35.35" data-duration="2.05" data-track-index="0"><div class="cam"></div></div>
+      <div id="sM" class="clip scene" data-start="37.4" data-duration="2.2" data-track-index="0"><div class="cam"></div></div>
+
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="39.08" data-volume="1" data-track-index="3"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="39.6" data-volume="0.35" data-track-index="2"></audio>
+
+      <div id="wipe"></div>
+      <div id="tex"></div>
+      <div id="fibre"></div>
+
+      <div id="cap01" class="clip cap" data-start="0.05" data-duration="1.8" data-track-index="1"><div class="capw"><span><b>22</b> runs.</span></div></div>
+      <div id="cap02" class="clip cap" data-start="1.9" data-duration="1.3" data-track-index="1"><div class="capw"><span><i>One</i> ball.</span></div></div>
+      <div id="cap03" class="clip cap" data-start="3.26" data-duration="1.45" data-track-index="1"><div class="capw"><span>What the <i>scoreboard</i> asked</span></div></div>
+      <div id="cap04" class="clip cap" data-start="4.73" data-duration="1.3" data-track-index="1"><div class="capw"><span>Of <b>South Africa</b></span></div></div>
+      <div id="cap05" class="clip cap" data-start="6.11" data-duration="2.15" data-track-index="1"><div class="capw"><span>In a <b>World Cup</b> semi-final</span></div></div>
+      <div id="cap06" class="clip cap" data-start="8.36" data-duration="2.4" data-track-index="1"><div class="capw"><span><i>Sydney</i>, 1992.</span></div></div>
+      <div id="cap07" class="clip cap" data-start="10.8" data-duration="2.3" data-track-index="1"><div class="capw"><span>Their <b>first</b> World Cup ever.</span></div></div>
+      <div id="cap08" class="clip cap" data-start="13.17" data-duration="2.25" data-track-index="1"><div class="capw"><span><b>22</b> off <b>13</b>...</span></div></div>
+      <div id="cap09" class="clip cap" data-start="15.48" data-duration="1.15" data-track-index="1"><div class="capw"><span>Then <i>rain.</i></span></div></div>
+      <div id="cap10" class="clip cap" data-start="16.68" data-duration="0.78" data-track-index="1"><div class="capw"><span>The <i>rule?</i></span></div></div>
+      <div id="cap11" class="clip cap" data-start="17.47" data-duration="1.03" data-track-index="1"><div class="capw"><span>Delete England's</span></div></div>
+      <div id="cap12" class="clip cap" data-start="18.5" data-duration="2.05" data-track-index="1"><div class="capw"><span>Two <b>quietest</b> overs</span></div></div>
+      <div id="cap13" class="clip cap" data-start="20.62" data-duration="2.35" data-track-index="1"><div class="capw"><span>But one was a <b>maiden.</b></span></div></div>
+      <div id="cap14" class="clip cap" data-start="23.03" data-duration="1.22" data-track-index="1"><div class="capw"><span>Two overs <b>gone</b>,</span></div></div>
+      <div id="cap15" class="clip cap" data-start="24.28" data-duration="1.6" data-track-index="1"><div class="capw"><span><i>One</i> run taken off.</span></div></div>
+      <div id="cap16" class="clip cap" data-start="25.91" data-duration="2.68" data-track-index="1"><div class="capw"><span><b>13</b> balls became <b>1</b>.</span></div></div>
+      <div id="cap17" class="clip cap" data-start="28.64" data-duration="1.75" data-track-index="1"><div class="capw"><span>The crowd <b>jeered.</b></span></div></div>
+      <div id="cap18" class="clip cap" data-start="30.43" data-duration="2.6" data-track-index="1"><div class="capw"><span><b>South Africa</b> walked a lap of honour</span></div></div>
+      <div id="cap19" class="clip cap" data-start="33.06" data-duration="1.24" data-track-index="1"><div class="capw"><span>Two <i>statisticians</i></span></div></div>
+      <div id="cap20" class="clip cap" data-start="34.3" data-duration="1.1" data-track-index="1"><div class="capw"><span>Watched that <b>farce</b></span></div></div>
+      <div id="cap21" class="clip cap" data-start="35.4" data-duration="1.95" data-track-index="1"><div class="capw"><span>And built <b>Duckworth-Lewis</b></span></div></div>
+      <div id="cap22" class="clip cap" data-start="37.4" data-duration="2.2" data-track-index="1"><div class="capw"><span>All because of <b>one ball.</b></span></div></div>
+    </div>
+
+    <script>
+      // ---------- deterministic helpers ----------
+      let seed = 7;
+      const reseed = (n) => (seed = n);
+      const rnd = () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+      const C = { paper: "#F6F1E4", ink: "#1B1B1B", gold: "#E3B23C", red: "#B3261E", stamp: "#C1121F", ind: "#2F6FD6", indD: "#1E4FA6", saff: "#F28C28", pak: "#1F8A4C", pakD: "#15663A" };
+      const SK = ["#C98E62", "#B07A50", "#D9A57A", "#8E5B3A"];
+      const svg = (inner, bg) => `<svg viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg"><rect width="1080" height="1920" fill="${bg}"/>${inner}</svg>`;
+      const put = (id, html) => (document.querySelector("#" + id + " .cam").innerHTML = html);
+      const tx = (x, y, s, str, fill, anc = "middle", ex = "") => `<text x="${x}" y="${y}" font-family="Anton" font-size="${s}" fill="${fill}" text-anchor="${anc}" ${ex}>${str}</text>`;
+      function torn(x, y, w, h, j = 10, step = 40) {
+        const p = [];
+        for (let i = 0; i <= w; i += step) p.push([x + Math.min(i, w), y + (rnd() - 0.5) * j]);
+        for (let i = step; i <= h; i += step) p.push([x + w + (rnd() - 0.5) * j, y + Math.min(i, h)]);
+        for (let i = w - step; i >= 0; i -= step) p.push([x + Math.max(i, 0), y + h + (rnd() - 0.5) * j]);
+        for (let i = h - step; i > 0; i -= step) p.push([x + (rnd() - 0.5) * j, y + i]);
+        return p.map((q) => q[0].toFixed(1) + "," + q[1].toFixed(1)).join(" ");
+      }
+      const sheet = (x, y, w, h, fill, j = 10) => `<polygon points="${torn(x, y, w, h, j)}" fill="${fill}"/>`;
+      const tag = (id, x, y, w, h, bg, str, fg, fs, rot = 0) => `<g id="${id}" class="cut"><g transform="rotate(${rot} ${x + w / 2} ${y + h / 2})">${sheet(x, y, w, h, bg, 8)}${tx(x + w / 2, y + h * 0.5 + fs * 0.36, fs, str, fg)}</g></g>`;
+      // ---------- paper puppet: feet at (0,0), ~670 tall at s=1 ----------
+      const KITS = { ind: { j: C.ind, t: C.indD, tr: C.saff, cap: C.indD }, pak: { j: C.pak, t: C.pakD, tr: "#CDEFD5", cap: C.pakD }, staff: { j: "#2B3550", t: "#1F2740", tr: C.gold, cap: null } };
+      function kid(id, x, y, s, o = {}) {
+        const k = KITS[o.kit || "ind"], sk = o.skin || SK[0], sk2 = o.sk2 || "#9E6A44", hair = o.hair || "#22160F", m = o.m || "smile", pad = o.pads;
+        const mo = (n, h) => `<g class="m m-${n}" opacity="${n === m ? 1 : 0}">${h}</g>`;
+        const leg = (cls, x0) => `<g class="${cls}"><rect x="${x0}" y="-255" width="44" height="225" rx="18" fill="${pad ? "#F3EEDF" : k.t}"/>${pad ? `<path d="M${x0 + 6} -205h32M${x0 + 6} -160h32M${x0 + 6} -115h32" stroke="#D2C8AE" stroke-width="5"/>` : ""}<ellipse cx="${x0 + 26}" cy="-22" rx="36" ry="20" fill="#F4F1EA"/></g>`;
+        const bat = o.bat ? `<g class="bat"><rect x="86" y="-275" width="16" height="70" fill="#5B3A1E"/><rect x="74" y="-212" width="40" height="190" rx="8" fill="#E9CF95"/><rect x="74" y="-212" width="12" height="190" rx="6" fill="#F8E7BE"/></g>` : "";
+        const arm = (cls, x0, extra = "") => `<g class="${cls}"><rect x="${x0}" y="-455" width="38" height="125" rx="17" fill="${k.j}"/><rect x="${x0 + 4}" y="-345" width="30" height="88" rx="14" fill="${sk}"/><circle cx="${x0 + 19}" cy="-255" r="23" fill="${sk}"/>${extra}</g>`;
+        let top = "";
+        if (o.helmet) top = `<path d="M-94 -560 Q-94 -668 0 -668 Q94 -668 94 -560Z" fill="#1C2547"/><path d="M-100 -566 H104" stroke="#11162E" stroke-width="12"/><path d="M-62 -540 H62 M-62 -512 H62 M-30 -548 V-488 M0 -548 V-488 M30 -548 V-488" stroke="#C9CED8" stroke-width="5" fill="none"/><path d="M-60 -650 Q-30 -664 10 -662" stroke="#5C6CA8" stroke-width="10" fill="none" stroke-linecap="round"/>`;
+        else if (k.cap) top = `<path d="M-86 -575 Q-86 -662 0 -662 Q86 -662 86 -575Z" fill="${k.cap}"/><path d="M0 -584 Q70 -600 132 -578 Q70 -566 0 -572Z" fill="${k.cap}"/><path d="M-60 -640 Q-30 -656 6 -654" stroke="#fff" stroke-opacity=".3" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+        else top = `<path d="M-86 -568 Q-82 -654 0 -656 Q82 -654 86 -568 Q62 -616 0 -612 Q-62 -616 -86 -568Z" fill="${hair}"/>`;
+        return `<g id="${id}"><g transform="translate(${x} ${y}) scale(${s * (o.f || 1)} ${s})">${shadow(0, -4, 150, 28, 0.9)}<g class="bob"><g class="cut">
+${leg("legL", -50)}${leg("legR", 6)}${arm("armL", -116)}
+<path d="M-82 -465 Q-92 -300 -72 -240 L72 -240 Q92 -300 82 -465 Q0 -492 -82 -465Z" fill="${k.j}"/>
+<path d="M-30 -478 L0 -440 L30 -478" stroke="${k.tr}" stroke-width="10" fill="none"/><rect x="-78" y="-262" width="156" height="14" fill="${k.tr}"/>
+<path d="M0 -485 Q82 -472 82 -465 Q92 -300 72 -240 L0 -240Z" fill="#000" opacity=".14"/><path d="M-80 -460 Q-90 -330 -76 -260" stroke="#fff" stroke-opacity=".28" stroke-width="7" fill="none"/>
+${o.lanyard ? `<path d="M-30 -478 L-6 -380 M30 -478 L6 -380" stroke="${C.gold}" stroke-width="6"/><rect x="-26" y="-385" width="52" height="64" rx="6" fill="${C.paper}"/>` : ""}
+<rect x="-22" y="-500" width="44" height="40" fill="${sk2}"/>
+<g class="head"><ellipse cx="-82" cy="-556" rx="15" ry="24" fill="${sk2}"/><ellipse cx="82" cy="-556" rx="15" ry="24" fill="${sk2}"/>
+<circle cx="0" cy="-560" r="84" fill="${sk}"/><path d="M8 -643 A84 84 0 0 1 8 -477 Q62 -560 8 -643Z" fill="#000" opacity=".13"/>
+<circle cx="-48" cy="-528" r="14" fill="#E0605A" opacity=".22"/><circle cx="48" cy="-528" r="14" fill="#E0605A" opacity=".22"/>
+<g class="eye"><circle cx="-30" cy="-560" r="17" fill="#fff"/><circle class="pupil" cx="-30" cy="-560" r="8" fill="${C.ink}"/></g>
+<g class="eye"><circle cx="30" cy="-560" r="17" fill="#fff"/><circle class="pupil" cx="30" cy="-560" r="8" fill="${C.ink}"/></g>
+<rect class="browL" x="-50" y="-594" width="38" height="9" rx="4" fill="${hair}"/><rect class="browR" x="12" y="-594" width="38" height="9" rx="4" fill="${hair}"/>
+${mo("smile", '<path d="M-28 -522 Q0 -494 28 -522" stroke="#5E1E16" stroke-width="7" fill="none" stroke-linecap="round"/>')}
+${mo("shout", '<path d="M-30 -530 Q0 -468 30 -530Z" fill="#4A1410"/>')}
+${mo("o", '<ellipse cx="0" cy="-514" rx="13" ry="17" fill="#4A1410"/>')}
+${mo("flat", '<rect x="-20" y="-518" width="40" height="7" rx="3" fill="#5E1E16"/>')}
+${mo("frown", '<path d="M-24 -506 Q0 -526 24 -506" stroke="#5E1E16" stroke-width="7" fill="none" stroke-linecap="round"/>')}
+${top}</g>
+${arm("armR", 78, bat)}${o.extra || ""}</g></g></g></g>`;
+      }
+      // head-and-shoulders fan for crowd close-ups
+      function fan(x, y, s, c, o = {}) {
+        const sk = SK[Math.floor(rnd() * 4)];
+        return `<g class="${o.cls || "fan"}"><g transform="translate(${x} ${y}) scale(${s})"><g class="cut">${o.up ? `<g class="fArm"><rect x="-120" y="-250" width="30" height="190" rx="14" fill="${c}" transform="rotate(-16 -105 -60)"/><circle cx="-150" cy="-245" r="24" fill="${sk}"/><rect x="90" y="-250" width="30" height="190" rx="14" fill="${c}" transform="rotate(16 105 -60)"/><circle cx="150" cy="-245" r="24" fill="${sk}"/></g>` : ""}<path d="M-120 140 Q-120 0 0 -10 Q120 0 120 140Z" fill="${c}"/><path d="M0 -10 Q120 0 120 140 L0 140Z" fill="#000" opacity=".15"/><circle cy="-80" r="66" fill="${sk}"/><path d="M-66 -96 Q-60 -150 0 -152 Q60 -150 66 -96 Q40 -126 0 -122 Q-40 -126 -66 -96Z" fill="#22160F"/><circle cx="-24" cy="-86" r="8" fill="${C.ink}"/><circle cx="24" cy="-86" r="8" fill="${C.ink}"/><path d="M-22 -50 Q0 ${o.angry ? -66 : -6} 22 -50Z" fill="#4A1410"/>${o.angry ? '<path d="M-40 -110 L-10 -100 M40 -110 L10 -100" stroke="#22160F" stroke-width="8" stroke-linecap="round"/>' : ""}</g></g></g>`;
+      }
+
+      // ---------- papercut kit: flat card stock, torn edges, tape, contact shadows. No glows, no light. ----------
+      const shadow = (cx, cy, rx, ry, op = 1) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="#1B1208" opacity="${(0.22 * op).toFixed(2)}"/>`;
+      Object.assign(C, { sa: "#2E9E6A", saD: "#1C6E48", saG: "#F2C230", eng: "#2D5DA8", engD: "#1E3F7A", kraft: "#C9B48A", board: "#1F4D36", wall: "#D9C7A3" });
+      KITS.sa = { j: C.sa, t: C.saD, tr: C.saG, cap: C.saD };
+      KITS.stat = { j: "#7A5C3E", t: "#3B3346", tr: "#E9CF95", cap: null };
+      const cut = (id, inner, ex = "") => `<g ${id ? `id="${id}"` : ""} class="cut" ${ex}>${inner}</g>`;
+      const tape = (x, y, w = 130, rot = -6) => `<polygon transform="rotate(${rot} ${x} ${y})" points="${x - w / 2},${y - 20} ${x + w / 2},${y - 20} ${x + w / 2 - 7},${y - 10} ${x + w / 2},${y} ${x + w / 2 - 7},${y + 10} ${x + w / 2},${y + 20} ${x - w / 2},${y + 20} ${x - w / 2 + 7},${y + 10} ${x - w / 2},${y} ${x - w / 2 + 7},${y - 10}" fill="#EFE3B8" opacity=".9"/>`;
+      const card = (id, x, y, w, h, str, fs, bg = C.paper, fg = C.ink, rot = 0, tp = true) => `<g id="${id}">${cut("", `<g transform="rotate(${rot} ${x + w / 2} ${y + h / 2})">${sheet(x, y, w, h, bg, 7)}${tx(x + w / 2, y + h / 2 + fs * 0.36, fs, str, fg)}</g>`)}${tp ? tape(x + w / 2, y + 2, Math.min(150, w * 0.5), rot - 5) : ""}</g>`;
+      const sky = (c) => `<rect width="1080" height="1920" fill="${c}"/>`;
+      const ground = () => cut("", sheet(-40, 1180, 1160, 800, "#3D4A5C", 14)) + cut("", sheet(-40, 1330, 1160, 700, "#4E8A3A", 12)) + cut("", sheet(-40, 1480, 1160, 600, "#5E9C47", 12));
+      const posts = () => `<rect x="300" y="1360" width="26" height="600" fill="#2A2A30"/><rect x="754" y="1360" width="26" height="600" fill="#2A2A30"/>`;
+      // the scoreboard: a green card with taped-on number cards
+      function sb(p, runs, balls, o = {}) {
+        return cut(p, sheet(150, 250, 780, 1110, C.board, 9) +
+          `<rect x="186" y="286" width="708" height="1038" fill="none" stroke="${C.paper}" stroke-width="7" stroke-dasharray="2 16" stroke-linecap="round" opacity=".7"/>` +
+          tx(540, 395, 60, "SOUTH AFRICA NEED", C.saG, "middle", 'letter-spacing="4"') + tx(540, 500, 50, "RUNS", C.paper, "middle", 'letter-spacing="12"') +
+          tx(540, 1020, 50, "BALLS", C.paper, "middle", 'letter-spacing="12"')) +
+          card(p + "r", 260, 535, 560, 400, runs, 330) +
+          (o.under ? card(p + "u", 370, 1052, 340, 250, o.under, 210, C.paper, C.stamp, 0, false) : "") +
+          card(p + "b", 370, 1052, 340, 250, balls, 210);
+      }
+      const ring = (id, cx, cy, rx, ry) => `<g id="${id}">${cut("", `<path d="M${cx - rx} ${cy} A${rx} ${ry} 0 1 1 ${cx + rx * 0.9} ${cy + ry * 0.4} M${cx + rx * 0.9} ${cy + ry * 0.4} Q${cx + rx * 0.7} ${cy + ry * 0.9} ${cx - rx * 0.2} ${cy + ry}" fill="none" stroke="${C.stamp}" stroke-width="20" stroke-linecap="round"/>`)}</g>`;
+      function cloud(x, y, s, c) {
+        return `<g transform="translate(${x} ${y}) scale(${s})"><circle cx="0" cy="0" r="120" fill="${c}"/><circle cx="140" cy="-50" r="150" fill="${c}"/><circle cx="290" cy="0" r="115" fill="${c}"/><rect x="0" y="0" width="290" height="115" fill="${c}"/></g>`;
+      }
+      function rain(cls, n) {
+        let s = "";
+        for (let i = 0; i < n; i++) { const x = (rnd() * 1100 - 10).toFixed(0), y = (rnd() * 2000 - 300).toFixed(0); s += `<path class="${cls}" d="M${x} ${y} Q${x - 11} ${+y + 40} ${x} ${+y + 58} Q${+x + 11} ${+y + 40} ${x} ${y}Z" fill="#4F6A8C"/>`; }
+        return `<g class="cut">${s}</g>`;
+      }
+      const glasses = `<g><circle cx="-30" cy="-560" r="27" fill="none" stroke="${C.ink}" stroke-width="7"/><circle cx="30" cy="-560" r="27" fill="none" stroke="${C.ink}" stroke-width="7"/><path d="M-3 -562 H3" stroke="${C.ink}" stroke-width="7"/></g>`;
+      const wall = () => sky(C.wall) + (() => { let s = ""; for (let i = 0; i < 9; i++) s += `<rect x="${i * 130 - 20}" y="0" width="56" height="1920" fill="#CDB993"/>`; return s; })() + cut("", sheet(-40, 1300, 1160, 700, "#6B4E35", 10));
+
+      // ---------- scenes ----------
+      reseed(11);
+      put("sA", svg(sky("#9DB2C8") + cloud(-60, 170, 0.8, "#C9D3DE") + cloud(760, 120, 0.7, "#C9D3DE") + ground() + posts() + sb("bA", "22", "1") + ring("rgA", 540, 1190, 230, 138), "#9DB2C8"));
+
+      reseed(12);
+      let crowdB = ""; for (let i = 0; i < 26; i++) crowdB += `<circle cx="${i * 44 + 10}" cy="${1010 + (i % 2) * 16}" r="30" fill="${["#2B3158", "#3A4470", "#4A3A5E"][i % 3]}"/>`;
+      put("sB", svg(sky("#2B3A55") +
+        `<g id="bdB" data-layout-ignore><g transform="translate(270 190) scale(.5)">${posts()}${sb("bB", "22", "1")}</g></g>` +
+        cut("", sheet(-40, 960, 1160, 200, "#1E2740", 10) + crowdB) +
+        cut("", sheet(-40, 1110, 1160, 900, "#4E8A3A", 12)) + cut("", sheet(-40, 1290, 1160, 700, "#5E9C47", 10)) +
+        kid("batB", 790, 1470, 0.95, { kit: "sa", bat: true, pads: true, helmet: true, m: "o" }) +
+        `<g id="banB">${cut("", `<polygon points="40,60 1040,60 1000,125 1040,190 40,190 80,125" fill="${C.stamp}"/>` + tx(540, 160, 84, "WORLD CUP SEMI-FINAL", C.paper))}${tape(80, 70, 110, -20)}${tape(1000, 70, 110, 18)}</g>`, "#2B3A55"));
+
+      reseed(13);
+      let sails = "";
+      [[190, 1000, 300, 820, 360], [270, 1000, 390, 775, 455], [355, 1000, 470, 830, 525]].forEach(([x1, y1, x2, y2, x3]) => sails += `<path d="M${x1} ${y1} Q${x2 - 70} ${y2 + 40} ${x2} ${y2} Q${x3 - 20} ${(y2 + y1) / 2} ${x3} ${y1}Z" fill="${C.paper}"/><path d="M${x2} ${y2} Q${x3 - 20} ${(y2 + y1) / 2} ${x3} ${y1} L${x2 + 8} ${y1}Z" fill="#E2D8C2"/>`);
+      let hangers = ""; for (let i = 1; i < 12; i++) { const x = 150 + i * 65, yy = 820 - 350 * (1 - Math.pow((x - 540) / 390, 2)); hangers += `<path d="M${x} ${yy.toFixed(0)} V820" stroke="#3A3A44" stroke-width="6"/>`; }
+      put("sC", svg(sky(C.kraft) +
+        `<g id="pcC">${cut("", `<g transform="rotate(-4 540 820)">${sheet(110, 380, 860, 910, C.paper, 8)}<rect x="150" y="420" width="780" height="620" fill="#7FB2D9"/>` +
+          cloud(620, 520, 0.35, "#EAF2F8") + `<path d="M150 820 Q540 470 930 820" stroke="#3A3A44" stroke-width="30" fill="none"/>${hangers}<rect x="150" y="812" width="780" height="20" fill="#3A3A44"/>` +
+          `<rect x="150" y="960" width="780" height="80" fill="#2F6E9E"/><path d="M150 985 H930 M150 1012 H930" stroke="#5C93BF" stroke-width="6" stroke-dasharray="40 26"/>` +
+          `<rect x="170" y="996" width="380" height="26" fill="#E2D8C2"/>${sails}` + tx(540, 1190, 78, "GREETINGS FROM SYDNEY", C.ink) + `</g>`)}${tape(150, 400, 150, -40)}${tape(930, 400, 150, 40)}</g>` +
+        `<g id="stC">${cut("", `<g transform="rotate(-14 800 600)"><circle cx="800" cy="600" r="150" fill="${C.paper}" opacity=".85"/><circle cx="800" cy="600" r="150" fill="none" stroke="${C.stamp}" stroke-width="14"/><circle cx="800" cy="600" r="122" fill="none" stroke="${C.stamp}" stroke-width="5"/>${tx(800, 580, 60, "SYDNEY", C.stamp)}${tx(800, 665, 84, "1992", C.stamp)}</g>`)}</g>`, C.kraft));
+
+      reseed(14);
+      let petals = "";
+      const petal = (a, len, w, col, cls) => `<g class="${cls}" data-o="540 860"><path transform="rotate(${a} 540 860)" d="M540 860 Q${540 - w} ${860 - len * 0.55} 540 ${860 - len} Q${540 + w} ${860 - len * 0.55} 540 860Z" fill="${col}"/></g>`;
+      for (let i = 0; i < 11; i++) petals += petal(-75 + i * 15, 430, 70, "#D9668A", "pO");
+      for (let i = 0; i < 9; i++) petals += petal(-60 + i * 15, 330, 52, "#F2A6BC", "pI");
+      put("sD", svg(sky(C.saD) + cut("", sheet(-40, 1250, 1160, 800, "#16573A", 12)) + cut("", sheet(-40, 300, 300, 1100, C.sa, 12)) + cut("", sheet(820, 200, 400, 1200, C.sa, 12)) +
+        cut("", `<path d="M540 900 Q400 1100 300 1180 Q420 1120 540 1000Z" fill="#3F8F4E"/><path d="M540 900 Q680 1100 780 1180 Q660 1120 540 1000Z" fill="#2F7A40"/><rect x="528" y="880" width="24" height="420" fill="#2F7A40"/>`) +
+        cut("flD", petals + `<g class="pC" data-o="540 800"><ellipse cx="540" cy="800" rx="110" ry="140" fill="#F3E3C3"/><ellipse cx="540" cy="780" rx="70" ry="95" fill="#E8CFA3"/></g>`) +
+        card("tgD", 170, 1110, 740, 170, "FIRST WORLD CUP", 100, C.saG, C.ink, -3) + card("evD", 640, 1300, 270, 130, "EVER.", 86, C.stamp, C.paper, 6), C.saD));
+
+      reseed(15);
+      put("sE", svg(sky("#8FA3B8") + ground() + posts() + sb("bE", "22", "13") +
+        `<g id="dropsE">${rain("dE", 46)}</g>` +
+        `<g id="clL">${cut("", cloud(-120, 150, 1.0, "#AEB9C6") + cloud(80, 60, 0.8, "#C9D3DE"))}</g>` +
+        `<g id="clR">${cut("", cloud(620, 170, 1.05, "#AEB9C6") + cloud(560, 40, 0.75, "#C9D3DE"))}</g>`, "#8FA3B8"));
+
+      reseed(16);
+      const vals = [9, 6, 11, 0, 7, 13, 8, 1, 10, 5, 12, 9];
+      let bars = "";
+      vals.forEach((v, i) => {
+        const x = 205 + i * 58, h = Math.max(12, v * 30), y = 1180 - h, q = i === 3 ? "q0" : i === 7 ? "q1" : "";
+        bars += `<g ${q ? `id="${q}"` : ""}>${q ? `<rect class="dash" x="${x - 12}" y="${y - 70}" width="68" height="${h + 82}" fill="none" stroke="${C.stamp}" stroke-width="5" stroke-dasharray="14 10" opacity="0"/>` : ""}<rect class="bar" x="${x}" y="${y}" width="44" height="${h}" fill="${C.eng}"/>${tx(x + 22, y - 16, 36, v, C.ink)}</g>`;
+      });
+      const scissors = `<g id="scF"><g class="cut"><g class="bl1" data-o="0 0"><polygon points="-10,-9 200,-5 212,2 -10,9" fill="#B9C0C8"/><circle cx="-88" cy="-42" r="44" fill="none" stroke="${C.stamp}" stroke-width="20"/><path d="M-50 -24 L-6 -4" stroke="${C.stamp}" stroke-width="22"/></g><g class="bl2" data-o="0 0"><polygon points="-10,-9 212,-2 200,5 -10,9" fill="#9AA3AD"/><circle cx="-88" cy="42" r="44" fill="none" stroke="${C.stamp}" stroke-width="20"/><path d="M-50 24 L-6 4" stroke="${C.stamp}" stroke-width="22"/></g><circle r="10" fill="#4A4A52"/></g></g>`;
+      put("sF", svg(sky(C.kraft) + cut("pgF", `${sheet(140, 330, 800, 1040, C.paper, 8)}${tx(540, 450, 72, "RAIN RULE · 1992", C.ink)}<rect x="200" y="485" width="680" height="6" fill="${C.ink}"/>${tx(540, 570, 40, "ENGLAND · RUNS PER OVER", "#6B5A3E")}${bars}<rect x="190" y="1180" width="700" height="6" fill="${C.ink}"/>${tx(540, 1270, 44, "DELETE THE TWO LOWEST", C.stamp)}`) +
+        tape(200, 345, 140, -30) + tape(880, 345, 140, 30) + scissors, C.kraft));
+
+      reseed(17);
+      let dots = ""; for (let i = 0; i < 6; i++) dots += `<g class="dG"><circle cx="${240 + i * 120}" cy="690" r="40" fill="${C.ink}"/><circle cx="${240 + i * 120}" cy="690" r="14" fill="${C.paper}"/></g>`;
+      put("sG", svg(sky(C.kraft) + cut("", sheet(120, 420, 840, 900, C.paper, 8)) + tape(540, 425, 160, 3) +
+        cut("", tx(540, 545, 56, "ENGLAND · ONE OVER", "#6B5A3E") + dots + tx(540, 1020, 300, "0", C.eng)) +
+        `<g id="mdG" data-layout-allow-overlap>${cut("", `<g transform="rotate(-10 540 1160)"><rect x="200" y="1065" width="680" height="190" fill="none" stroke="${C.stamp}" stroke-width="16"/>${tx(540, 1218, 150, "MAIDEN", C.stamp, "middle", 'letter-spacing="10"')}</g>`)}</g>`, C.kraft));
+
+      reseed(18);
+      const pan = (cx, col) => cut("", `<path d="M${cx} 636 L${cx - 100} 900 M${cx} 636 L${cx + 100} 900" stroke="${C.ink}" stroke-width="5"/><path d="M${cx - 130} 900 H${cx + 130} Q${cx + 120} 962 ${cx} 962 Q${cx - 120} 962 ${cx - 130} 900Z" fill="${col}"/>`);
+      put("sH", svg(sky("#3F6E73") + cut("", sheet(-40, 1250, 1160, 800, "#2F5559", 12)) +
+        cut("", `<polygon points="505,1300 575,1300 558,640 522,640" fill="${C.kraft}"/><rect x="390" y="1285" width="300" height="44" fill="${C.kraft}"/>`) +
+        `<g id="bmH" data-o="540 620">${cut("", `<rect x="160" y="604" width="760" height="32" rx="12" fill="${C.paper}"/>`)}` +
+          `<g id="lpH" data-o="220 620">${pan(220, C.saG)}${card("ovH", 95, 700, 250, 195, "-2 OVERS", 58, C.eng, C.paper, -3, false)}</g>` +
+          `<g id="rpH" data-o="860 620">${pan(860, C.saG)}<g id="rnH">${card("rnHc", 795, 815, 130, 80, "-1 RUN", 34, C.paper, C.ink, 4, false)}</g></g>` +
+          cut("", `<circle cx="540" cy="620" r="28" fill="${C.stamp}"/>`) + `</g>`, "#3F6E73"));
+
+      reseed(19);
+      put("sI", svg(sky("#8FA3B8") + cloud(-120, 150, 1.0, "#AEB9C6") + cloud(620, 170, 1.05, "#AEB9C6") + ground() + posts() + sb("bI", "22", "13", { under: "1" }) + ring("rgI", 540, 1190, 230, 138), "#8FA3B8"));
+
+      reseed(20);
+      let rowsJ = "";
+      [[760, 0.85, "#2B3158"], [1060, 1.05, "#3A4470"], [1400, 1.3, "#4A3A5E"]].forEach(([y, s, bg], r) => {
+        rowsJ += cut("", sheet(-40, y - 40, 1160, 2000 - y, bg, 12));
+        const n = 6 - r;
+        for (let i = 0; i < n; i++) rowsJ += fan(110 + i * (860 / (n - 1)), y + 30, s, [C.sa, C.eng, C.saG, "#B3261E", C.paper, "#5C6C9E"][(i + r) % 6], { angry: true, up: (i + r) % 2 === 0, cls: "fan fJ" });
+      });
+      let litter = ""; for (let i = 0; i < 12; i++) { const x = 120 + rnd() * 840, y = 1450; let p = ""; for (let k = 0; k < 9; k++) { const a = (k / 9) * Math.PI * 2, rr = 22 + rnd() * 14; p += `${(x + Math.cos(a) * rr).toFixed(0)},${(y + Math.sin(a) * rr).toFixed(0)} `; } litter += `<polygon class="lJ" data-o="${x.toFixed(0)} ${y}" points="${p}" fill="${i % 3 ? C.paper : "#E8DDC2"}"/>`; }
+      put("sJ", svg(sky("#1E2740") + rowsJ + cut("", litter), "#1E2740"));
+
+      reseed(21);
+      let standK = ""; for (let r = 0; r < 4; r++) for (let c = 0; c < 26; c++) standK += `<circle cx="${c * 44 + (r % 2) * 22}" cy="${470 + r * 46}" r="16" fill="${[C.sa, C.paper, C.eng, C.saG, "#5C6C9E"][Math.floor(rnd() * 5)]}"/>`;
+      let ads = ""; for (let i = 0; i < 6; i++) ads += `<rect x="${i * 182}" y="690" width="176" height="64" fill="${[C.stamp, C.paper, C.eng, C.saG, C.sa, C.paper][i]}"/>`;
+      let turfK = ""; for (let i = 0; i < 8; i++) turfK += cut("", sheet(-40, 760 + i * 150, 1160, 160, i % 2 ? "#5E9C47" : "#4E8A3A", 6));
+      let teamK = ""; [120, 330, 540, 750].forEach((x, i) => teamK += kid("pK" + i, x, 1380, 0.6, { kit: "sa", m: "smile", skin: SK[i % 4] }));
+      put("sK", svg(sky("#9DB2C8") + cut("", sheet(-40, 400, 1160, 320, "#3D4A5C", 10) + standK) + cut("", ads) + turfK + `<g id="tmK">${teamK}</g>`, "#9DB2C8"));
+
+      reseed(22);
+      put("sL", svg(wall() +
+        cut("", `<rect x="250" y="330" width="580" height="460" rx="40" fill="#5B4636"/><rect x="295" y="370" width="420" height="380" rx="24" fill="${C.board}"/><circle cx="770" cy="470" r="22" fill="#2A1E15"/><circle cx="770" cy="560" r="22" fill="#2A1E15"/><path d="M400 330 L330 200 M680 330 L750 200" stroke="#2A1E15" stroke-width="10"/><rect x="330" y="790" width="40" height="60" fill="#3E2E22"/><rect x="710" y="790" width="40" height="60" fill="#3E2E22"/>`) +
+        tx(505, 520, 140, "22", C.paper) + tx(505, 690, 90, "OFF 1", C.saG) +
+        kid("stL1", 290, 1470, 0.82, { kit: "stat", m: "o", hair: "#6E6A66", extra: glasses }) +
+        kid("stL2", 790, 1470, 0.82, { kit: "stat", m: "frown", hair: "#2C2420", f: -1, extra: glasses, skin: SK[2] }), C.wall));
+
+      reseed(23);
+      put("sL2", svg(wall() +
+        cut("", sheet(90, 380, 900, 800, "#8A5A33", 8) + `<rect x="130" y="420" width="820" height="720" fill="${C.board}"/>`) +
+        `<path d="M220 520 V1060 H900" stroke="${C.paper}" stroke-width="10" fill="none" opacity=".9"/>` + tx(250, 510, 36, "RUNS", C.paper, "start") + tx(890, 1110, 36, "OVERS", C.paper, "end") +
+        `<path id="cvL" d="M230 1050 C 420 1030, 560 860, 640 760 S 820 560, 890 540" stroke="${C.saG}" stroke-width="16" fill="none" stroke-linecap="round" stroke-dasharray="1000" stroke-dashoffset="1000"/>` +
+        card("dlL", 110, 200, 860, 150, "DUCKWORTH-LEWIS", 106, C.saG, C.ink, -3) +
+        kid("stL3", 170, 1480, 0.55, { kit: "stat", m: "smile", hair: "#6E6A66", extra: glasses }) +
+        kid("stL4", 910, 1480, 0.55, { kit: "stat", m: "smile", hair: "#2C2420", f: -1, extra: glasses, skin: SK[2] }), C.wall));
+
+      reseed(24);
+      let stitch = ""; for (let i = 0; i < 9; i++) { const a = -60 + i * 15, r1 = 190; const x = 540 + Math.sin((a * Math.PI) / 180) * 60 - 40, y = 860 + Math.sin((a * Math.PI) / 180) * r1; stitch += `<path d="M${(x - 22).toFixed(0)} ${(y - 6).toFixed(0)} L${(x + 4).toFixed(0)} ${(y + 6).toFixed(0)} M${(x + 52).toFixed(0)} ${(y - 6).toFixed(0)} L${(x + 78).toFixed(0)} ${(y + 6).toFixed(0)}" stroke="${C.paper}" stroke-width="8" stroke-linecap="round"/>`; }
+      put("sM", svg(sky(C.paper) + cut("", sheet(-40, 1250, 1160, 800, C.kraft, 12)) +
+        `<g id="blM" data-o="540 860">${cut("", `<circle cx="540" cy="860" r="270" fill="#B3261E"/><path d="M540 590 A270 270 0 0 1 540 1130 A200 270 0 0 0 540 590Z" fill="#8E1C16"/><path d="M500 600 Q440 860 500 1120 M580 600 Q520 860 580 1120" stroke="#E9D9C0" stroke-width="7" fill="none"/>${stitch}`)}</g>`, C.paper));
+
+      const tl = gsap.timeline({ paused: true });
+      const CC = "50% 50%";
+      gsap.utils.toArray("[data-o]").forEach((el) => gsap.set(el, { svgOrigin: el.dataset.o }));
+      gsap.set(".legL,.legR,.armL,.armR", { transformOrigin: "50% 0%" });
+      gsap.set(".head", { transformOrigin: "50% 90%" });
+      gsap.set(".eye,.pupil,.browL,.browR,.cut,[id$='s'],.fan", { transformOrigin: CC });
+      const pop = (sel, t, d = 0.22) => tl.fromTo(sel, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: d, ease: "back.out(2.2)", immediateRender: false }, t);
+      const slam = (sel, t, r = 0) => tl.fromTo(sel, { scale: 3, opacity: 0, rotation: r }, { scale: 1, opacity: 1, rotation: 0, duration: 0.14, ease: "power4.in", immediateRender: false }, t);
+      const hide = (sel, t) => tl.set(sel, { opacity: 0 }, t);
+      const shake = (sel, t, a = 22) => tl.to(sel, { x: a, y: -a * 0.6, duration: 0.04 }, t).to(sel, { x: -a * 0.8, y: a * 0.5, duration: 0.04 }, t + 0.04).to(sel, { x: a * 0.4, y: a * 0.3, duration: 0.04 }, t + 0.08).to(sel, { x: 0, y: 0, duration: 0.05 }, t + 0.12);
+      const zoom = (id, t, d, from, to, origin = CC, ease = "none") => tl.fromTo(`#${id} .cam > svg`, { scale: from }, { scale: to, duration: d, ease, transformOrigin: origin, immediateRender: false }, t);
+      // every shot lands with a quick punch-in settle, then keeps drifting (no static frames)
+      const enter = (id, t, d, o = "50% 45%", z = 1.07, p = 1.14) => { zoom(id, t, 0.3, p, 1, o, "power3.out"); zoom(id, t + 0.3, d - 0.3, 1, z, o); };
+      function face(id, t, o, d = 0.1) {
+        const q = (s) => `#${id} ${s}`;
+        if (o.m) { tl.set(q(".m"), { opacity: 0 }, t); tl.set(q(".m-" + o.m), { opacity: 1 }, t + 0.001); }
+        if (o.b) { tl.to(q(".browL"), { rotation: o.b[0], y: o.b[2] || 0, duration: d }, t); tl.to(q(".browR"), { rotation: o.b[1], y: o.b[2] || 0, duration: d }, t); }
+        if (o.p) tl.to(q(".pupil"), { x: o.p[0], y: o.p[1], duration: d }, t);
+      }
+      const blink = (id, ts) => ts.forEach((t) => tl.to(`#${id} .eye`, { scaleY: 0.1, duration: 0.05, yoyo: true, repeat: 1 }, t));
+      const breathe = (id, t, d, a = 8, p = 0.7) => tl.fromTo(`#${id} .bob`, { y: 0 }, { y: -a, duration: p / 2, yoyo: true, repeat: Math.max(1, Math.round((2 * d) / p) - 1), ease: "sine.inOut", immediateRender: false }, t);
+      function run(id, t, d, p = 0.16, arms = true) {
+        const n = Math.max(2, Math.round(d / p)), q = (s) => `#${id} ${s}`;
+        const sw = (s, a) => tl.fromTo(q(s), { rotation: -a }, { rotation: a, duration: p, repeat: n - 1, yoyo: true, ease: "sine.inOut", immediateRender: false }, t);
+        sw(".legL", 34); sw(".legR", -34);
+        if (arms) { sw(".armL", -40); sw(".armR", 40); }
+        tl.fromTo(q(".bob"), { y: 0 }, { y: -26, duration: p / 2, repeat: 2 * n - 1, yoyo: true, ease: "sine.out", immediateRender: false }, t);
+      }
+      function cheer(id, t, d, hold = false) {
+        const q = (s) => `#${id} ${s}`;
+        tl.to(q(".armL"), { rotation: hold ? -178 : 150, duration: 0.14, ease: "back.out(2)" }, t);
+        tl.to(q(".armR"), { rotation: hold ? 178 : -150, duration: 0.14, ease: "back.out(2)" }, t);
+        if (!hold) { tl.to(q(".armL"), { rotation: 130, duration: 0.18, yoyo: true, repeat: Math.max(1, Math.round(d / 0.18) - 1), ease: "sine.inOut" }, t + 0.14); tl.to(q(".armR"), { rotation: -130, duration: 0.18, yoyo: true, repeat: Math.max(1, Math.round(d / 0.18) - 1), ease: "sine.inOut" }, t + 0.14); }
+      }
+      function fall(cls, t, d) { gsap.utils.toArray("." + cls).forEach((el) => tl.fromTo(el, { y: 0, x: 0, rotation: 0 }, { y: 1500 + rnd() * 900, x: (rnd() - 0.5) * 320, rotation: (rnd() - 0.5) * 900, duration: d, ease: "none", immediateRender: false }, t)); }
+      const boom = (el, t) => tl.fromTo(el, { scale: 0.1, opacity: 1 }, { scale: 1, opacity: 0, duration: 1.0, ease: "power2.out", immediateRender: false }, t);
+      const rec = (cls, t, d) => { for (let k = t; k < t + d; k += 0.5) { tl.set("." + cls, { opacity: 0.15 }, k); tl.set("." + cls, { opacity: 1 }, k + 0.25); } };
+
+      // ---------- papercut motion: everything moves on twos (12fps steps); cards get slapped down by hand ----------
+      const ST = (d) => `steps(${Math.max(2, Math.round(d * 12))})`;
+      const cam = (id, t, d, z = 1.045, o = "50% 45%") => tl.fromTo(`#${id} .cam > svg`, { scale: 1 }, { scale: z, duration: d, ease: ST(d / 2), transformOrigin: o, immediateRender: false }, t);
+      const hold = (sel) => tl.set(sel, { opacity: 0 }, 0);
+      const org = (sel) => gsap.set(sel, { transformOrigin: "50% 50%" });
+      const slap = (sel, t, r = -7, s = 1.3) => { org(sel); hold(sel); tl.fromTo(sel, { scale: s, rotation: r, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 0.17, ease: "steps(2)", immediateRender: false }, t); };
+      const slide = (sel, t, fx, fy, d = 0.42) => { tl.set(sel, { x: fx, y: fy }, 0); tl.fromTo(sel, { x: fx, y: fy }, { x: 0, y: 0, duration: d, ease: ST(d), immediateRender: false }, t); };
+      const settle = (sel, t, s = 1.12, r = -4) => { org(sel); tl.fromTo(sel, { scale: s, rotation: r }, { scale: 1, rotation: 0, duration: 0.17, ease: "steps(2)", immediateRender: false }, t); };
+      const popIn = (sel, t, step) => gsap.utils.toArray(sel).forEach((el, i) => { gsap.set(el, { transformOrigin: el.dataset.o ? undefined : "50% 50%" }); tl.set(el, { opacity: 0 }, 0); tl.fromTo(el, { scale: 0, opacity: 1 }, { scale: 1, opacity: 1, duration: 0.17, ease: "steps(2)", immediateRender: false }, t + i * step); });
+      const snip = (t) => { tl.to("#scF .bl1", { rotation: -16, duration: 0.08, ease: "steps(1)" }, t).to("#scF .bl1", { rotation: 0, duration: 0.08, ease: "steps(1)" }, t + 0.12); tl.to("#scF .bl2", { rotation: 16, duration: 0.08, ease: "steps(1)" }, t).to("#scF .bl2", { rotation: 0, duration: 0.08, ease: "steps(1)" }, t + 0.12); };
+
+
+      // captions: torn-paper labels slapped on, on twos
+      gsap.utils.toArray(".cap span").forEach((el, i) => { const t = +el.closest(".cap").dataset.start; tl.fromTo(el, { scale: 1.25, rotation: i % 2 ? 6 : -6, opacity: 0 }, { scale: 1, rotation: i % 2 ? -1.2 : 1.2, opacity: 1, duration: 0.17, ease: "steps(2)", immediateRender: false }, t); });
+
+      // torn-paper sheet wipes at the four chapter changes; everything else is a hard cut
+      document.getElementById("wipe").innerHTML = `<svg width="1500" height="2300" viewBox="0 0 1500 2300" data-layout-allow-overflow><polygon points="${torn(30, -20, 1440, 2340, 70, 46)}" fill="${C.paper}"/><polygon points="${torn(90, -20, 1320, 2340, 50, 64)}" fill="#EDE4CF"/></svg>`;
+      gsap.set("#wipe", { x: -1700 });
+      [[8.36, 1], [16.68, -1], [28.64, 1], [33.06, -1]].forEach(([t, dir]) => tl.fromTo("#wipe", { x: dir > 0 ? -1700 : 1300 }, { x: dir > 0 ? 1300 : -1700, duration: 0.42, ease: "steps(6)", immediateRender: false }, t - 0.21));
+
+      // A 0-3.26  "Twenty-two runs. One ball."
+      cam("sA", 0, 3.26, 1.05);
+      settle("#bAr", 0, 1.14, -5);
+      slap("#bAb", 1.93, 9, 1.6); shake("#sA .cam", 2.1, 16);
+      slap("#rgA", 2.4, -12, 1.25);
+
+      // B 3.26-8.36  the batter looks up at it; WORLD CUP SEMI-FINAL banner
+      cam("sB", 3.26, 5.1, 1.06, "62% 55%");
+      tl.fromTo("#batB", { y: 700 }, { y: 0, duration: 0.42, ease: "steps(5)", immediateRender: false }, 3.26);
+      breathe("batB", 3.7, 4.6, 6, 0.9);
+      face("batB", 3.9, { p: [-8, -12], b: [-10, 10, -6] }); blink("batB", [5.2, 7.4]);
+      slap("#banB", 6.11, -5, 1.35); shake("#sB .cam", 6.3, 10);
+
+      // C 8.36-10.8  Sydney postcard, 1992 postmark
+      cam("sC", 8.36, 2.44, 1.05);
+      org("#pcC"); tl.fromTo("#pcC", { y: -70, rotation: -3 }, { y: 0, rotation: 0, duration: 0.25, ease: "steps(3)", immediateRender: false }, 8.5);
+      slap("#stC", 9.15, -22, 1.7); shake("#sC .cam", 9.32, 12);
+
+      // D 10.8-13.17  a paper protea opens: first World Cup ever
+      cam("sD", 10.8, 2.37, 1.05, "50% 40%");
+      popIn("#sD .pO", 10.85, 0.04); popIn("#sD .pI", 11.2, 0.04); popIn("#sD .pC", 11.55, 0);
+      slap("#tgD", 11.75, -7, 1.4); slap("#evD", 12.31, 12, 1.6); shake("#sD .cam", 12.47, 10);
+
+      // E 13.17-16.68  22 off 13... clouds slide in, paper rain
+      cam("sE", 13.17, 3.51, 1.05);
+      settle("#bEr", 13.2); settle("#bEb", 13.9, 1.12, 5);
+      slide("#clL", 15.05, -900, -120, 0.45); slide("#clR", 15.15, 900, -120, 0.45);
+      hold("#dropsE"); tl.set("#dropsE", { opacity: 1 }, 15.48);
+      gsap.utils.toArray("#sE .dE").forEach((el, i) => tl.fromTo(el, { y: 0 }, { y: 420, duration: 0.5, repeat: 3, ease: "steps(6)", immediateRender: false }, 15.48 + (i % 5) * 0.1));
+
+      // F 16.68-20.62  the rule: scissors cut England's two quietest overs out of the chart
+      cam("sF", 16.68, 3.94, 1.05, "40% 70%");
+      org("#pgF"); tl.fromTo("#pgF", { y: 60, rotation: 2 }, { y: 0, rotation: 0, duration: 0.25, ease: "steps(3)", immediateRender: false }, 16.75);
+      tl.set("#q0 .bar, #q1 .bar", { attr: { fill: C.stamp } }, 17.6); tl.set("#q0 .dash, #q1 .dash", { opacity: 1 }, 17.6);
+      tl.set("#scF", { x: 230, y: 1125, opacity: 0 }, 0); tl.set("#scF", { opacity: 1 }, 18.25);
+      tl.fromTo("#scF", { x: -200, y: 1300 }, { x: 230, y: 1125, duration: 0.2, ease: "steps(3)", immediateRender: false }, 18.25);
+      snip(18.5); snip(18.78);
+      org("#q0"); tl.to("#q0", { y: 900, x: -60, rotation: -35, duration: 0.5, ease: "steps(6)" }, 18.98);
+      tl.to("#scF", { x: 465, y: 1105, duration: 0.25, ease: "steps(3)" }, 19.02);
+      snip(19.32); snip(19.6);
+      org("#q1"); tl.to("#q1", { y: 900, x: 60, rotation: 32, duration: 0.5, ease: "steps(6)" }, 19.82);
+
+      // G 20.62-23.03  one over: six dots, MAIDEN stamp
+      cam("sG", 20.62, 2.41, 1.05);
+      popIn("#sG .dG", 20.7, 0.1);
+      slap("#mdG", 21.65, -18, 1.8); shake("#sG .cam", 21.84, 16);
+
+      // H 23.03-25.91  two overs gone... one run taken off: the scale barely notices
+      cam("sH", 23.03, 2.88, 1.04);
+      tl.to("#bmH", { rotation: -14, duration: 0.4, ease: "steps(5)" }, 23.25); tl.to("#lpH, #rpH", { rotation: 14, duration: 0.4, ease: "steps(5)" }, 23.25);
+      slide("#rnH", 24.28, 0, -760, 0.35);
+      tl.to("#bmH", { rotation: -12.5, duration: 0.12, ease: "steps(2)" }, 24.64).to("#bmH", { rotation: -14, duration: 0.12, ease: "steps(2)" }, 24.8);
+      tl.to("#lpH, #rpH", { rotation: 12.5, duration: 0.12, ease: "steps(2)" }, 24.64).to("#lpH, #rpH", { rotation: 14, duration: 0.12, ease: "steps(2)" }, 24.8);
+
+      // I 25.91-28.64  the 13 card is torn off: 1 underneath
+      cam("sI", 25.91, 2.73, 1.05, "50% 60%");
+      org("#bIb"); tl.to("#bIb", { x: 430, y: 760, rotation: 40, duration: 0.45, ease: "steps(6)" }, 26.55);
+      shake("#sI .cam", 26.6, 14);
+      slap("#rgI", 27.3, -12, 1.25);
+
+      // J 28.64-30.43  the crowd jeers, paper balls fly
+      cam("sJ", 28.64, 1.79, 1.06);
+      gsap.utils.toArray("#sJ .fJ").forEach((el, i) => tl.fromTo(el, { y: 0 }, { y: -24, duration: 0.17, yoyo: true, repeat: 9, ease: "steps(2)", immediateRender: false }, 28.64 + (i % 3) * 0.06));
+      reseed(31);
+      gsap.utils.toArray("#sJ .lJ").forEach((el, i) => { const t = 28.75 + i * 0.09, dx = (rnd() - 0.5) * 500; hold(el); tl.set(el, { opacity: 1 }, t); tl.fromTo(el, { x: 0, y: 0, rotation: 0 }, { x: dx, y: -950 - rnd() * 300, rotation: 200, duration: 0.45, ease: "steps(5)", immediateRender: false }, t).to(el, { x: dx * 1.4, y: 300, rotation: 420, duration: 0.6, ease: "steps(7)" }, t + 0.45); });
+
+      // K 30.43-33.06  lap of honour
+      cam("sK", 30.43, 2.63, 1.04);
+      tl.fromTo("#tmK", { x: -520 }, { x: 260, duration: 2.63, ease: "steps(32)", immediateRender: false }, 30.43);
+      [0, 1, 2, 3].forEach((i) => run("pK" + i, 30.43, 2.6, 0.32, i !== 2));
+      tl.set("#pK2 .armR", { rotation: -160 }, 30.43); tl.fromTo("#pK2 .armR", { rotation: -160 }, { rotation: -128, duration: 0.25, yoyo: true, repeat: 9, ease: "steps(2)", immediateRender: false }, 30.5);
+
+      // L 33.06-35.35  two statisticians watch the farce on TV
+      cam("sL", 33.06, 2.29, 1.04, "50% 35%");
+      face("stL1", 33.3, { p: [6, -14], b: [-12, 12, -6] }); face("stL2", 33.3, { p: [-6, -14], b: [-12, 12, -6] });
+      blink("stL1", [34.0]); blink("stL2", [34.6]); breathe("stL1", 33.1, 2.2, 5, 1.0); breathe("stL2", 33.2, 2.1, 5, 1.1);
+      face("stL1", 34.3, { m: "flat", b: [16, -16, 4] }); face("stL2", 34.4, { m: "frown", b: [16, -16, 4] });
+
+      // L2 35.35-37.40  ...and built Duckworth-Lewis
+      cam("sL2", 35.35, 2.05, 1.04);
+      tl.fromTo("#cvL", { attr: { "stroke-dashoffset": 1000 } }, { attr: { "stroke-dashoffset": 0 }, duration: 1.2, ease: "steps(14)", immediateRender: false }, 35.45);
+      slap("#dlL", 35.6, -8, 1.5); shake("#sL2 .cam", 35.78, 10);
+      breathe("stL3", 35.4, 1.9, 6, 0.6); breathe("stL4", 35.5, 1.8, 6, 0.6);
+
+      // M 37.40-39.3  all because of one ball (loops into the opening scoreboard)
+      cam("sM", 37.4, 2.2, 1.08);
+      tl.fromTo("#blM", { rotation: -30, scale: 0.6 }, { rotation: 20, scale: 1, duration: 2.2, ease: "steps(26)", immediateRender: false }, 37.4);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

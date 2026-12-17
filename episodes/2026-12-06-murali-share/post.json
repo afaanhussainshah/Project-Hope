@@ -1,0 +1,19 @@
+{
+  "video": "renders/murali-share-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "Murali took about 40% of all Sri Lanka's Test wickets. Warne: 28% of Australia's. Send this to a Warne fan. #cricket #muralitharan #shanewarne #cricketstats #statwars"
+  },
+  "youtube": {
+    "title": "One Man. 40% of the Wickets.",
+    "description": "Muralitharan's share of Sri Lanka's Test wickets (~40%, ~42% in wins) vs Warne's 28% of Australia's. Source: ESPNcricinfo stats analysis (story 467578).",
+    "tags": [
+      "cricket",
+      "muralitharan",
+      "shanewarne",
+      "cricketstats"
+    ]
+  },
+  "pinned_comment": "Sources: ESPNcricinfo stats analysis (story 467578). Murali ~40% of SL wickets in Tests he played (~42% in wins); Warne 28% of Australia's. Who carried their team's bowling the most?",
+  "publish_at": null
+}

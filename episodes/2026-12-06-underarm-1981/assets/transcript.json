@@ -1,0 +1,578 @@
+[
+  {
+    "id": "w0",
+    "text": "New",
+    "start": 0.08,
+    "end": 0.32
+  },
+  {
+    "id": "w1",
+    "text": "Zealand",
+    "start": 0.32,
+    "end": 0.8
+  },
+  {
+    "id": "w2",
+    "text": "needed",
+    "start": 0.8,
+    "end": 1.12
+  },
+  {
+    "id": "w3",
+    "text": "six",
+    "start": 1.12,
+    "end": 1.52
+  },
+  {
+    "id": "w4",
+    "text": "off",
+    "start": 1.52,
+    "end": 1.76
+  },
+  {
+    "id": "w5",
+    "text": "the",
+    "start": 1.76,
+    "end": 1.92
+  },
+  {
+    "id": "w6",
+    "text": "last",
+    "start": 1.92,
+    "end": 2.16
+  },
+  {
+    "id": "w7",
+    "text": "ball",
+    "start": 2.16,
+    "end": 2.48
+  },
+  {
+    "id": "w8",
+    "text": "to",
+    "start": 2.48,
+    "end": 2.72
+  },
+  {
+    "id": "w9",
+    "text": "tie.",
+    "start": 2.72,
+    "end": 3.44
+  },
+  {
+    "id": "w10",
+    "text": "Australia",
+    "start": 3.44,
+    "end": 4.24
+  },
+  {
+    "id": "w11",
+    "text": "made",
+    "start": 4.24,
+    "end": 4.48
+  },
+  {
+    "id": "w12",
+    "text": "sure",
+    "start": 4.48,
+    "end": 4.88
+  },
+  {
+    "id": "w13",
+    "text": "they",
+    "start": 4.88,
+    "end": 5.12
+  },
+  {
+    "id": "w14",
+    "text": "couldn't",
+    "start": 5.12,
+    "end": 5.52
+  },
+  {
+    "id": "w15",
+    "text": "hit",
+    "start": 5.52,
+    "end": 5.76
+  },
+  {
+    "id": "w16",
+    "text": "it.",
+    "start": 5.76,
+    "end": 6.4
+  },
+  {
+    "id": "w17",
+    "text": "Melbourne,",
+    "start": 6.4,
+    "end": 7.36
+  },
+  {
+    "id": "w18",
+    "text": "February",
+    "start": 7.36,
+    "end": 8.08
+  },
+  {
+    "id": "w19",
+    "text": "1981.",
+    "start": 8.08,
+    "end": 9.44
+  },
+  {
+    "id": "w20",
+    "text": "A",
+    "start": 9.44,
+    "end": 9.68
+  },
+  {
+    "id": "w21",
+    "text": "one-day",
+    "start": 9.68,
+    "end": 10.4
+  },
+  {
+    "id": "w22",
+    "text": "final.",
+    "start": 10.4,
+    "end": 11.2
+  },
+  {
+    "id": "w23",
+    "text": "Captain",
+    "start": 11.2,
+    "end": 11.6
+  },
+  {
+    "id": "w24",
+    "text": "Greg",
+    "start": 11.6,
+    "end": 12
+  },
+  {
+    "id": "w25",
+    "text": "Chapel",
+    "start": 12,
+    "end": 12.56
+  },
+  {
+    "id": "w26",
+    "text": "walked",
+    "start": 12.64,
+    "end": 12.96
+  },
+  {
+    "id": "w27",
+    "text": "over",
+    "start": 12.96,
+    "end": 13.12
+  },
+  {
+    "id": "w28",
+    "text": "to",
+    "start": 13.12,
+    "end": 13.28
+  },
+  {
+    "id": "w29",
+    "text": "his",
+    "start": 13.28,
+    "end": 13.36
+  },
+  {
+    "id": "w30",
+    "text": "brother",
+    "start": 13.36,
+    "end": 13.6
+  },
+  {
+    "id": "w31",
+    "text": "Trevor",
+    "start": 13.68,
+    "end": 14.16
+  },
+  {
+    "id": "w32",
+    "text": "and",
+    "start": 14.24,
+    "end": 14.4
+  },
+  {
+    "id": "w33",
+    "text": "gave",
+    "start": 14.4,
+    "end": 14.72
+  },
+  {
+    "id": "w34",
+    "text": "an",
+    "start": 14.72,
+    "end": 14.88
+  },
+  {
+    "id": "w35",
+    "text": "order.",
+    "start": 14.88,
+    "end": 15.44
+  },
+  {
+    "id": "w36",
+    "text": "Bowl",
+    "start": 15.44,
+    "end": 15.84
+  },
+  {
+    "id": "w37",
+    "text": "it",
+    "start": 15.84,
+    "end": 16.08
+  },
+  {
+    "id": "w38",
+    "text": "underarm.",
+    "start": 16.08,
+    "end": 16.8
+  },
+  {
+    "id": "w39",
+    "text": "Trevor",
+    "start": 17.04,
+    "end": 17.6
+  },
+  {
+    "id": "w40",
+    "text": "rolled",
+    "start": 17.6,
+    "end": 18
+  },
+  {
+    "id": "w41",
+    "text": "it",
+    "start": 18,
+    "end": 18.16
+  },
+  {
+    "id": "w42",
+    "text": "along",
+    "start": 18.16,
+    "end": 18.48
+  },
+  {
+    "id": "w43",
+    "text": "the",
+    "start": 18.48,
+    "end": 18.56
+  },
+  {
+    "id": "w44",
+    "text": "ground.",
+    "start": 18.56,
+    "end": 19.12
+  },
+  {
+    "id": "w45",
+    "text": "Brian",
+    "start": 19.12,
+    "end": 19.52
+  },
+  {
+    "id": "w46",
+    "text": "McKechney",
+    "start": 19.52,
+    "end": 20.32
+  },
+  {
+    "id": "w47",
+    "text": "blocked",
+    "start": 20.32,
+    "end": 20.72
+  },
+  {
+    "id": "w48",
+    "text": "it,",
+    "start": 20.72,
+    "end": 21.12
+  },
+  {
+    "id": "w49",
+    "text": "then",
+    "start": 21.12,
+    "end": 21.44
+  },
+  {
+    "id": "w50",
+    "text": "threw",
+    "start": 21.44,
+    "end": 21.76
+  },
+  {
+    "id": "w51",
+    "text": "his",
+    "start": 21.76,
+    "end": 21.92
+  },
+  {
+    "id": "w52",
+    "text": "bat",
+    "start": 21.92,
+    "end": 22.32
+  },
+  {
+    "id": "w53",
+    "text": "away.",
+    "start": 22.32,
+    "end": 22.96
+  },
+  {
+    "id": "w54",
+    "text": "It",
+    "start": 22.96,
+    "end": 23.2
+  },
+  {
+    "id": "w55",
+    "text": "was",
+    "start": 23.2,
+    "end": 23.44
+  },
+  {
+    "id": "w56",
+    "text": "legal.",
+    "start": 23.44,
+    "end": 24
+  },
+  {
+    "id": "w57",
+    "text": "It",
+    "start": 24.16,
+    "end": 24.4
+  },
+  {
+    "id": "w58",
+    "text": "was",
+    "start": 24.4,
+    "end": 24.72
+  },
+  {
+    "id": "w59",
+    "text": "also",
+    "start": 24.72,
+    "end": 25.04
+  },
+  {
+    "id": "w60",
+    "text": "a",
+    "start": 25.04,
+    "end": 25.36
+  },
+  {
+    "id": "w61",
+    "text": "scandal.",
+    "start": 25.36,
+    "end": 26.24
+  },
+  {
+    "id": "w62",
+    "text": "New",
+    "start": 26.24,
+    "end": 26.48
+  },
+  {
+    "id": "w63",
+    "text": "Zealand's",
+    "start": 26.48,
+    "end": 27.04
+  },
+  {
+    "id": "w64",
+    "text": "Prime",
+    "start": 27.04,
+    "end": 27.36
+  },
+  {
+    "id": "w65",
+    "text": "Minister",
+    "start": 27.36,
+    "end": 27.76
+  },
+  {
+    "id": "w66",
+    "text": "called",
+    "start": 27.76,
+    "end": 28.08
+  },
+  {
+    "id": "w67",
+    "text": "it",
+    "start": 28.08,
+    "end": 28.32
+  },
+  {
+    "id": "w68",
+    "text": "an",
+    "start": 28.32,
+    "end": 28.48
+  },
+  {
+    "id": "w69",
+    "text": "act",
+    "start": 28.48,
+    "end": 28.8
+  },
+  {
+    "id": "w70",
+    "text": "of",
+    "start": 28.8,
+    "end": 28.96
+  },
+  {
+    "id": "w71",
+    "text": "true",
+    "start": 28.96,
+    "end": 29.36
+  },
+  {
+    "id": "w72",
+    "text": "cowardice.",
+    "start": 29.36,
+    "end": 30.48
+  },
+  {
+    "id": "w73",
+    "text": "Soon",
+    "start": 30.48,
+    "end": 30.88
+  },
+  {
+    "id": "w74",
+    "text": "after,",
+    "start": 30.88,
+    "end": 31.44
+  },
+  {
+    "id": "w75",
+    "text": "underarm",
+    "start": 31.44,
+    "end": 31.92
+  },
+  {
+    "id": "w76",
+    "text": "bowling",
+    "start": 32.08,
+    "end": 32.48
+  },
+  {
+    "id": "w77",
+    "text": "was",
+    "start": 32.48,
+    "end": 32.64
+  },
+  {
+    "id": "w78",
+    "text": "banned",
+    "start": 32.64,
+    "end": 33.04
+  },
+  {
+    "id": "w79",
+    "text": "in",
+    "start": 33.04,
+    "end": 33.2
+  },
+  {
+    "id": "w80",
+    "text": "one",
+    "start": 33.2,
+    "end": 33.36
+  },
+  {
+    "id": "w81",
+    "text": "day",
+    "start": 33.44,
+    "end": 33.76
+  },
+  {
+    "id": "w82",
+    "text": "cricket.",
+    "start": 33.76,
+    "end": 34.48
+  },
+  {
+    "id": "w83",
+    "text": "One",
+    "start": 34.48,
+    "end": 34.88
+  },
+  {
+    "id": "w84",
+    "text": "ball,",
+    "start": 34.88,
+    "end": 35.52
+  },
+  {
+    "id": "w85",
+    "text": "one",
+    "start": 35.52,
+    "end": 35.68
+  },
+  {
+    "id": "w86",
+    "text": "new",
+    "start": 35.84,
+    "end": 36.08
+  },
+  {
+    "id": "w87",
+    "text": "law.",
+    "start": 36.08,
+    "end": 36.56
+  },
+  {
+    "id": "w88",
+    "text": "Smart",
+    "start": 36.8,
+    "end": 37.2
+  },
+  {
+    "id": "w89",
+    "text": "captaincy,",
+    "start": 37.2,
+    "end": 38.24
+  },
+  {
+    "id": "w90",
+    "text": "or",
+    "start": 38.24,
+    "end": 38.48
+  },
+  {
+    "id": "w91",
+    "text": "the",
+    "start": 38.64,
+    "end": 38.88
+  },
+  {
+    "id": "w92",
+    "text": "worst",
+    "start": 38.88,
+    "end": 39.36
+  },
+  {
+    "id": "w93",
+    "text": "moment",
+    "start": 39.36,
+    "end": 39.52
+  },
+  {
+    "id": "w94",
+    "text": "in",
+    "start": 39.68,
+    "end": 39.92
+  },
+  {
+    "id": "w95",
+    "text": "cricket?",
+    "start": 39.92,
+    "end": 40.48
+  }
+]

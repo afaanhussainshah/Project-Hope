@@ -1,0 +1,19 @@
+{
+  "video": "renders/nightwatchman-4k.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "The nightwatchman survives about 69% of the time. Does it actually help? Send this to the friend who hates the tactic. #cricket #nightwatchman #testcricket #statwars #cricketfacts"
+  },
+  "youtube": {
+    "title": "Does the Nightwatchman Actually Work?",
+    "description": "384 of 558 nightwatchman innings survived to stumps (Cricket Monthly, 2018). But teams using one finished below expected 78 of 107 times, 25+ runs short (SportStats, Tests 1980-98). Exception: Jason Gillespie, 201* in 2006.",
+    "tags": [
+      "cricket",
+      "nightwatchman",
+      "test cricket",
+      "stat wars"
+    ]
+  },
+  "pinned_comment": "Sources: Cricket Monthly (2018): 384 of 558 nightwatchman innings survived to stumps. SportStats, Tests 1980-98: 78 of 107 teams finished below expected, 25+ runs short. Gillespie: 201* v Bangladesh, Chittagong 2006, his final Test. Would you send one in?",
+  "publish_at": null
+}

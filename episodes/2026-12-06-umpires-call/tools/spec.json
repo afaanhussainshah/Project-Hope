@@ -1,0 +1,23 @@
+{"dur": 40.75, "vo": 39.16, "sfxVol": 0.5,
+"scenes": [["sA",0,5.92],["sB",5.92,11.84],["sC",11.84,16.72],["sD",16.72,19.84],["sE",19.84,24.72],["sF",24.72,28.88],["sG",28.88,33.52],["sH",33.52,35.68],["sQ",35.68,40.3],["sX",40.3,40.75]],
+"caps": [
+[0.0,3.28,"IF HAWK-EYE SHOWS <b>HITTING</b>, IT'S OUT?"],
+[3.28,4.0,"<b>WRONG.</b>"],
+[4.0,5.92,"<b>HALF A BALL</b> DECIDES IT"],
+[5.92,8.88,"<b>1.</b> TRACKING CAN'T SEE <b>THE FUTURE</b>"],
+[8.88,11.84,"AFTER THE PAD, IT'S A <b>PREDICTION</b>"],
+[11.84,14.16,"<b>2.</b> HALF THE BALL HAS TO HIT"],
+[14.16,16.72,"THE <b>ZONE</b> OVER THE STUMPS"],
+[16.72,19.84,"<b>3.</b> LESS THAN HALF? THE <b>CALL STANDS</b>"],
+[19.84,21.28,"<b>OUT</b> STAYS OUT"],
+[21.28,23.12,"<b>NOT OUT</b> STAYS NOT OUT"],
+[23.12,24.72,"THAT'S <b>UMPIRE'S CALL</b>"],
+[24.72,26.88,"<b>4.</b> IN 2021, THE ZONE"],
+[26.88,28.88,"GREW TO THE <b>TOP OF THE BAILS</b>"],
+[28.88,30.64,"HAWK-EYE'S OWN <b>INVENTOR</b> SAID"],
+[30.64,33.52,"IT CAN BE OFF BY UP TO <b>10 MM</b>"],
+[33.52,34.72,"<b>SAME</b> REPLAY."],
+[34.72,35.68,"<b>TWO</b> ANSWERS."],
+[35.68,38.08,"KEEP <b>UMPIRE'S CALL</b> OR SCRAP IT?"],
+[38.08,40.3,"<b>1 OR 2</b>"]
+]}

@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0e1020; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .cam, .cam > svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(0 -1.5px 0 rgba(255,248,230,.45)) drop-shadow(0 2px 1.5px rgba(10,8,4,.4)) drop-shadow(8px 18px 16px rgba(10,8,4,.42)); }
+      .cam > svg { filter: saturate(.9) contrast(1.06); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 5; }
+      /* paper fibre streaks */
+      #paper { position: absolute; inset: 0; z-index: 7; opacity: .5; mix-blend-mode: soft-light;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 width=%27540%27 height=%27540%27><filter id=%27f%27><feTurbulence type=%27fractalNoise%27 baseFrequency=%27.012 .09%27 numOctaves=%274%27 seed=%279%27/><feColorMatrix values=%270 0 0 0 .5  0 0 0 0 .45  0 0 0 0 .38  0 0 0 1.4 -.35%27/></filter><rect width=%27540%27 height=%27540%27 filter=%27url(%23f)%27/></svg>"); }
+      /* embossed paper tooth, lit from the top-left (baked lighting) */
+      #emboss { position: absolute; inset: 0; z-index: 7; opacity: .42; mix-blend-mode: overlay;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 width=%27600%27 height=%27600%27><filter id=%27p%27 x=%270%27 y=%270%27 width=%27100%25%27 height=%27100%25%27><feTurbulence type=%27fractalNoise%27 baseFrequency=%27.035%27 numOctaves=%275%27 seed=%273%27 stitchTiles=%27stitch%27/><feDiffuseLighting surfaceScale=%272.6%27 lighting-color=%27%23ffffff%27><feDistantLight azimuth=%27225%27 elevation=%2752%27/></feDiffuseLighting></filter><rect width=%27600%27 height=%27600%27 filter=%27url(%23p)%27/></svg>"); }
+      #light { position: absolute; left: -540px; top: -500px; width: 2160px; height: 2400px; z-index: 8; mix-blend-mode: soft-light; background: radial-gradient(ellipse at 38% 22%, rgba(255,226,160,.8) 0%, rgba(255,210,140,.3) 28%, rgba(0,0,0,0) 55%); }
+      #grade { position: absolute; inset: 0; z-index: 8; mix-blend-mode: soft-light; background: linear-gradient(180deg, rgba(255,214,150,.3) 0%, rgba(255,255,255,0) 38%, rgba(30,40,70,.45) 100%); }
+      #cool { position: absolute; inset: 0; z-index: 8; mix-blend-mode: soft-light; background: linear-gradient(180deg, rgba(70,110,200,.55), rgba(20,30,80,.6)); opacity: 0; }
+      .mote { position: absolute; z-index: 9; border-radius: 50%; background: rgba(255,236,190,.55); filter: blur(2px); }
+      #grain { position: absolute; inset: 0; z-index: 8; opacity: .26; mix-blend-mode: multiply;
+        background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .25  0 0 0 .9 0'/></filter><rect width='400' height='400' filter='url(%23n)'/></svg>"); }
+      #vig { position: absolute; inset: 0; z-index: 9; background: radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 46%, rgba(14,8,4,.55) 100%); }
+      #fade { position: absolute; inset: 0; z-index: 11; background: #07070c; opacity: 0; }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1500px; height: 230px; z-index: 10; text-align: center; }
+      .cap span { display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #f6f1e4; color: #1b1b1b; font-size: 84px; line-height: 1.06; letter-spacing: 1px; text-transform: uppercase;
+        filter: drop-shadow(0 2px 1.5px rgba(20,12,4,.35)) drop-shadow(6px 16px 14px rgba(20,12,4,.45)); }
+      .cap b { font-weight: 400; color: #c1121f; }
+      .cap i { font-style: normal; background: #e3b23c; padding: 0 12px; }
+    </style>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+      <radialGradient id="gW"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <radialGradient id="gWarm"><stop offset="0" stop-color="#FFE0A0" stop-opacity=".95"/><stop offset=".45" stop-color="#FFB85C" stop-opacity=".35"/><stop offset="1" stop-color="#FFB85C" stop-opacity="0"/></radialGradient>
+      <radialGradient id="gCool"><stop offset="0" stop-color="#A9C8FF" stop-opacity=".9"/><stop offset=".5" stop-color="#6E95E8" stop-opacity=".3"/><stop offset="1" stop-color="#6E95E8" stop-opacity="0"/></radialGradient>
+      <radialGradient id="gS"><stop offset="0" stop-color="#05060F" stop-opacity=".75"/><stop offset="1" stop-color="#05060F" stop-opacity="0"/></radialGradient>
+      <radialGradient id="gDark"><stop offset=".5" stop-color="#05060F" stop-opacity="0"/><stop offset="1" stop-color="#05060F" stop-opacity=".8"/></radialGradient>
+      <radialGradient id="gRed"><stop offset=".45" stop-color="#C1121F" stop-opacity="0"/><stop offset="1" stop-color="#C1121F" stop-opacity=".75"/></radialGradient>
+      <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4D6" stop-opacity=".6"/><stop offset="1" stop-color="#FFF4D6" stop-opacity="0"/></linearGradient>
+      <linearGradient id="skyN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070B22"/><stop offset="1" stop-color="#2B2457"/></linearGradient>
+      <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B2A5E"/><stop offset=".55" stop-color="#C46A5A"/><stop offset="1" stop-color="#F2B36B"/></linearGradient>
+      <radialGradient id="turf" cx=".5" cy=".25" r=".85"><stop offset="0" stop-color="#8CC463"/><stop offset="1" stop-color="#284F25"/></radialGradient>
+      <linearGradient id="goldG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFEDB0"/><stop offset=".4" stop-color="#E3B23C"/><stop offset="1" stop-color="#8E6512"/></linearGradient>
+      <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A5A33"/><stop offset="1" stop-color="#4A2C16"/></linearGradient>
+    </defs></svg>
+
+    <div id="root" data-composition-id="main" data-start="0" data-duration="69" data-width="1080" data-height="1920">
+      <div id="a1" class="clip scene" data-start="0" data-duration="1.55" data-track-index="0"><div class="cam"></div></div>
+      <div id="a2" class="clip scene" data-start="1.55" data-duration="3.05" data-track-index="0"><div class="cam"></div></div>
+      <div id="a3" class="clip scene" data-start="4.6" data-duration="2.4" data-track-index="0"><div class="cam"></div></div>
+      <div id="b1" class="clip scene" data-start="7" data-duration="3.1" data-track-index="0"><div class="cam"></div></div>
+      <div id="b2" class="clip scene" data-start="10.1" data-duration="1.1" data-track-index="0"><div class="cam"></div></div>
+      <div id="b3" class="clip scene" data-start="11.2" data-duration="1.95" data-track-index="0"><div class="cam"></div></div>
+      <div id="c1" class="clip scene" data-start="13.15" data-duration="2.2" data-track-index="0"><div class="cam"></div></div>
+      <div id="c2" class="clip scene" data-start="15.35" data-duration="2.3" data-track-index="0"><div class="cam"></div></div>
+      <div id="c3" class="clip scene" data-start="17.65" data-duration="1.85" data-track-index="0"><div class="cam"></div></div>
+      <div id="c4" class="clip scene" data-start="19.5" data-duration="2.9" data-track-index="0"><div class="cam"></div></div>
+      <div id="c5" class="clip scene" data-start="22.4" data-duration="2.8" data-track-index="0"><div class="cam"></div></div>
+      <div id="d1" class="clip scene" data-start="25.2" data-duration="3.4" data-track-index="0"><div class="cam"></div></div>
+      <div id="d2" class="clip scene" data-start="28.6" data-duration="4.25" data-track-index="0"><div class="cam"></div></div>
+      <div id="d3" class="clip scene" data-start="32.85" data-duration="3.65" data-track-index="0"><div class="cam"></div></div>
+      <div id="d4" class="clip scene" data-start="36.5" data-duration="1.5" data-track-index="0"><div class="cam"></div></div>
+      <div id="e1" class="clip scene" data-start="38" data-duration="2.65" data-track-index="0"><div class="cam"></div></div>
+      <div id="e2" class="clip scene" data-start="40.65" data-duration="3.95" data-track-index="0"><div class="cam"></div></div>
+      <div id="f1" class="clip scene" data-start="44.6" data-duration="3.8" data-track-index="0"><div class="cam"></div></div>
+      <div id="f2" class="clip scene" data-start="48.4" data-duration="1.6" data-track-index="0"><div class="cam"></div></div>
+      <div id="g1" class="clip scene" data-start="50" data-duration="1.85" data-track-index="0"><div class="cam"></div></div>
+      <div id="g2" class="clip scene" data-start="51.85" data-duration="2.45" data-track-index="0"><div class="cam"></div></div>
+      <div id="g3" class="clip scene" data-start="54.3" data-duration="2" data-track-index="0"><div class="cam"></div></div>
+      <div id="g4" class="clip scene" data-start="56.3" data-duration="2.1" data-track-index="0"><div class="cam"></div></div>
+      <div id="h1" class="clip scene" data-start="58.4" data-duration="3.3" data-track-index="0"><div class="cam"></div></div>
+      <div id="h2" class="clip scene" data-start="61.7" data-duration="3.4" data-track-index="0"><div class="cam"></div></div>
+      <div id="h3" class="clip scene" data-start="65.1" data-duration="3.9" data-track-index="0"><div class="cam"></div></div>
+
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="68.67" data-volume="1" data-track-index="3"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="69" data-volume="0.35" data-track-index="2"></audio>
+
+      <div id="wipe"></div>
+      <div id="paper"></div>
+      <div id="emboss"></div>
+      <div id="light"></div>
+      <div id="grade"></div>
+      <div id="cool"></div>
+      <div id="grain"></div>
+      <div id="motes"></div>
+      <div id="vig"></div>
+      <div id="fade"></div>
+
+      <div class="clip cap" data-start="0.05" data-duration="1.3" data-track-index="1"><span>One <b>wicket.</b></span></div>
+      <div class="clip cap" data-start="1.64" data-duration="1.4" data-track-index="1"><span>That's all that separated</span></div>
+      <div class="clip cap" data-start="3.04" data-duration="1.5" data-track-index="1"><span><i>India</i> and <b>Pakistan</b></span></div>
+      <div class="clip cap" data-start="4.7" data-duration="1.1" data-track-index="1"><span>In the <b>Under-19</b></span></div>
+      <div class="clip cap" data-start="5.8" data-duration="1.2" data-track-index="1"><span>Asia Cup <i>final</i></span></div>
+      <div class="clip cap" data-start="7.78" data-duration="1" data-track-index="1"><span>India's <b>last pair</b></span></div>
+      <div class="clip cap" data-start="8.78" data-duration="1.1" data-track-index="1"><span>At the crease</span></div>
+      <div class="clip cap" data-start="10.2" data-duration="0.95" data-track-index="1"><span>Every run...</span></div>
+      <div class="clip cap" data-start="11.28" data-duration="1.82" data-track-index="1"><span>A <b>scream</b> from the stands</span></div>
+      <div class="clip cap" data-start="14.34" data-duration="1" data-track-index="1"><span>And then...</span></div>
+      <div class="clip cap" data-start="15.42" data-duration="1.5" data-track-index="1"><span>India <i>got there.</i></span></div>
+      <div class="clip cap" data-start="17.74" data-duration="1.66" data-track-index="1"><span>A <b>one-wicket</b> win.</span></div>
+      <div class="clip cap" data-start="19.62" data-duration="1.28" data-track-index="1"><span>Teenagers <i>sprinting</i></span></div>
+      <div class="clip cap" data-start="20.9" data-duration="1.45" data-track-index="1"><span>Onto the field</span></div>
+      <div class="clip cap" data-start="22.52" data-duration="1.08" data-track-index="1"><span>The biggest moment</span></div>
+      <div class="clip cap" data-start="23.6" data-duration="1.1" data-track-index="1"><span>Of their <i>young lives</i></span></div>
+      <div class="clip cap" data-start="25.52" data-duration="1.38" data-track-index="1"><span>But that's <b>not</b> the clip</span></div>
+      <div class="clip cap" data-start="26.9" data-duration="1.4" data-track-index="1"><span>The internet is <i>sharing</i></span></div>
+      <div class="clip cap" data-start="29.64" data-duration="1.36" data-track-index="1"><span>A video from after the match</span></div>
+      <div class="clip cap" data-start="31" data-duration="0.9" data-track-index="1"><span><i>Appears</i> to show</span></div>
+      <div class="clip cap" data-start="31.9" data-duration="1" data-track-index="1"><span>An Indian player</span></div>
+      <div class="clip cap" data-start="32.9" data-duration="1.9" data-track-index="1"><span>Making a <b>rude gesture</b></span></div>
+      <div class="clip cap" data-start="34.99" data-duration="1.36" data-track-index="1"><span>At a Pakistani player</span></div>
+      <div class="clip cap" data-start="36.69" data-duration="0.95" data-track-index="1"><span><i>Appears</i> to.</span></div>
+      <div class="clip cap" data-start="38.21" data-duration="1.1" data-track-index="1"><span>Within hours,</span></div>
+      <div class="clip cap" data-start="39.35" data-duration="1.25" data-track-index="1"><span>It was <b>everywhere.</b></span></div>
+      <div class="clip cap" data-start="41.16" data-duration="1.34" data-track-index="1"><span>Fans on <i>both sides</i></span></div>
+      <div class="clip cap" data-start="42.5" data-duration="0.9" data-track-index="1"><span>Had already decided</span></div>
+      <div class="clip cap" data-start="43.4" data-duration="1.1" data-track-index="1"><span>Who to <b>blame.</b></span></div>
+      <div class="clip cap" data-start="44.74" data-duration="1.16" data-track-index="1"><span>In the same footage,</span></div>
+      <div class="clip cap" data-start="45.99" data-duration="1.11" data-track-index="1"><span>India's <i>support staff</i></span></div>
+      <div class="clip cap" data-start="47.1" data-duration="1.25" data-track-index="1"><span>Seem to step in...</span></div>
+      <div class="clip cap" data-start="48.51" data-duration="1.39" data-track-index="1"><span><b>Pulling</b> the players apart.</span></div>
+      <div class="clip cap" data-start="50.84" data-duration="0.9" data-track-index="1"><span>The <i>verdict?</i></span></div>
+      <div class="clip cap" data-start="51.93" data-duration="1.1" data-track-index="1"><span>So far...</span></div>
+      <div class="clip cap" data-start="53.24" data-duration="0.98" data-track-index="1"><span>There <b>isn't</b> one.</span></div>
+      <div class="clip cap" data-start="54.44" data-duration="1.75" data-track-index="1"><span>No word from the <b>ICC.</b></span></div>
+      <div class="clip cap" data-start="56.34" data-duration="1.86" data-track-index="1"><span>Nothing from the <b>BCCI.</b></span></div>
+      <div class="clip cap" data-start="58.68" data-duration="1.42" data-track-index="1"><span>Every one of these players</span></div>
+      <div class="clip cap" data-start="60.1" data-duration="1.4" data-track-index="1"><span>Is <i>under nineteen.</i></span></div>
+      <div class="clip cap" data-start="62.6" data-duration="1.1" data-track-index="1"><span>They played a final</span></div>
+      <div class="clip cap" data-start="63.7" data-duration="1.3" data-track-index="1"><span>For the <i>ages...</i></span></div>
+      <div class="clip cap" data-start="65.28" data-duration="1.17" data-track-index="1"><span>And <b>one moment</b></span></div>
+      <div class="clip cap" data-start="66.5" data-duration="0.75" data-track-index="1"><span>Might be all</span></div>
+      <div class="clip cap" data-start="67.27" data-duration="1.6" data-track-index="1"><span>Anyone <b>remembers.</b></span></div>
+    </div>
+    <script>
+      // ---------- deterministic helpers ----------
+      let seed = 7;
+      const reseed = (n) => (seed = n);
+      const rnd = () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+      const C = { paper: "#F6F1E4", ink: "#1B1B1B", gold: "#E3B23C", red: "#B3261E", stamp: "#C1121F", ind: "#2F6FD6", indD: "#1E4FA6", saff: "#F28C28", pak: "#1F8A4C", pakD: "#15663A" };
+      const SK = ["#C98E62", "#B07A50", "#D9A57A", "#8E5B3A"];
+      const svg = (inner, bg) => `<svg viewBox="0 0 1080 1920" width="1080" height="1920" xmlns="http://www.w3.org/2000/svg"><rect width="1080" height="1920" fill="${bg}"/>${inner}</svg>`;
+      const put = (id, html) => (document.querySelector("#" + id + " .cam").innerHTML = html);
+      const tx = (x, y, s, str, fill, anc = "middle", ex = "") => `<text x="${x}" y="${y}" font-family="Anton" font-size="${s}" fill="${fill}" text-anchor="${anc}" ${ex}>${str}</text>`;
+      function torn(x, y, w, h, j = 10, step = 40) {
+        const p = [];
+        for (let i = 0; i <= w; i += step) p.push([x + Math.min(i, w), y + (rnd() - 0.5) * j]);
+        for (let i = step; i <= h; i += step) p.push([x + w + (rnd() - 0.5) * j, y + Math.min(i, h)]);
+        for (let i = w - step; i >= 0; i -= step) p.push([x + Math.max(i, 0), y + h + (rnd() - 0.5) * j]);
+        for (let i = h - step; i > 0; i -= step) p.push([x + (rnd() - 0.5) * j, y + i]);
+        return p.map((q) => q[0].toFixed(1) + "," + q[1].toFixed(1)).join(" ");
+      }
+      const sheet = (x, y, w, h, fill, j = 10) => `<polygon points="${torn(x, y, w, h, j)}" fill="${fill}"/>`;
+      const tag = (id, x, y, w, h, bg, str, fg, fs, rot = 0) => `<g id="${id}" class="cut"><g transform="rotate(${rot} ${x + w / 2} ${y + h / 2})">${sheet(x, y, w, h, bg, 8)}${tx(x + w / 2, y + h * 0.5 + fs * 0.36, fs, str, fg)}</g></g>`;
+      const glow = (cx, cy, rx, ry, g = "gWarm", op = 1, cls = "") => `<ellipse class="${cls}" cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="url(#${g})" opacity="${op}" style="mix-blend-mode:screen"/>`;
+      const shadow = (cx, cy, rx, ry, op = 1) => `<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="url(#gS)" opacity="${op}"/>`;
+      const darkV = (op = 1) => `<rect width="1080" height="1920" fill="url(#gDark)" opacity="${op}"/>`;
+      const rays = (id, cx, cy, n, c) => { let s = `<g id="${id}" data-o="${cx} ${cy}">`; for (let i = 0; i < n; i += 2) { const a = (i * 2 * Math.PI) / n, b = ((i + 1) * 2 * Math.PI) / n; s += `<polygon points="${cx},${cy} ${(cx + 2000 * Math.cos(a)).toFixed(0)},${(cy + 2000 * Math.sin(a)).toFixed(0)} ${(cx + 2000 * Math.cos(b)).toFixed(0)},${(cy + 2000 * Math.sin(b)).toFixed(0)}" fill="${c}"/>`; } return s + "</g>"; };
+
+      // ---------- paper puppet: feet at (0,0), ~670 tall at s=1 ----------
+      const KITS = { ind: { j: C.ind, t: C.indD, tr: C.saff, cap: C.indD }, pak: { j: C.pak, t: C.pakD, tr: "#CDEFD5", cap: C.pakD }, staff: { j: "#2B3550", t: "#1F2740", tr: C.gold, cap: null } };
+      function kid(id, x, y, s, o = {}) {
+        const k = KITS[o.kit || "ind"], sk = o.skin || SK[0], sk2 = o.sk2 || "#9E6A44", hair = o.hair || "#22160F", m = o.m || "smile", pad = o.pads;
+        const mo = (n, h) => `<g class="m m-${n}" opacity="${n === m ? 1 : 0}">${h}</g>`;
+        const leg = (cls, x0) => `<g class="${cls}"><rect x="${x0}" y="-255" width="44" height="225" rx="18" fill="${pad ? "#F3EEDF" : k.t}"/>${pad ? `<path d="M${x0 + 6} -205h32M${x0 + 6} -160h32M${x0 + 6} -115h32" stroke="#D2C8AE" stroke-width="5"/>` : ""}<ellipse cx="${x0 + 26}" cy="-22" rx="36" ry="20" fill="#F4F1EA"/></g>`;
+        const bat = o.bat ? `<g class="bat"><rect x="86" y="-275" width="16" height="70" fill="#5B3A1E"/><rect x="74" y="-212" width="40" height="190" rx="8" fill="#E9CF95"/><rect x="74" y="-212" width="12" height="190" rx="6" fill="#F8E7BE"/></g>` : "";
+        const arm = (cls, x0, extra = "") => `<g class="${cls}"><rect x="${x0}" y="-455" width="38" height="125" rx="17" fill="${k.j}"/><rect x="${x0 + 4}" y="-345" width="30" height="88" rx="14" fill="${sk}"/><circle cx="${x0 + 19}" cy="-255" r="23" fill="${sk}"/>${extra}</g>`;
+        let top = "";
+        if (o.helmet) top = `<path d="M-94 -560 Q-94 -668 0 -668 Q94 -668 94 -560Z" fill="#1C2547"/><path d="M-100 -566 H104" stroke="#11162E" stroke-width="12"/><path d="M-62 -540 H62 M-62 -512 H62 M-30 -548 V-488 M0 -548 V-488 M30 -548 V-488" stroke="#C9CED8" stroke-width="5" fill="none"/><path d="M-60 -650 Q-30 -664 10 -662" stroke="#5C6CA8" stroke-width="10" fill="none" stroke-linecap="round"/>`;
+        else if (k.cap) top = `<path d="M-86 -575 Q-86 -662 0 -662 Q86 -662 86 -575Z" fill="${k.cap}"/><path d="M0 -584 Q70 -600 132 -578 Q70 -566 0 -572Z" fill="${k.cap}"/><path d="M-60 -640 Q-30 -656 6 -654" stroke="#fff" stroke-opacity=".3" stroke-width="9" fill="none" stroke-linecap="round"/>`;
+        else top = `<path d="M-86 -568 Q-82 -654 0 -656 Q82 -654 86 -568 Q62 -616 0 -612 Q-62 -616 -86 -568Z" fill="${hair}"/>`;
+        return `<g id="${id}"><g transform="translate(${x} ${y}) scale(${s * (o.f || 1)} ${s})">${shadow(0, -4, 150, 28, 0.9)}<g class="bob"><g class="cut">
+${leg("legL", -50)}${leg("legR", 6)}${arm("armL", -116)}
+<path d="M-82 -465 Q-92 -300 -72 -240 L72 -240 Q92 -300 82 -465 Q0 -492 -82 -465Z" fill="${k.j}"/>
+<path d="M-30 -478 L0 -440 L30 -478" stroke="${k.tr}" stroke-width="10" fill="none"/><rect x="-78" y="-262" width="156" height="14" fill="${k.tr}"/>
+<path d="M0 -485 Q82 -472 82 -465 Q92 -300 72 -240 L0 -240Z" fill="#000" opacity=".14"/><path d="M-80 -460 Q-90 -330 -76 -260" stroke="#fff" stroke-opacity=".28" stroke-width="7" fill="none"/>
+${o.lanyard ? `<path d="M-30 -478 L-6 -380 M30 -478 L6 -380" stroke="${C.gold}" stroke-width="6"/><rect x="-26" y="-385" width="52" height="64" rx="6" fill="${C.paper}"/>` : ""}
+<rect x="-22" y="-500" width="44" height="40" fill="${sk2}"/>
+<g class="head"><ellipse cx="-82" cy="-556" rx="15" ry="24" fill="${sk2}"/><ellipse cx="82" cy="-556" rx="15" ry="24" fill="${sk2}"/>
+<circle cx="0" cy="-560" r="84" fill="${sk}"/><path d="M8 -643 A84 84 0 0 1 8 -477 Q62 -560 8 -643Z" fill="#000" opacity=".13"/>
+<circle cx="-48" cy="-528" r="14" fill="#E0605A" opacity=".22"/><circle cx="48" cy="-528" r="14" fill="#E0605A" opacity=".22"/>
+<g class="eye"><circle cx="-30" cy="-560" r="17" fill="#fff"/><circle class="pupil" cx="-30" cy="-560" r="8" fill="${C.ink}"/></g>
+<g class="eye"><circle cx="30" cy="-560" r="17" fill="#fff"/><circle class="pupil" cx="30" cy="-560" r="8" fill="${C.ink}"/></g>
+<rect class="browL" x="-50" y="-594" width="38" height="9" rx="4" fill="${hair}"/><rect class="browR" x="12" y="-594" width="38" height="9" rx="4" fill="${hair}"/>
+${mo("smile", '<path d="M-28 -522 Q0 -494 28 -522" stroke="#5E1E16" stroke-width="7" fill="none" stroke-linecap="round"/>')}
+${mo("shout", '<path d="M-30 -530 Q0 -468 30 -530Z" fill="#4A1410"/>')}
+${mo("o", '<ellipse cx="0" cy="-514" rx="13" ry="17" fill="#4A1410"/>')}
+${mo("flat", '<rect x="-20" y="-518" width="40" height="7" rx="3" fill="#5E1E16"/>')}
+${mo("frown", '<path d="M-24 -506 Q0 -526 24 -506" stroke="#5E1E16" stroke-width="7" fill="none" stroke-linecap="round"/>')}
+${top}</g>
+${arm("armR", 78, bat)}${o.extra || ""}</g></g></g></g>`;
+      }
+      // head-and-shoulders fan for crowd close-ups
+      function fan(x, y, s, c, o = {}) {
+        const sk = SK[Math.floor(rnd() * 4)];
+        return `<g class="${o.cls || "fan"}"><g transform="translate(${x} ${y}) scale(${s})"><g class="cut">${o.up ? `<g class="fArm"><rect x="-120" y="-250" width="30" height="190" rx="14" fill="${c}" transform="rotate(-16 -105 -60)"/><circle cx="-150" cy="-245" r="24" fill="${sk}"/><rect x="90" y="-250" width="30" height="190" rx="14" fill="${c}" transform="rotate(16 105 -60)"/><circle cx="150" cy="-245" r="24" fill="${sk}"/></g>` : ""}<path d="M-120 140 Q-120 0 0 -10 Q120 0 120 140Z" fill="${c}"/><path d="M0 -10 Q120 0 120 140 L0 140Z" fill="#000" opacity=".15"/><circle cy="-80" r="66" fill="${sk}"/><path d="M-66 -96 Q-60 -150 0 -152 Q60 -150 66 -96 Q40 -126 0 -122 Q-40 -126 -66 -96Z" fill="#22160F"/><circle cx="-24" cy="-86" r="8" fill="${C.ink}"/><circle cx="24" cy="-86" r="8" fill="${C.ink}"/><path d="M-22 -50 Q0 ${o.angry ? -66 : -6} 22 -50Z" fill="#4A1410"/>${o.angry ? '<path d="M-40 -110 L-10 -100 M40 -110 L10 -100" stroke="#22160F" stroke-width="8" stroke-linecap="round"/>' : ""}</g></g></g>`;
+      }
+      // night stadium backdrop: sky, towers, stands, lit turf
+      function tower(x, y) {
+        let l = ""; for (let r = 0; r < 3; r++) for (let c = 0; c < 5; c++) l += `<circle cx="${x - 80 + c * 40}" cy="${y - 40 + r * 40}" r="14" fill="#FFF6DA"/>`;
+        return `<rect x="${x - 10}" y="${y + 60}" width="20" height="1200" fill="#141831"/><rect x="${x - 112}" y="${y - 72}" width="224" height="144" rx="10" fill="#22283F"/>${l}<g class="lamp">${glow(x, y, 340, 340, "gW", 0.8)}</g>`;
+      }
+      function stadium(h, opt = {}) {
+        let s = `<rect width="1080" height="1920" fill="url(#skyN)"/>`;
+        for (let i = 0; i < 26; i++) s += `<circle cx="${(rnd() * 1080).toFixed(0)}" cy="${(rnd() * (h - 300)).toFixed(0)}" r="${(1.5 + rnd() * 2.5).toFixed(1)}" fill="#fff" opacity="${(0.3 + rnd() * 0.5).toFixed(2)}"/>`;
+        if (!opt.noTowers) s += tower(150, h - 480) + tower(930, h - 520);
+        s += `<path d="M-20 ${h - 230} Q540 ${h - 330} 1100 ${h - 230} V${h + 80} H-20Z" fill="#1A1F3D"/><g class="stands">`;
+        const cols = [C.ind, C.ind, C.pak, C.paper, C.saff, "#5C6C9E"];
+        for (let r = 0; r < 6; r++) for (let c = 0; c < 24; c++) s += `<circle cx="${(c * 46 + (r % 2 ? 23 : 0) + rnd() * 8).toFixed(0)}" cy="${h - 200 + r * 44 - Math.abs(c - 12) * -1.5}" r="14" fill="${cols[Math.floor(rnd() * 6)]}" opacity=".85"/>`;
+        s += `</g><rect y="${h + 60}" width="1080" height="34" fill="#2B3158"/>`;
+        for (let i = 0; i < 6; i++) s += `<rect x="${i * 180 + 8}" y="${h + 64}" width="164" height="26" fill="${[C.saff, C.paper, C.ind, C.gold, C.pak, C.paper][i]}" opacity=".85"/>`;
+        s += `<rect y="${h + 94}" width="1080" height="${1920 - h}" fill="url(#turf)"/>`;
+        for (let i = 0; i < 9; i++) s += `<rect y="${h + 94 + i * 2 * ((1826 - h) / 18)}" width="1080" height="${(1826 - h) / 18}" fill="#fff" opacity=".045"/>`;
+        if (!opt.noTowers) s += `<polygon class="bm" points="90,${h - 470} 210,${h - 470} 760,1920 160,1920" fill="url(#beam)" opacity=".35" style="mix-blend-mode:screen"/><polygon class="bm" points="870,${h - 510} 990,${h - 510} 940,1920 330,1920" fill="url(#beam)" opacity=".35" style="mix-blend-mode:screen"/>`;
+        return s;
+      }
+      function board(id, rows, x = 170, y = 330, w = 740, h = 760) {
+        let b = ""; const n = 22;
+        for (let i = 0; i < n; i++) { b += `<circle class="bulb" cx="${x + 20 + (i * (w - 40)) / (n - 1)}" cy="${y + 20}" r="9" fill="#FFE7A0"/><circle class="bulb" cx="${x + 20 + (i * (w - 40)) / (n - 1)}" cy="${y + h - 20}" r="9" fill="#FFE7A0"/>`; }
+        return `<g id="${id}" class="cut"><rect x="${x - 26}" y="${y + h}" width="22" height="600" fill="#1A1A22"/><rect x="${x + w + 4}" y="${y + h}" width="22" height="600" fill="#1A1A22"/>${sheet(x - 20, y - 20, w + 40, h + 40, "#2A2A33", 6)}<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#101016"/>${b}${rows}</g>`;
+      }
+      function trophy(id, cx, cy, s, cut = true) {
+        return `<g id="${id}" ${cut ? 'class="cut"' : ""}><g transform="translate(${cx} ${cy}) scale(${s})">
+<path d="M-150 -220 Q-268 -222 -246 -116 Q-226 -48 -118 -62" stroke="#B8891F" stroke-width="28" fill="none"/><path d="M150 -220 Q268 -222 246 -116 Q226 -48 118 -62" stroke="#8E6512" stroke-width="28" fill="none"/>
+<path d="M-152 -262 H152 Q152 -40 0 22 Q-152 -40 -152 -262Z" fill="url(#goldG)"/><ellipse cx="0" cy="-262" rx="152" ry="26" fill="#9C7015"/>
+<rect x="-28" y="14" width="56" height="110" fill="url(#goldG)"/><path d="M-112 122 H112 L92 172 H-92Z" fill="url(#goldG)"/>
+<rect x="-142" y="170" width="284" height="112" rx="10" fill="#3B2414"/><rect x="-100" y="200" width="200" height="50" fill="#C9A46A"/>
+<path d="M-112 -236 Q-104 -104 -34 -22" stroke="#FFF6D0" stroke-width="18" fill="none" opacity=".75" stroke-linecap="round"/><circle cx="-70" cy="-180" r="10" fill="#fff" opacity=".9"/></g></g>`;
+      }
+      function confetti(cls, n, y0 = -500, y1 = -40) {
+        let s = ""; const cs = [C.saff, C.paper, C.ind, C.gold, "#6FB3FF", "#fff"];
+        for (let i = 0; i < n; i++) { const x = rnd() * 1080, y = y0 + rnd() * (y1 - y0), w = 14 + rnd() * 14, h = 8 + rnd() * 8; s += `<rect class="${cls}" x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="${w.toFixed(0)}" height="${h.toFixed(0)}" fill="${cs[i % 6]}" transform="rotate(${(rnd() * 180).toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)})"/>`; }
+        return s;
+      }
+      function fw(cls, cx, cy, r, c) {
+        let s = `<g class="${cls}" data-o="${cx} ${cy}" opacity="0">`;
+        for (let i = 0; i < 18; i++) { const a = (i / 18) * Math.PI * 2; s += `<path d="M${(cx + Math.cos(a) * r * 0.3).toFixed(0)} ${(cy + Math.sin(a) * r * 0.3).toFixed(0)} L${(cx + Math.cos(a) * r).toFixed(0)} ${(cy + Math.sin(a) * r).toFixed(0)}" stroke="${c}" stroke-width="9" stroke-linecap="round"/><circle cx="${(cx + Math.cos(a) * r * 1.1).toFixed(0)}" cy="${(cy + Math.sin(a) * r * 1.1).toFixed(0)}" r="7" fill="#fff"/>`; }
+        return s + glow(cx, cy, r * 1.4, r * 1.4, "gWarm", 0.8) + "</g>";
+      }
+      function mosaic(x, y, w, h, n, cls) {
+        let s = `<g class="${cls}">`; const cw = w / n, ch = h / n, cs = ["#C98E62", "#2F6FD6", "#1F8A4C", "#3A3550", "#B07A50", "#5C6C9E", "#E9CF95"];
+        for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) s += `<rect x="${(x + i * cw).toFixed(1)}" y="${(y + j * ch).toFixed(1)}" width="${(cw + 0.6).toFixed(1)}" height="${(ch + 0.6).toFixed(1)}" fill="${cs[Math.floor(rnd() * 7)]}"/>`;
+        return s + "</g>";
+      }
+      // the clip, as drawn inside a 540x1000 frame
+      function footage(p, ui = true) {
+        let s = `<rect width="540" height="1000" fill="#0C1130"/>${glow(80, 160, 200, 200, "gW", 0.3)}${glow(470, 130, 200, 200, "gW", 0.3)}<rect y="470" width="540" height="40" fill="#1A1F3D"/><rect y="510" width="540" height="490" fill="url(#turf)"/>`;
+        s += kid(p + "i", 160, 975, 0.85, { kit: "ind", m: "shout" }) + kid(p + "p", 395, 975, 0.85, { kit: "pak", f: -1, m: "o", skin: SK[2] });
+        s += mosaic(195, 600, 130, 160, 7, p + "mos");
+        if (ui) s += `<rect x="24" y="22" width="150" height="46" rx="8" fill="${C.stamp}"/>${tx(99, 58, 32, "VIRAL", "#fff")}<path d="M500 560 q-24 -26 -40 -8 q-16 18 40 54 q56 -36 40 -54 q-16 -18 -40 8z" fill="#fff" opacity=".9" transform="translate(-20 0)"/><path d="M460 680 h40 v-14 l28 26 l-28 26 v-14 h-40z" fill="#fff" opacity=".9"/><rect x="24" y="960" width="492" height="8" rx="4" fill="#fff" opacity=".35"/><rect class="${p}prog" x="24" y="960" width="492" height="8" rx="4" fill="#E0241B"/>`;
+        return s;
+      }
+      function phone(id, cx, cy, w, inner) {
+        const h = w * 1.95, x = cx - w / 2, y = cy - h / 2, sx = x + w * 0.05, sy = y + w * 0.09, sw = w * 0.9, sh = h - w * 0.18;
+        return `<g id="${id}"><g class="cut"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${w * 0.12}" fill="#17181F"/><rect x="${x + 3}" y="${y + 3}" width="${w - 6}" height="${h - 6}" rx="${w * 0.115}" fill="none" stroke="#4A4C5C" stroke-width="3"/></g><svg x="${sx}" y="${sy}" width="${sw}" height="${sh}" viewBox="0 0 540 1000" preserveAspectRatio="xMidYMid slice">${inner}</svg><rect x="${cx - w * 0.14}" y="${y + w * 0.03}" width="${w * 0.28}" height="${w * 0.035}" rx="${w * 0.017}" fill="#000"/><path d="M${x + w * 0.08} ${y + w * 0.12} L${x + w * 0.55} ${y + w * 0.12} L${x + w * 0.08} ${y + h * 0.42}Z" fill="#fff" opacity=".07"/></g>`;
+      }
+      const stamp = (id, cx, cy, l1, l2, rot = -12) => `<g id="${id}"><g transform="rotate(${rot} ${cx} ${cy})"><rect x="${cx - 250}" y="${cy - 95}" width="500" height="${l2 ? 190 : 140}" rx="16" fill="rgba(246,241,228,.85)" stroke="${C.stamp}" stroke-width="12"/>${tx(cx, cy + (l2 ? 0 : 20), 84, l1, C.stamp)}${l2 ? tx(cx, cy + 66, 46, l2, C.stamp) : ""}</g></g>`;
+      const vf = (p) => `<path d="M70 330V250H150M930 250H1010V330M70 1330V1410H150M930 1410H1010V1330" stroke="${C.paper}" stroke-width="10" fill="none"/><rect x="92" y="272" width="200" height="66" rx="8" fill="#1B1B1B"/><circle class="${p}rec" cx="125" cy="305" r="20" fill="#E0241B"/>${tx(160, 324, 52, "REC", C.paper, "start")}`;
+      const jag = (id, cx, cy, r, str, fill, fg) => { let pts = []; for (let i = 0; i < 18; i++) { const a = (i / 18) * Math.PI * 2, rr = i % 2 ? r * 0.72 : r * (0.95 + rnd() * 0.15); pts.push(`${(cx + Math.cos(a) * rr * 1.25).toFixed(0)},${(cy + Math.sin(a) * rr).toFixed(0)}`); } return `<g id="${id}" class="cut" opacity="0"><polygon points="${pts.join(" ")}" fill="${fill}"/>${tx(cx, cy + r * 0.3, r * 0.8, str, fg)}</g>`; };
+      const pointer = (id, x, y, s, f, c, sk) => `<g id="${id}" class="cut"><g transform="translate(${x} ${y}) scale(${s * f} ${s})"><rect x="-760" y="-48" width="700" height="96" fill="${c}"/><rect x="-90" y="-64" width="140" height="128" rx="42" fill="${sk}"/><rect x="30" y="-58" width="150" height="38" rx="19" fill="${sk}"/><path d="M-60 0 H30" stroke="#000" stroke-opacity=".15" stroke-width="6"/></g></g>`;
+      function desk(p, label, wall) {
+        return `<rect width="1080" height="1920" fill="${wall}"/><rect y="1180" width="1080" height="740" fill="#2A2018"/>
+<g class="cut"><rect x="620" y="300" width="360" height="460" fill="#1E2236"/><rect x="636" y="316" width="328" height="428" fill="#8FA9D6"/>${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => `<rect x="636" y="${330 + i * 52}" width="328" height="24" fill="#D7DDE8"/>`).join("")}</g>
+<polygon points="636,316 964,316 760,1500 140,1500" fill="url(#beam)" opacity=".28" style="mix-blend-mode:screen"/>
+<g class="cut"><circle cx="250" cy="450" r="120" fill="${C.paper}"/><circle cx="250" cy="450" r="104" fill="#fff"/>${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => `<rect x="246" y="352" width="8" height="18" fill="${C.ink}" transform="rotate(${i * 30} 250 450)"/>`).join("")}<rect id="${p}hr" x="245" y="390" width="10" height="64" rx="5" fill="${C.ink}"/><rect id="${p}mn" x="247" y="358" width="6" height="96" rx="3" fill="${C.stamp}"/><circle cx="250" cy="450" r="10" fill="${C.ink}"/></g>
+<g class="cut"><path d="M380 720 Q380 640 540 640 Q700 640 700 720 V1060 H380Z" fill="#3A2A22"/><path d="M540 640 Q700 640 700 720 V1060 H540Z" fill="#000" opacity=".2"/></g>
+${shadow(540, 1300, 520, 60)}
+<g class="cut"><rect x="100" y="1010" width="880" height="44" fill="#9C6A3E"/><rect x="120" y="1054" width="840" height="300" fill="url(#wood)"/><rect x="100" y="1010" width="880" height="10" fill="#C9935E"/></g>
+<g class="cut"><polygon points="370,1010 710,1010 690,900 390,900" fill="#121218"/>${tx(540, 985, 70, label, C.gold)}</g>
+<g class="cut"><rect x="790" y="960" width="110" height="52" rx="10" fill="#1B1B22"/><rect x="800" y="968" width="90" height="36" rx="6" fill="#33364A"/></g>
+<g class="cut"><rect x="200" y="960" width="130" height="52" fill="${C.paper}"/><rect x="214" y="946" width="130" height="52" fill="#EDE5D0"/></g>`;
+      }
+
+      // ---------- scenes ----------
+      reseed(3);
+      put("a1", svg(stadium(820) + darkV() +
+        board("bd1", `${tx(540, 470, 76, "WICKETS LEFT", C.gold, "middle", 'letter-spacing="6"')}<g id="n1">${glow(540, 830, 330, 330, "gWarm", 0.55)}${tx(540, 1010, 470, "1", "#FF5A3C")}</g>`) +
+        `<rect id="dk1" width="1080" height="1920" fill="#03040A" opacity=".8"/>`, "#070B22"));
+
+      reseed(5);
+      put("a2", svg(
+        `<g id="a2L"><polygon points="${torn(-40, -40, 610, 2000, 0, 60).replace(/(570\.0,[0-9.-]+)/g, (m) => m)}" fill="${C.indD}"/>${glow(200, 300, 520, 620, "gWarm", 0.55)}</g>` +
+        `<g id="a2R"><polygon points="560,-40 1120,-40 1120,1960 520,1960 580,1500 500,1100 590,700 510,300" fill="${C.pakD}"/>${glow(880, 300, 520, 620, "gCool", 0.55)}</g>` +
+        `<path d="M560,-40 510,300 590,700 500,1100 580,1500 520,1960" stroke="${C.gold}" stroke-width="16" fill="none"/>` +
+        kid("a2i", 290, 1420, 0.95, { kit: "ind", helmet: 1, pads: 1, bat: 1, m: "flat" }) +
+        kid("a2p", 800, 1420, 0.95, { kit: "pak", f: -1, m: "flat", skin: SK[2] }) +
+        tag("a2t1", 60, 240, 400, 110, C.ink, "INDIA", C.saff, 84, -4) + tag("a2t2", 600, 240, 420, 110, C.ink, "PAKISTAN", "#9BE3B4", 84, 4) +
+        `<g id="a2vs" class="cut"><circle cx="545" cy="560" r="96" fill="${C.stamp}"/>${tx(545, 596, 100, "VS", C.paper)}</g>`, C.indD));
+
+      reseed(7);
+      let spk = ""; for (let i = 0; i < 9; i++) { const x = 220 + rnd() * 640, y = 380 + rnd() * 700; spk += `<path class="spk" data-o="${x.toFixed(0)} ${y.toFixed(0)}" d="M${x.toFixed(0)} ${(y - 30).toFixed(0)} L${(x + 8).toFixed(0)} ${(y - 8).toFixed(0)} L${(x + 30).toFixed(0)} ${y.toFixed(0)} L${(x + 8).toFixed(0)} ${(y + 8).toFixed(0)} L${x.toFixed(0)} ${(y + 30).toFixed(0)} L${(x - 8).toFixed(0)} ${(y + 8).toFixed(0)} L${(x - 30).toFixed(0)} ${y.toFixed(0)} L${(x - 8).toFixed(0)} ${(y - 8).toFixed(0)}Z" fill="#FFF3C4" opacity="0"/>`; }
+      put("a3", svg(rays("a3r", 540, 760, 24, "#1E1838") +
+        `<polygon points="440,-20 640,-20 900,1400 180,1400" fill="url(#beam)" opacity=".5" style="mix-blend-mode:screen"/>` + `<ellipse cx="540" cy="1230" rx="420" ry="80" fill="#2A2350"/>` + glow(540, 1220, 420, 90, "gWarm", 0.7) + shadow(540, 1225, 240, 34) +
+        trophy("a3t", 540, 930, 1.05) + spk +
+        tag("a3tg", 210, 1290, 660, 110, C.gold, "U-19 ASIA CUP", C.ink, 80, -2) +
+        stamp("a3f", 760, 330, "FINAL", "", -10), "#120E24"));
+
+      reseed(9);
+      put("b1", svg(stadium(560) +
+        `<polygon points="470,654 610,654 820,1920 260,1920" fill="#C9AE74"/><polygon points="470,654 610,654 820,1920 260,1920" fill="url(#gW)" opacity=".25" style="mix-blend-mode:screen"/><path d="M445 760 H635 M330 1600 H750" stroke="#fff" stroke-width="8" opacity=".85"/>` +
+        `<g class="cut"><rect x="524" y="690" width="7" height="60" fill="#F3E3C0"/><rect x="537" y="690" width="7" height="60" fill="#F3E3C0"/><rect x="550" y="690" width="7" height="60" fill="#F3E3C0"/></g>` +
+        kid("b1f", 610, 760, 0.17, { kit: "ind", helmet: 1, pads: 1, bat: 1 }) +
+        `<g class="cut"><rect x="500" y="1440" width="18" height="190" fill="#F3E3C0"/><rect x="531" y="1440" width="18" height="190" fill="#F3E3C0"/><rect x="562" y="1440" width="18" height="190" fill="#F3E3C0"/></g>` +
+        kid("b1n", 380, 1720, 0.72, { kit: "ind", helmet: 1, pads: 1, bat: 1 }) +
+        tag("b1t", 290, 240, 500, 110, C.stamp, "LAST PAIR", C.paper, 80, -3) +
+        `<rect id="b1hb" width="1080" height="1920" fill="url(#gRed)" opacity="0"/>`, "#070B22"));
+
+      reseed(11);
+      let sl = ""; for (let i = 0; i < 14; i++) sl += `<rect class="b2sl" x="${(rnd() * 1080).toFixed(0)}" y="${(900 + rnd() * 800).toFixed(0)}" width="${(120 + rnd() * 200).toFixed(0)}" height="6" rx="3" fill="#fff" opacity=".35"/>`;
+      put("b2", svg(stadium(700, { noTowers: 1 }) + glow(540, 300, 700, 400, "gW", 0.35) +
+        `<rect y="1230" width="1080" height="180" fill="#C9AE74"/><path d="M0 1240 H1080 M0 1400 H1080" stroke="#fff" stroke-width="6" opacity=".7"/>` + sl +
+        kid("b2a", 200, 1380, 0.62, { kit: "ind", helmet: 1, pads: 1, bat: 1, m: "shout" }) +
+        kid("b2b", 900, 1330, 0.55, { kit: "ind", helmet: 1, pads: 1, bat: 1, f: -1, m: "shout", skin: SK[1] }), "#070B22"));
+
+      reseed(13);
+      let b3 = `<rect width="1080" height="1920" fill="#0B0E26"/>` + glow(300, 120, 520, 360, "gW", 0.75) + glow(860, 160, 420, 300, "gW", 0.6);
+      [[700, 0.55, 9], [1000, 0.78, 7], [1380, 1.12, 5]].forEach(([y, s, n], r) => {
+        b3 += `<g class="b3row${r}">`;
+        for (let i = 0; i < n; i++) b3 += fan(((i + 0.5) * 1080) / n + (r % 2 ? 40 : -20), y + (i % 2) * 30, s, [C.ind, C.ind, C.pak, C.saff, C.ind, "#5C6C9E"][(i + r) % 6], { up: (i + r) % 2 === 0, cls: "fan b3f" });
+        b3 += "</g>";
+        if (r === 1) b3 += `<g id="b3flag" class="cut"><rect x="160" y="420" width="12" height="560" fill="#3A2A22"/><polygon points="172,420 470,470 172,560" fill="${C.saff}"/><polygon points="172,470 470,470 172,520" fill="#fff" opacity=".0"/></g><g id="b3flag2" class="cut"><rect x="880" y="460" width="12" height="520" fill="#3A2A22"/><polygon points="880,460 600,505 880,590" fill="${C.ind}"/></g>`;
+      });
+      put("b3", svg(b3 + darkV(0.6), "#0B0E26"));
+
+      reseed(15);
+      put("c1", svg(`<rect width="1080" height="1920" fill="#0A0D24"/>` + glow(860, 300, 600, 600, "gW", 0.9) + glow(860, 300, 160, 160, "gW", 1) +
+        `<rect y="1500" width="1080" height="420" fill="url(#turf)"/>` +
+        `<g id="c1ball" class="cut" data-o="860 320"><circle cx="860" cy="320" r="34" fill="${C.red}"/><path d="M846 288 Q872 320 846 352" stroke="${C.paper}" stroke-width="3" stroke-dasharray="5 4" fill="none"/></g>` +
+        kid("c1k", 430, 1900, 1.45, { kit: "ind", helmet: 1, pads: 1, bat: 1, m: "flat" }) +
+        `<rect id="c1fl" width="1080" height="1920" fill="#fff" opacity="0"/>`, "#0A0D24"));
+
+      reseed(17);
+      let jump = ""; for (let i = 0; i < 9; i++) jump += `<g class="c2j"><circle cx="${60 + i * 120}" cy="${1640 + (i % 2) * 30}" r="50" fill="#06081A"/><path d="M${-20 + i * 120} ${1920} Q${-20 + i * 120} ${1690 + (i % 2) * 30} ${60 + i * 120} ${1690 + (i % 2) * 30} Q${140 + i * 120} ${1690 + (i % 2) * 30} ${140 + i * 120} 1920Z" fill="#06081A"/>${i % 2 ? "" : `<rect x="${i * 120 + 10}" y="${1480}" width="22" height="150" rx="10" fill="#06081A" transform="rotate(-14 ${i * 120 + 21} 1620)"/><rect x="${i * 120 + 92}" y="1480" width="22" height="150" rx="10" fill="#06081A" transform="rotate(14 ${i * 120 + 103} 1620)"/>`}</g>`;
+      put("c2", svg(`<rect width="1080" height="1920" fill="url(#skyN)"/>` +
+        fw("c2fw", 300, 420, 200, C.saff) + fw("c2fw", 780, 330, 240, "#fff") + fw("c2fw", 560, 640, 170, "#6FB3FF") + fw("c2fw", 230, 760, 150, C.gold) + fw("c2fw", 860, 700, 190, "#9BE3B4") +
+        `<rect y="1180" width="1080" height="80" fill="#2B3158"/>${[0, 1, 2, 3, 4, 5].map((i) => `<rect x="${i * 180 + 8}" y="1192" width="164" height="56" fill="${[C.saff, C.paper, C.ind, C.gold, C.pak, C.paper][i]}"/>`).join("")}<rect y="1260" width="1080" height="660" fill="url(#turf)"/>` +
+        `<path d="M-40 1420 Q540 1330 1120 1420" stroke="#fff" stroke-width="18" fill="none"/>` +
+        `<g id="c2ball" class="cut"><circle cx="540" cy="1360" r="30" fill="${C.red}"/></g>` + jump, "#070B22"));
+
+      reseed(19);
+      put("c3", svg(stadium(820) + board("bd3", `${tx(540, 480, 70, "RESULT", C.gold, "middle", 'letter-spacing="8"')}<g id="c3w">${tx(540, 720, 190, "INDIA WIN", "#FFE7A0")}</g><g id="c3b">${glow(540, 900, 380, 140, "gWarm", 0.6)}${tx(540, 960, 120, "BY 1 WICKET", "#FF5A3C")}</g>`) + confetti("c3cf", 70), "#070B22"));
+
+      reseed(21);
+      put("c4", svg(stadium(560) +
+        `<g id="c4w">` + kid("c4k1", 0, 1010, 0.34, { kit: "ind", m: "shout", skin: SK[1] }) + kid("c4k2", 0, 1210, 0.5, { kit: "ind", m: "shout", skin: SK[2] }) +
+        kid("c4k3", 0, 1480, 0.7, { kit: "ind", m: "shout", helmet: 1, pads: 1, bat: 1 }) + kid("c4k4", 0, 1860, 0.95, { kit: "ind", m: "shout", skin: SK[3] }) + `</g>` + confetti("c4cf", 60), "#070B22"));
+
+      reseed(23);
+      put("c5", svg(`<rect width="1080" height="1920" fill="url(#skyN)"/>` + glow(540, 700, 760, 760, "gWarm", 0.75) + glow(150, 200, 300, 300, "gW", 0.7) + glow(930, 160, 300, 300, "gW", 0.7) +
+        `<rect y="1200" width="1080" height="720" fill="url(#turf)"/>` +
+        kid("c5a", 360, 1720, 1.05, { kit: "ind", m: "shout", helmet: 1, pads: 1, bat: 1 }) + kid("c5b", 730, 1760, 1.0, { kit: "ind", f: -1, m: "shout", skin: SK[2] }) + confetti("c5cf", 80), "#070B22"));
+
+      reseed(25);
+      const celeb = `<rect width="540" height="1000" fill="#151B44"/>${glow(270, 380, 420, 420, "gWarm", 0.7)}<rect y="620" width="540" height="380" fill="url(#turf)"/>` + kid("d1k1", 180, 930, 0.62, { kit: "ind", m: "shout" }) + kid("d1k2", 370, 950, 0.6, { kit: "ind", m: "shout", f: -1, skin: SK[1] }) + confetti("d1cf", 30, 0, 600);
+      put("d1", svg(`<rect width="1080" height="1920" fill="#121628"/>` + glow(540, 860, 620, 760, "gCool", 0.7) +
+        `<rect y="1350" width="1080" height="570" fill="#2A2420"/>` + shadow(540, 1380, 420, 50) +
+        phone("d1ph", 540, 860, 560, `<g id="d1c">${celeb}</g><g id="d1v">${footage("d1f")}</g>`) +
+        `<g class="cut" id="d1th"><path d="M560 1500 Q600 1260 700 1240 Q790 1230 800 1330 Q810 1460 760 1580 L780 1920 H520Z" fill="${SK[0]}"/><path d="M650 1250 Q700 1236 720 1280" stroke="#9E6A44" stroke-width="6" fill="none"/></g>` +
+        `<g id="d1sh" class="cut" opacity="0"><circle cx="870" cy="560" r="64" fill="${C.stamp}"/><path d="M842 560 h34 v-16 l30 26 l-30 26 v-16 h-34z" fill="#fff"/></g>`, "#121628"));
+
+      reseed(27);
+      put("d2", svg(`<rect width="1080" height="1920" fill="#0E1020"/>` + phone("d2ph", 540, 960, 900, footage("d2f")) +
+        tag("d2t", 140, 1180, 420, 90, C.saff, "INDIAN PLAYER", C.ink, 56, -3), "#0E1020"));
+
+      reseed(27);
+      put("d3", svg(`<svg x="0" y="0" width="1080" height="1920" viewBox="0 0 540 1000" preserveAspectRatio="xMidYMid slice">${footage("d3f", false)}</svg>` +
+        `<g id="d3q" class="cut">${tx(480, 900, 260, "?", C.paper)}</g>` + vf("d3") +
+        tag("d3t", 560, 1140, 470, 90, "#9BE3B4", "PAKISTANI PLAYER", C.ink, 56, 3), "#0E1020"));
+
+      reseed(29);
+      put("d4", svg(`<rect width="1080" height="1920" fill="#07080F"/>` + glow(540, 800, 520, 620, "gW", 0.3) +
+        `<g class="cut">${mosaic(290, 520, 500, 560, 10, "d4mos")}</g>` +
+        `<g id="d4mg" class="cut"><circle cx="540" cy="760" r="190" fill="#BFD9E6" opacity=".25"/><circle cx="540" cy="760" r="190" fill="none" stroke="#2B2B2B" stroke-width="34"/><rect x="660" y="900" width="60" height="320" rx="24" fill="#2B2B2B" transform="rotate(-38 690 900)"/><path d="M430 680 Q470 620 540 610" stroke="#fff" stroke-width="16" fill="none" opacity=".6" stroke-linecap="round"/></g>` +
+        stamp("d4s", 540, 1260, "ALLEGED", "NOT CONFIRMED", -6), "#07080F"));
+
+      reseed(31);
+      let ph = "";
+      const mini = (i) => `<rect width="540" height="1000" fill="#0C1130"/><rect y="510" width="540" height="490" fill="#2C5628"/>` + mosaic(150, 420, 240, 260, 6, "e1m") + `<rect x="24" y="22" width="150" height="46" rx="8" fill="${C.stamp}"/>${tx(99, 58, 32, "VIRAL", "#fff")}<path d="M240 780 L320 830 L240 880Z" fill="#fff" opacity=".85"/>`;
+      ph += `<g class="e1s0">${phone("e1p0", 540, 820, 420, mini(0))}</g>`;
+      [[300, 560], [780, 560], [300, 1150], [780, 1150]].forEach(([x, y], i) => (ph += `<g class="e1s1" data-o="${x} ${y}">${phone("e1q" + i, x, y, 300, mini(i))}<circle class="e1n" cx="${x + 130}" cy="${y - 280}" r="34" fill="${C.stamp}"/></g>`));
+      for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) { const x = 200 + c * 340, y = 380 + r * 470; ph += `<g class="e1s2" data-o="${x} ${y}">${phone("e1r" + r + c, x, y, 220, mini(r * 3 + c))}<circle cx="${x + 95}" cy="${y - 205}" r="26" fill="${C.stamp}"/></g>`; }
+      let arrows = ""; for (let i = 0; i < 8; i++) arrows += `<path class="e1a" d="M0 0 h70 v-26 l48 44 l-48 44 v-26 h-70z" fill="${C.paper}" transform="translate(${(rnd() * 900).toFixed(0)} ${(300 + rnd() * 1100).toFixed(0)})" opacity="0"/>`;
+      put("e1", svg(`<rect width="1080" height="1920" fill="#141A36"/>` + [...Array(12)].map((_, i) => `<path d="M0 ${i * 170} H1080 M${i * 100} 0 V1920" stroke="#fff" stroke-opacity=".04" stroke-width="3"/>`).join("") + glow(540, 860, 700, 900, "gCool", 0.5) + ph + arrows +
+        `<g id="e1tr" class="cut"><g transform="rotate(-6 540 210)">${sheet(170, 150, 740, 130, C.stamp, 8)}${tx(540, 250, 104, "TRENDING", C.paper)}</g></g>`, "#141A36"));
+
+      reseed(33);
+      let e2 = `<polygon points="-20,-20 560,-20 500,1960 -20,1960" fill="${C.indD}"/>${glow(200, 500, 520, 700, "gWarm", 0.45)}<polygon points="560,-20 1100,-20 1100,1960 500,1960" fill="${C.pakD}"/>${glow(880, 500, 520, 700, "gCool", 0.45)}`;
+      e2 += `<g id="e2L">` + fan(150, 1150, 0.95, C.ind, { angry: 1, cls: "fan e2f" }) + fan(380, 1350, 1.05, C.saff, { angry: 1, cls: "fan e2f" }) + fan(140, 1560, 1.1, C.ind, { angry: 1, up: 1, cls: "fan e2f" }) + `</g>`;
+      e2 += `<g id="e2R">` + fan(930, 1150, 0.95, C.pak, { angry: 1, cls: "fan e2f" }) + fan(700, 1350, 1.05, "#9BE3B4", { angry: 1, cls: "fan e2f" }) + fan(940, 1560, 1.1, C.pak, { angry: 1, up: 1, cls: "fan e2f" }) + `</g>`;
+      e2 += jag("e2b0", 250, 520, 120, "#@!", C.paper, C.stamp) + jag("e2b1", 820, 460, 120, "!!", C.paper, C.stamp) + jag("e2b2", 300, 820, 100, "?!", C.gold, C.ink) + jag("e2b3", 790, 800, 110, "#@!", C.gold, C.ink) + jag("e2b4", 540, 300, 100, "!!!", C.stamp, C.paper);
+      e2 += `<polygon id="e2z" points="560,520 470,820 560,820 470,1150 640,760 550,760 640,520" fill="#FFE7A0" opacity="0"/>`;
+      e2 += pointer("e2pL", 520, 880, 1, 1, C.ind, SK[0]) + pointer("e2pR", 560, 950, 1, -1, C.pak, SK[2]);
+      put("e2", svg(e2, C.indD));
+
+      reseed(35);
+      const field = (p) => `<rect width="1080" height="1920" fill="#0C1130"/>${glow(160, 300, 420, 420, "gW", 0.6)}${glow(930, 260, 420, 420, "gW", 0.6)}<rect y="940" width="1080" height="80" fill="#1A1F3D"/><rect y="1020" width="1080" height="900" fill="url(#turf)"/>`;
+      put("f1", svg(field("f1") + kid("f1i", 300, 1640, 0.82, { kit: "ind", m: "shout" }) + kid("f1p", 800, 1640, 0.82, { kit: "pak", f: -1, m: "o", skin: SK[2] }) +
+        kid("f1s", 540, 1700, 0.98, { kit: "staff", lanyard: 1, m: "flat", skin: SK[1], hair: "#3A3A3A" }) + vf("f1") +
+        tag("f1t", 290, 400, 500, 100, C.gold, "SUPPORT STAFF", C.ink, 66, -3), "#0C1130"));
+      put("f2", svg(field("f2") + kid("f2i", 330, 1700, 0.95, { kit: "ind", m: "shout" }) + kid("f2p", 820, 1700, 0.95, { kit: "pak", f: -1, m: "flat", skin: SK[2] }) +
+        kid("f2s", 440, 1760, 1.1, { kit: "staff", lanyard: 1, m: "flat", skin: SK[1], hair: "#3A3A3A" }) + vf("f2") + `<g id="f2gap" opacity="0"><path d="M610 900 V1700" stroke="${C.paper}" stroke-width="10" stroke-dasharray="30 22"/></g>`, "#0C1130"));
+
+      reseed(37);
+      const bench = `<rect width="1080" height="1920" fill="#120D0A"/><polygon points="420,-20 660,-20 960,1500 120,1500" fill="url(#beam)" opacity=".45" style="mix-blend-mode:screen"/>${glow(540, 1200, 520, 200, "gWarm", 0.6)}<g class="cut"><rect x="60" y="1220" width="960" height="700" fill="url(#wood)"/><rect x="40" y="1190" width="1000" height="50" fill="#9C6A3E"/></g>`;
+      put("g1", svg(bench + `<g class="cut"><ellipse cx="540" cy="1180" rx="160" ry="34" fill="#3B2414"/><rect x="380" y="1120" width="320" height="60" fill="#5A3A22"/></g>` +
+        `<g id="g1gv" class="cut" data-o="540 1010"><rect x="520" y="760" width="40" height="300" rx="12" fill="#8A5A2B"/><rect x="420" y="640" width="240" height="130" rx="22" fill="#6B3E1F"/><rect x="440" y="640" width="30" height="130" fill="#C9A46A"/><rect x="610" y="640" width="30" height="130" fill="#C9A46A"/></g>` +
+        `<g id="g1q" class="cut" data-o="540 420">${tx(540, 560, 380, "?", C.gold)}</g>` + tag("g1t", 340, 1300, 400, 100, C.paper, "VERDICT", C.ink, 72, -2), "#120D0A"));
+      let tw = `<g id="g2tw" class="cut"><circle cx="0" cy="0" r="70" fill="none" stroke="#C9A46A" stroke-width="8"/>`;
+      for (let i = 0; i < 9; i++) tw += `<path d="M${(rnd() * 120 - 60).toFixed(0)} ${(rnd() * 120 - 60).toFixed(0)} Q${(rnd() * 120 - 60).toFixed(0)} ${(rnd() * 120 - 60).toFixed(0)} ${(rnd() * 120 - 60).toFixed(0)} ${(rnd() * 120 - 60).toFixed(0)}" stroke="#E9D6A8" stroke-width="6" fill="none"/>`;
+      tw += "</g>";
+      put("g2", svg(`<rect width="1080" height="1920" fill="#0F0C14"/><polygon points="450,-20 630,-20 820,1400 260,1400" fill="url(#beam)" opacity=".5" style="mix-blend-mode:screen"/>${glow(540, 1340, 420, 110, "gWarm", 0.7)}<rect y="1360" width="1080" height="560" fill="#1C1620"/>` + shadow(540, 1370, 260, 40) +
+        `<g class="cut"><polygon points="380,900 700,900 660,1370 420,1370" fill="#3A2A22"/><rect x="360" y="870" width="360" height="40" fill="#5A3A22"/><rect x="535" y="700" width="10" height="180" fill="#2B2B2B"/><ellipse cx="540" cy="690" rx="30" ry="42" fill="#2B2B2B"/></g>` +
+        `<g transform="translate(-200 1300)">${tw}</g>` + stamp("g2s", 540, 440, "NO VERDICT", "AS OF 16 NOV 2026", -8), "#0F0C14"));
+      put("g3", svg(desk("g3", "ICC", "#30364F") + stamp("g3s", 540, 620, "NO STATEMENT", "", -9), "#30364F"));
+      put("g4", svg(desk("g4", "BCCI", "#3C3046") + `<g id="g4ty" class="cut" opacity="0">${sheet(700, 640, 260, 120, C.paper, 6)}<circle class="g4d" cx="770" cy="700" r="16" fill="#777"/><circle class="g4d" cx="830" cy="700" r="16" fill="#777"/><circle class="g4d" cx="890" cy="700" r="16" fill="#777"/></g>` + stamp("g4s", 520, 640, "NO STATEMENT", "", 7), "#3C3046"));
+
+      reseed(39);
+      let row = ""; ["ind", "pak", "ind", "pak", "ind"].forEach((k, i) => (row += kid("h1k" + i, 140 + i * 200, 1420 + (i % 2) * 30, 0.56, { kit: k, m: i % 2 ? "flat" : "frown", skin: SK[i % 4], f: i < 2 ? 1 : -1 })));
+      put("h1", svg(`<rect width="1080" height="1920" fill="url(#dusk)"/>` + glow(540, 1020, 380, 380, "gWarm", 0.9) + `<path d="M-20 1100 Q300 1020 600 1080 Q860 1130 1100 1060 V1960 H-20Z" fill="#3E5A2E"/><path d="M-20 1220 Q540 1150 1100 1220 V1960 H-20Z" fill="#2E4A24"/>` + row +
+        stamp("h1s", 540, 520, "UNDER 19", "", -6), "#3B2A5E"));
+      put("h2", svg(stadium(700) + glow(540, 760, 700, 700, "gWarm", 0.6) + fw("h2fw", 220, 300, 170, C.saff) + fw("h2fw", 860, 260, 190, "#fff") +
+        kid("h2k", 540, 1840, 1.2, { kit: "ind", m: "smile", extra: trophy("h2t", 0, -860, 0.6, false) }) + confetti("h2cf", 60), "#070B22"));
+
+      reseed(41);
+      const polaroid = `<g id="h3po" class="cut" data-o="540 760"><rect x="270" y="420" width="540" height="660" fill="${C.paper}"/><svg x="300" y="450" width="480" height="500" viewBox="0 0 1080 1125" preserveAspectRatio="xMidYMid slice"><rect width="1080" height="1125" fill="url(#skyN)"/>${glow(540, 500, 600, 600, "gWarm", 0.7)}<rect y="760" width="1080" height="400" fill="url(#turf)"/>${trophy("h3tt", 540, 560, 0.9, false)}</svg>${tx(540, 1040, 52, "FINAL · ONE WICKET", C.ink)}</g>`;
+      put("h3", svg(`<rect width="1080" height="1920" fill="#0E1020"/><polygon id="h3sp" points="440,-20 640,-20 980,1700 100,1700" fill="url(#beam)" opacity=".45" style="mix-blend-mode:screen"/>` + `<rect y="1500" width="1080" height="420" fill="#1A1626"/>` +
+        phone("h3ph", 600, 1000, 600, footage("h3f")) + polaroid, "#0E1020"));
+
+      reseed(91);
+      document.getElementById("wipe").innerHTML = `<svg viewBox="0 0 1500 2300" width="1500" height="2300" xmlns="http://www.w3.org/2000/svg"><polygon id="wp" points="${torn(20, 20, 1460, 2260, 60, 90)}" fill="${C.paper}"/></svg>`;
+      let mt = ""; for (let i = 0; i < 22; i++) { const s = 4 + rnd() * 9; mt += `<div class="mote" style="left:${(rnd() * 1080).toFixed(0)}px;top:${(200 + rnd() * 1700).toFixed(0)}px;width:${s.toFixed(0)}px;height:${s.toFixed(0)}px;opacity:${(0.4 + rnd() * 0.45).toFixed(2)}"></div>`; }
+      document.getElementById("motes").innerHTML = mt;
+
+      // ---------- timeline (cut to pauses in assets/voiceover.mp3) ----------
+      const tl = gsap.timeline({ paused: true });
+      const CC = "50% 50%";
+      gsap.utils.toArray("[data-o]").forEach((el) => gsap.set(el, { svgOrigin: el.dataset.o }));
+      gsap.set(".legL,.legR,.armL,.armR", { transformOrigin: "50% 0%" });
+      gsap.set(".head", { transformOrigin: "50% 90%" });
+      gsap.set(".eye,.pupil,.browL,.browR,.cut,[id$='s'],.fan", { transformOrigin: CC });
+      const pop = (sel, t, d = 0.22) => tl.fromTo(sel, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: d, ease: "back.out(2.2)", immediateRender: false }, t);
+      const slam = (sel, t, r = 0) => tl.fromTo(sel, { scale: 3, opacity: 0, rotation: r }, { scale: 1, opacity: 1, rotation: 0, duration: 0.14, ease: "power4.in", immediateRender: false }, t);
+      const hide = (sel, t) => tl.set(sel, { opacity: 0 }, t);
+      const shake = (sel, t, a = 22) => tl.to(sel, { x: a, y: -a * 0.6, duration: 0.04 }, t).to(sel, { x: -a * 0.8, y: a * 0.5, duration: 0.04 }, t + 0.04).to(sel, { x: a * 0.4, y: a * 0.3, duration: 0.04 }, t + 0.08).to(sel, { x: 0, y: 0, duration: 0.05 }, t + 0.12);
+      const zoom = (id, t, d, from, to, origin = CC, ease = "none") => tl.fromTo(`#${id} .cam > svg`, { scale: from }, { scale: to, duration: d, ease, transformOrigin: origin, immediateRender: false }, t);
+      // every shot lands with a quick punch-in settle, then keeps drifting (no static frames)
+      const enter = (id, t, d, o = "50% 45%", z = 1.07, p = 1.14) => { zoom(id, t, 0.3, p, 1, o, "power3.out"); zoom(id, t + 0.3, d - 0.3, 1, z, o); };
+      function face(id, t, o, d = 0.1) {
+        const q = (s) => `#${id} ${s}`;
+        if (o.m) { tl.set(q(".m"), { opacity: 0 }, t); tl.set(q(".m-" + o.m), { opacity: 1 }, t + 0.001); }
+        if (o.b) { tl.to(q(".browL"), { rotation: o.b[0], y: o.b[2] || 0, duration: d }, t); tl.to(q(".browR"), { rotation: o.b[1], y: o.b[2] || 0, duration: d }, t); }
+        if (o.p) tl.to(q(".pupil"), { x: o.p[0], y: o.p[1], duration: d }, t);
+      }
+      const blink = (id, ts) => ts.forEach((t) => tl.to(`#${id} .eye`, { scaleY: 0.1, duration: 0.05, yoyo: true, repeat: 1 }, t));
+      const breathe = (id, t, d, a = 8, p = 0.7) => tl.fromTo(`#${id} .bob`, { y: 0 }, { y: -a, duration: p / 2, yoyo: true, repeat: Math.max(1, Math.round((2 * d) / p) - 1), ease: "sine.inOut", immediateRender: false }, t);
+      function run(id, t, d, p = 0.16, arms = true) {
+        const n = Math.max(2, Math.round(d / p)), q = (s) => `#${id} ${s}`;
+        const sw = (s, a) => tl.fromTo(q(s), { rotation: -a }, { rotation: a, duration: p, repeat: n - 1, yoyo: true, ease: "sine.inOut", immediateRender: false }, t);
+        sw(".legL", 34); sw(".legR", -34);
+        if (arms) { sw(".armL", -40); sw(".armR", 40); }
+        tl.fromTo(q(".bob"), { y: 0 }, { y: -26, duration: p / 2, repeat: 2 * n - 1, yoyo: true, ease: "sine.out", immediateRender: false }, t);
+      }
+      function cheer(id, t, d, hold = false) {
+        const q = (s) => `#${id} ${s}`;
+        tl.to(q(".armL"), { rotation: hold ? -178 : 150, duration: 0.14, ease: "back.out(2)" }, t);
+        tl.to(q(".armR"), { rotation: hold ? 178 : -150, duration: 0.14, ease: "back.out(2)" }, t);
+        if (!hold) { tl.to(q(".armL"), { rotation: 130, duration: 0.18, yoyo: true, repeat: Math.max(1, Math.round(d / 0.18) - 1), ease: "sine.inOut" }, t + 0.14); tl.to(q(".armR"), { rotation: -130, duration: 0.18, yoyo: true, repeat: Math.max(1, Math.round(d / 0.18) - 1), ease: "sine.inOut" }, t + 0.14); }
+      }
+      function fall(cls, t, d) { gsap.utils.toArray("." + cls).forEach((el) => tl.fromTo(el, { y: 0, x: 0, rotation: 0 }, { y: 1500 + rnd() * 900, x: (rnd() - 0.5) * 320, rotation: (rnd() - 0.5) * 900, duration: d, ease: "none", immediateRender: false }, t)); }
+      const boom = (el, t) => tl.fromTo(el, { scale: 0.1, opacity: 1 }, { scale: 1, opacity: 0, duration: 1.0, ease: "power2.out", immediateRender: false }, t);
+      const rec = (cls, t, d) => { for (let k = t; k < t + d; k += 0.5) { tl.set("." + cls, { opacity: 0.15 }, k); tl.set("." + cls, { opacity: 1 }, k + 0.25); } };
+
+      // captions
+      gsap.utils.toArray(".cap span").forEach((el, i) => { const t = +el.parentNode.dataset.start; tl.fromTo(el, { scale: 0.5, rotation: i % 2 ? 5 : -5, opacity: 0 }, { scale: 1, rotation: i % 2 ? -1.5 : 1.5, opacity: 1, duration: 0.14, ease: "back.out(2.6)" }, t); });
+
+      // paper wipes only at the three big mood changes; everything else is a hard cut
+      gsap.set("#wipe", { x: -1700 });
+      [[25.2, C.paper, 1], [50.0, C.ink, -1], [58.4, C.paper, 1]].forEach(([t, c, dir]) => { tl.set("#wp", { fill: c }, t - 0.19); tl.fromTo("#wipe", { x: dir > 0 ? -1700 : 1300 }, { x: dir > 0 ? 1300 : -1700, duration: 0.36, ease: "none", immediateRender: false }, t - 0.18); });
+
+      // A1 0-1.55  "One wicket."  floodlights snap on, the 1 slams
+      enter("a1", 0, 1.55, "50% 45%", 1.08, 1.2);
+      tl.fromTo("#dk1", { opacity: 0.85 }, { opacity: 0.2, duration: 0.04, immediateRender: false }, 0.08).to("#dk1", { opacity: 0.7, duration: 0.04 }, 0.14).to("#dk1", { opacity: 0, duration: 0.08 }, 0.22);
+      slam("#n1", 0.32);
+      shake("#a1 .cam", 0.46, 26);
+      gsap.utils.toArray("#a1 .bulb").forEach((el, i) => tl.fromTo(el, { opacity: 0.25 }, { opacity: 1, duration: 0.08, yoyo: true, repeat: 7, immediateRender: false }, 0.3 + (i % 11) * 0.03));
+
+      // A2 1.55-4.6  India | Pakistan
+      enter("a2", 1.55, 3.05, "50% 50%", 1.06);
+      tl.fromTo("#a2L", { x: -700 }, { x: 0, duration: 0.3, ease: "back.out(1.3)", immediateRender: false }, 1.55);
+      tl.fromTo("#a2R", { x: 700 }, { x: 0, duration: 0.3, ease: "back.out(1.3)", immediateRender: false }, 1.6);
+      tl.fromTo("#a2i", { y: 900 }, { y: 0, duration: 0.32, ease: "back.out(1.5)", immediateRender: false }, 1.75);
+      tl.fromTo("#a2p", { y: 900 }, { y: 0, duration: 0.32, ease: "back.out(1.5)", immediateRender: false }, 1.85);
+      pop("#a2vs", 2.15); tl.to("#a2vs", { rotation: 10, duration: 0.6, yoyo: true, repeat: 2, ease: "sine.inOut" }, 2.4);
+      hide("#a2t1,#a2t2", 1.55); pop("#a2t1", 3.05); pop("#a2t2", 3.6);
+      breathe("a2i", 2.1, 2.5); breathe("a2p", 2.2, 2.4);
+      face("a2i", 1.55, { p: [10, 0], b: [10, -10, 6] }, 0.01); face("a2p", 1.55, { p: [10, 0], b: [10, -10, 6] }, 0.01);
+      blink("a2i", [2.6, 4.0]); blink("a2p", [3.1]);
+      tl.to("#a2i .armR", { rotation: -12, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut" }, 2.2);
+
+      // A3 4.6-7.0  trophy, "final"
+      enter("a3", 4.6, 2.4, "50% 48%", 1.1);
+      tl.fromTo("#a3r", { rotation: 0 }, { rotation: 30, duration: 2.4, ease: "none", immediateRender: false }, 4.6);
+      tl.fromTo("#a3t", { y: 700 }, { y: 0, duration: 0.42, ease: "back.out(1.4)", immediateRender: false }, 4.62);
+      tl.fromTo("#a3tg", { x: -1000 }, { x: 0, duration: 0.26, ease: "back.out(1.3)", immediateRender: false }, 4.78);
+      hide("#a3f", 4.6); slam("#a3f", 5.82, -14); shake("#a3 .cam", 5.96, 24);
+      gsap.utils.toArray("#a3 .spk").forEach((el, i) => tl.fromTo(el, { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.18, yoyo: true, repeat: 1, immediateRender: false }, 4.9 + i * 0.2));
+
+      // B1 7.0-10.1  heartbeat, last pair at the crease
+      enter("b1", 7.0, 3.1, "40% 80%", 1.12, 1.1);
+      [7.1, 7.85, 8.6, 9.35].forEach((t) => { tl.fromTo("#b1hb", { opacity: 0.55 }, { opacity: 0, duration: 0.45, immediateRender: false }, t); tl.fromTo("#b1hb", { opacity: 0.35 }, { opacity: 0, duration: 0.3, immediateRender: false }, t + 0.2); shake("#b1 .cam", t, 6); });
+      hide("#b1t", 7.0); pop("#b1t", 7.8);
+      breathe("b1n", 7.0, 3.1, 6, 0.75); tl.to("#b1n .armR", { rotation: -8, duration: 0.4, yoyo: true, repeat: 5, ease: "sine.inOut" }, 7.2);
+      tl.to("#b1 .lamp", { opacity: 0.7, duration: 0.05, yoyo: true, repeat: 3 }, 8.2);
+
+      // B2 10.1-11.2  "Every run..."  batters cross
+      enter("b2", 10.1, 1.1, "50% 70%", 1.06, 1.1);
+      tl.fromTo("#b2a", { x: 0 }, { x: 760, duration: 1.1, ease: "none", immediateRender: false }, 10.1); run("b2a", 10.1, 1.1, 0.13);
+      tl.fromTo("#b2b", { x: 0 }, { x: -760, duration: 1.1, ease: "none", immediateRender: false }, 10.1); run("b2b", 10.1, 1.1, 0.14);
+      gsap.utils.toArray("#b2 .b2sl").forEach((el, i) => tl.fromTo(el, { x: 300 }, { x: -600, duration: 0.5, repeat: 1, ease: "none", immediateRender: false }, 10.1 + (i % 4) * 0.12));
+
+      // B3 11.2-13.15  "a scream from the stands"
+      enter("b3", 11.2, 1.95, "50% 60%", 1.08);
+      [0, 1, 2].forEach((r) => tl.fromTo(`#b3 .b3row${r}`, { y: 0 }, { y: -22 - r * 10, duration: 0.17, yoyo: true, repeat: 11, ease: "sine.inOut", immediateRender: false }, 11.2 + r * 0.06));
+      tl.fromTo("#b3flag", { skewY: 0 }, { skewY: 6, duration: 0.2, yoyo: true, repeat: 9, immediateRender: false }, 11.2);
+      tl.fromTo("#b3flag2", { skewY: 0 }, { skewY: -6, duration: 0.22, yoyo: true, repeat: 8, immediateRender: false }, 11.2);
+      shake("#b3 .cam", 11.62, 20); shake("#b3 .cam", 12.2, 14);
+
+      // C1 13.15-15.35  "And then..."  the swing
+      zoom("c1", 13.15, 1.2, 1.0, 1.12, "45% 70%");
+      tl.fromTo("#c1ball", { scale: 0.3 }, { scale: 1.6, duration: 1.15, ease: "power2.in", immediateRender: false }, 13.2);
+      breathe("c1k", 13.15, 1.2, 5, 0.6);
+      tl.to("#c1k .armR", { rotation: 40, duration: 0.35, ease: "power2.out" }, 13.9);
+      tl.to("#c1k .armR", { rotation: -150, duration: 0.12, ease: "power4.in" }, 14.36);
+      tl.to("#c1k .armL", { rotation: -60, duration: 0.12, ease: "power4.in" }, 14.36);
+      tl.to("#c1ball", { x: -700, y: -900, scale: 0.4, duration: 0.5, ease: "power2.out" }, 14.46);
+      tl.fromTo("#c1fl", { opacity: 0.85 }, { opacity: 0, duration: 0.18, immediateRender: false }, 14.46);
+      shake("#c1 .cam", 14.46, 34);
+      zoom("c1", 14.46, 0.9, 1.12, 1.0, "45% 70%", "power3.out");
+      face("c1k", 14.46, { m: "shout" });
+
+      // C2 15.35-17.65  over the rope, fireworks
+      enter("c2", 15.35, 2.3, "50% 40%", 1.06, 1.1);
+      tl.fromTo("#c2ball", { x: 400, y: -1200 }, { x: 0, y: 0, duration: 0.3, ease: "power2.in", immediateRender: false }, 15.35).to("#c2ball", { x: -300, y: 300, duration: 0.4, ease: "power1.out" }, 15.65);
+      gsap.utils.toArray("#c2 .c2fw").forEach((el, i) => boom(el, 15.45 + i * 0.4));
+      gsap.utils.toArray("#c2 .c2j").forEach((el, i) => tl.fromTo(el, { y: 0 }, { y: -70, duration: 0.2, yoyo: true, repeat: 9, ease: "sine.out", immediateRender: false }, 15.5 + (i % 3) * 0.07));
+      shake("#c2 .cam", 15.66, 18);
+
+      // C3 17.65-19.5  "A one-wicket win."
+      enter("c3", 17.65, 1.85, "50% 45%", 1.08);
+      hide("#c3w,#c3b", 17.65); slam("#c3w", 17.72); slam("#c3b", 18.3, -8); shake("#c3 .cam", 18.44, 26);
+      fall("c3cf", 18.3, 1.3);
+      gsap.utils.toArray("#c3 .bulb").forEach((el, i) => tl.fromTo(el, { opacity: 0.25 }, { opacity: 1, duration: 0.1, yoyo: true, repeat: 15, immediateRender: false }, 17.7 + (i % 6) * 0.04));
+
+      // C4 19.5-22.4  teenagers sprinting onto the field
+      enter("c4", 19.5, 2.9, "50% 60%", 1.05, 1.08);
+      [["c4k1", 450, 1300, 0.2], ["c4k2", 200, 1250, 0.18], ["c4k3", -50, 1100, 0.15], ["c4k4", -300, 900, 0.14]].forEach(([id, a, b, p], i) => {
+        tl.fromTo(`#${id}`, { x: a }, { x: b, duration: 2.9, ease: "none", immediateRender: false }, 19.5);
+        run(id, 19.5, 2.9, p, i % 2 === 1);
+        if (i % 2 === 0) cheer(id, 19.5, 2.8);
+      });
+      fall("c4cf", 19.5, 2.9);
+
+      // C5 22.4-25.2  the biggest moment of their young lives
+      enter("c5", 22.4, 2.8, "50% 55%", 1.1);
+      ["c5a", "c5b"].forEach((id, i) => { cheer(id, 22.4, 2.7, false); tl.fromTo(`#${id} .bob`, { y: 0 }, { y: -130, duration: 0.3, yoyo: true, repeat: 8, ease: "sine.out", immediateRender: false }, 22.42 + i * 0.15); });
+      fall("c5cf", 22.4, 2.8);
+      blink("c5b", [23.9]);
+
+      // D1 25.2-28.6  "not the clip the internet is sharing"
+      enter("d1", 25.2, 3.4, "50% 45%", 1.1, 1.06);
+      tl.fromTo("#d1ph", { y: 900 }, { y: 0, duration: 0.35, ease: "back.out(1.2)", immediateRender: false }, 25.2);
+      tl.fromTo("#d1th", { y: 600 }, { y: 0, duration: 0.35, ease: "back.out(1.2)", immediateRender: false }, 25.24);
+      tl.set("#d1v", { y: 1000 }, 25.2);
+      cheer("d1k1", 25.2, 1.1); cheer("d1k2", 25.2, 1.1); fall("d1cf", 25.2, 1.2);
+      tl.to("#d1th", { y: -120, duration: 0.18, ease: "power2.out" }, 26.3).to("#d1th", { y: 0, duration: 0.2 }, 26.5);
+      tl.to("#d1c", { y: -1000, duration: 0.28, ease: "power3.inOut" }, 26.35);
+      tl.to("#d1v", { y: 0, duration: 0.28, ease: "power3.inOut" }, 26.35);
+      pop("#d1sh", 27.3); shake("#d1 .cam", 27.4, 10);
+      tl.fromTo(".d1fprog", { scaleX: 0 }, { scaleX: 1, duration: 2.2, ease: "none", transformOrigin: "0% 50%", immediateRender: false }, 26.4);
+
+      // D2 28.6-32.85  the clip, on a phone
+      enter("d2", 28.6, 4.25, "45% 55%", 1.12, 1.08);
+      tl.fromTo(".d2fprog", { scaleX: 0.05 }, { scaleX: 0.6, duration: 4.25, ease: "none", transformOrigin: "0% 50%", immediateRender: false }, 28.6);
+      hide("#d2t", 28.6); pop("#d2t", 31.9);
+      breathe("d2fi", 28.6, 4.2, 10, 0.5); breathe("d2fp", 28.7, 4.1, 6, 0.8);
+      gsap.utils.toArray(".d2fmos rect").forEach((el, i) => i % 3 === 0 && tl.to(el, { opacity: 0.4, duration: 0.12, yoyo: true, repeat: 3 }, 32.9 + (i % 7) * 0.04));
+      zoom("d2", 32.9, 0.0, 1.12, 1.12);
+
+      // D3 32.85-36.5  closer: the blur, then the Pakistani player
+      zoom("d3", 32.85, 0.25, 1.35, 1.25, "40% 62%", "power3.out");
+      tl.fromTo("#d3 .cam > svg", { x: 0 }, { x: 0, duration: 2.0, immediateRender: false }, 33.1);
+      tl.to("#d3 .cam > svg", { x: -120, duration: 0.35, ease: "power3.inOut" }, 34.9);
+      hide("#d3q,#d3t", 32.85); pop("#d3q", 33.0); tl.to("#d3q", { rotation: 10, duration: 0.3, yoyo: true, repeat: 5, ease: "sine.inOut" }, 33.2);
+      pop("#d3t", 35.05);
+      breathe("d3fi", 32.85, 3.6, 10, 0.5); face("d3fp", 34.95, { p: [-6, 0], b: [-10, 10, -6] });
+      gsap.utils.toArray(".d3fmos rect").forEach((el, i) => i % 2 === 0 && tl.to(el, { opacity: 0.55, duration: 0.15, yoyo: true, repeat: 5 }, 33.0 + (i % 9) * 0.05));
+      rec("d3rec", 32.85, 3.6);
+
+      // D4 36.5-38.0  whisper: "Appears to."
+      zoom("d4", 36.5, 1.5, 1.02, 1.12, "50% 45%", "sine.inOut");
+      tl.fromTo("#d4mg", { x: -200, y: 120 }, { x: 60, y: -40, duration: 1.4, ease: "sine.inOut", immediateRender: false }, 36.5);
+      tl.fromTo("#d4s", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, 36.75);
+
+      // E1 38.0-40.65  "Within hours, it was everywhere."
+      zoom("e1", 38.0, 2.65, 1.0, 1.08);
+      tl.fromTo(".e1s0", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)", immediateRender: false }, 38.0);
+      hide(".e1s1,.e1s2,#e1tr", 38.0);
+      tl.set(".e1s0", { opacity: 0 }, 38.55);
+      gsap.utils.toArray(".e1s1").forEach((el, i) => pop(el, 38.55 + i * 0.07, 0.18));
+      tl.set(".e1s1", { opacity: 0 }, 39.35);
+      gsap.utils.toArray(".e1s2").forEach((el, i) => pop(el, 39.35 + i * 0.04, 0.16));
+      slam("#e1tr", 39.75, -10); shake("#e1 .cam", 39.89, 22);
+      gsap.utils.toArray("#e1 .e1a").forEach((el, i) => tl.fromTo(el, { opacity: 0, x: -200 }, { opacity: 1, x: 500, duration: 0.6, ease: "power2.out", immediateRender: false }, 38.2 + i * 0.28).to(el, { opacity: 0, duration: 0.1 }, 38.7 + i * 0.28));
+
+      // E2 40.65-44.6  both sides, blame
+      enter("e2", 40.65, 3.95, "50% 50%", 1.08);
+      tl.fromTo("#e2L", { x: -600 }, { x: 0, duration: 0.3, ease: "back.out(1.3)", immediateRender: false }, 40.65);
+      tl.fromTo("#e2R", { x: 600 }, { x: 0, duration: 0.3, ease: "back.out(1.3)", immediateRender: false }, 40.72);
+      gsap.utils.toArray("#e2 .e2f").forEach((el, i) => tl.fromTo(el, { y: 0 }, { y: -18, duration: 0.15, yoyo: true, repeat: 23, ease: "sine.inOut", immediateRender: false }, 40.9 + i * 0.05));
+      ["#e2b0", "#e2b1", "#e2b2", "#e2b3", "#e2b4"].forEach((s, i) => pop(s, 41.2 + i * 0.4, 0.16));
+      [41.6, 42.3, 43.0].forEach((t) => tl.fromTo("#e2z", { opacity: 1 }, { opacity: 0, duration: 0.15, immediateRender: false }, t));
+      tl.set("#e2pL", { x: -900 }, 40.65); tl.set("#e2pR", { x: 900 }, 40.65);
+      tl.fromTo("#e2pL", { x: -900 }, { x: 0, duration: 0.16, ease: "power4.in", immediateRender: false }, 43.3);
+      tl.fromTo("#e2pR", { x: 900 }, { x: 0, duration: 0.16, ease: "power4.in", immediateRender: false }, 43.36);
+      shake("#e2 .cam", 43.5, 30);
+
+      // F1 44.6-48.4  support staff step in
+      enter("f1", 44.6, 3.8, "50% 70%", 1.08, 1.1);
+      rec("f1rec", 44.6, 3.8);
+      breathe("f1i", 44.6, 3.8, 10, 0.5); breathe("f1p", 44.7, 3.7, 8, 0.6);
+      tl.to("#f1i .armR", { rotation: -40, duration: 0.25, yoyo: true, repeat: 5, ease: "sine.inOut" }, 44.8);
+      tl.fromTo("#f1s", { x: -900 }, { x: 0, duration: 1.0, ease: "power2.out", immediateRender: false }, 45.95); run("f1s", 45.95, 1.0, 0.16, false);
+      tl.to("#f1s .armL", { rotation: 55, duration: 0.2, ease: "back.out(2)" }, 46.9); tl.to("#f1s .armR", { rotation: -55, duration: 0.2, ease: "back.out(2)" }, 46.9);
+      hide("#f1t", 44.6); pop("#f1t", 46.2);
+      face("f1i", 47.0, { m: "o", p: [6, -4] }); face("f1p", 47.0, { m: "flat" });
+
+      // F2 48.4-50.0  pulling the players apart
+      zoom("f2", 48.4, 1.6, 1.1, 1.0, "50% 70%", "power2.out");
+      rec("f2rec", 48.4, 1.6);
+      tl.to("#f2s .armL", { rotation: 60, duration: 0.01 }, 48.4); tl.to("#f2s .armR", { rotation: -40, duration: 0.01 }, 48.4);
+      tl.to("#f2i,#f2s", { x: -280, duration: 0.7, ease: "power2.inOut" }, 48.55);
+      tl.to("#f2i .bob", { rotation: -8, duration: 0.3, ease: "sine.inOut", transformOrigin: "50% 100%" }, 48.55);
+      tl.fromTo("#f2gap", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, 49.2);
+      breathe("f2p", 48.4, 1.6, 6, 0.6);
+
+      // G1 50.0-51.85  drum roll: the verdict?
+      enter("g1", 50.0, 1.85, "50% 50%", 1.1, 1.06);
+      tl.fromTo("#g1gv", { rotation: 0, y: 0 }, { rotation: -6, y: -20, duration: 0.06, yoyo: true, repeat: 13, immediateRender: false }, 50.0);
+      tl.to("#g1gv", { rotation: -40, y: -160, duration: 0.5, ease: "power2.out" }, 51.0);
+      hide("#g1q,#g1t", 50.0); pop("#g1q", 50.8, 0.2); tl.to("#g1q", { scale: 1.15, duration: 0.25, yoyo: true, repeat: 3 }, 51.0); pop("#g1t", 50.9);
+      for (let t = 50.0; t < 50.6; t += 0.08) shake("#g1 .cam", t, 4);
+
+      // G2 51.85-54.3  "So far... there isn't one."
+      zoom("g2", 51.85, 2.45, 1.0, 1.1, "50% 45%");
+      tl.fromTo("#g2tw", { x: 0, rotation: 0 }, { x: 1500, rotation: 900, duration: 2.3, ease: "none", immediateRender: false }, 51.95);
+      tl.to("#g2tw", { y: -60, duration: 0.25, yoyo: true, repeat: 7, ease: "sine.out" }, 51.95);
+      hide("#g2s", 51.85); slam("#g2s", 53.28, -10); shake("#g2 .cam", 53.42, 22);
+
+      // G3 54.3-56.3  ICC desk, empty
+      enter("g3", 54.3, 2.0, "50% 50%", 1.08);
+      tl.fromTo("#g3mn", { rotation: 0 }, { rotation: 120, duration: 2.0, ease: "steps(12)", svgOrigin: "250 450", immediateRender: false }, 54.3);
+      tl.fromTo("#g3hr", { rotation: 0 }, { rotation: 20, duration: 2.0, ease: "none", svgOrigin: "250 450", immediateRender: false }, 54.3);
+      hide("#g3s", 54.3); slam("#g3s", 55.55, -9); shake("#g3 .cam", 55.69, 22);
+      // G4 56.3-58.4  BCCI desk: someone starts typing... then nothing
+      enter("g4", 56.3, 2.1, "50% 50%", 1.08);
+      tl.fromTo("#g4mn", { rotation: 120 }, { rotation: 240, duration: 2.1, ease: "steps(12)", svgOrigin: "250 450", immediateRender: false }, 56.3);
+      tl.fromTo("#g4hr", { rotation: 20 }, { rotation: 40, duration: 2.1, ease: "none", svgOrigin: "250 450", immediateRender: false }, 56.3);
+      pop("#g4ty", 56.5, 0.18); gsap.utils.toArray("#g4 .g4d").forEach((el, i) => tl.fromTo(el, { y: 0 }, { y: -14, duration: 0.15, yoyo: true, repeat: 3, immediateRender: false }, 56.7 + i * 0.1));
+      tl.to("#g4ty", { opacity: 0, scale: 0.6, duration: 0.15 }, 57.3);
+      hide("#g4s", 56.3); slam("#g4s", 57.55, 9); shake("#g4 .cam", 57.69, 22);
+
+      // H1 58.4-61.7  every one of them is under nineteen
+      zoom("h1", 58.4, 3.3, 1.0, 1.1, "50% 70%", "sine.inOut");
+      ["h1k0", "h1k1", "h1k2", "h1k3", "h1k4"].forEach((id, i) => { breathe(id, 58.4, 3.3, 6, 0.8 + i * 0.07); blink(id, [59.0 + i * 0.37, 60.9 - i * 0.2]); face(id, 58.4, { p: [i < 2 ? 4 : -4, 6], b: [-8, 8, -4] }, 0.01); });
+      tl.to("#h1k2 .head", { rotation: -6, duration: 0.6, yoyo: true, repeat: 1, ease: "sine.inOut" }, 59.2);
+      hide("#h1s", 58.4); slam("#h1s", 60.2, -6); shake("#h1 .cam", 60.34, 14);
+
+      // H2 61.7-65.1  a final for the ages
+      zoom("h2", 61.7, 3.4, 1.0, 1.12, "50% 45%", "sine.inOut");
+      cheer("h2k", 61.7, 3.4, true);
+      tl.fromTo("#h2k .bob", { y: 0 }, { y: -36, duration: 0.42, yoyo: true, repeat: 7, ease: "sine.inOut", immediateRender: false }, 61.9);
+      gsap.utils.toArray("#h2 .h2fw").forEach((el, i) => boom(el, 62.0 + i * 0.9));
+      fall("h2cf", 61.7, 3.4);
+      blink("h2k", [62.8, 64.3]);
+
+      // H3 65.1-69.0  one moment might be all anyone remembers
+      tl.fromTo("#h3po", { scale: 1.35, rotation: 0, x: 0, y: -60 }, { scale: 1.35, duration: 0.2, immediateRender: false }, 65.1);
+      tl.to("#h3po", { scale: 0.62, rotation: -10, x: -330, y: -470, duration: 0.55, ease: "power3.inOut" }, 65.3);
+      tl.fromTo("#h3ph", { y: 1200 }, { y: 0, duration: 0.55, ease: "power3.out", immediateRender: false }, 65.35);
+      zoom("h3", 65.1, 3.9, 1.0, 1.1, "55% 52%");
+      tl.fromTo(".h3fprog", { scaleX: 0 }, { scaleX: 1, duration: 3.5, ease: "none", transformOrigin: "0% 50%", immediateRender: false }, 65.4);
+      breathe("h3fi", 65.4, 3.5, 10, 0.5);
+      tl.to("#h3po", { opacity: 0.55, duration: 0.6 }, 66.5);
+      tl.to("#h3po", { y: 1500, rotation: -40, duration: 1.0, ease: "power2.in" }, 67.3);
+      tl.to("#fade", { opacity: 1, duration: 0.5 }, 68.5);
+
+      // global light: slow drift, motes, and the cold grade for the controversy half
+      tl.fromTo("#light", { x: -120, y: -60, opacity: 0.85 }, { x: 160, y: 90, opacity: 1, duration: 69, ease: "sine.inOut" }, 0);
+      gsap.utils.toArray(".mote").forEach((m, i) => tl.fromTo(m, { x: 0, y: 0 }, { x: (i % 2 ? 1 : -1) * (60 + i * 7), y: -(260 + i * 23), duration: 69, ease: "none" }, 0));
+      tl.fromTo("#cool", { opacity: 0 }, { opacity: 0.75, duration: 0.4, immediateRender: false }, 25.3).to("#cool", { opacity: 0.3, duration: 0.4 }, 58.4).to("#cool", { opacity: 0, duration: 0.3 }, 61.7).to("#cool", { opacity: 0.6, duration: 0.5 }, 65.3);
+      [1.55, 4.6, 7.0, 13.15, 17.65, 25.2, 50.0, 58.4].forEach((t) => tl.fromTo("#light", { opacity: 1.0 }, { opacity: 0.55, duration: 0.1, yoyo: true, repeat: 1, immediateRender: false }, t - 0.08));
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,668 @@
+[
+  {
+    "id": "w0",
+    "text": "On",
+    "start": 0,
+    "end": 0.24
+  },
+  {
+    "id": "w1",
+    "text": "a",
+    "start": 0.24,
+    "end": 0.4
+  },
+  {
+    "id": "w2",
+    "text": "free",
+    "start": 0.4,
+    "end": 0.72
+  },
+  {
+    "id": "w3",
+    "text": "hit,",
+    "start": 0.72,
+    "end": 1.2
+  },
+  {
+    "id": "w4",
+    "text": "the",
+    "start": 1.2,
+    "end": 1.36
+  },
+  {
+    "id": "w5",
+    "text": "captain",
+    "start": 1.36,
+    "end": 1.84
+  },
+  {
+    "id": "w6",
+    "text": "isn't",
+    "start": 1.84,
+    "end": 2.16
+  },
+  {
+    "id": "w7",
+    "text": "allowed",
+    "start": 2.16,
+    "end": 2.56
+  },
+  {
+    "id": "w8",
+    "text": "to",
+    "start": 2.56,
+    "end": 2.72
+  },
+  {
+    "id": "w9",
+    "text": "fix",
+    "start": 2.72,
+    "end": 3.04
+  },
+  {
+    "id": "w10",
+    "text": "his",
+    "start": 3.04,
+    "end": 3.28
+  },
+  {
+    "id": "w11",
+    "text": "field.",
+    "start": 3.28,
+    "end": 3.84
+  },
+  {
+    "id": "w12",
+    "text": "Unless",
+    "start": 3.84,
+    "end": 4.24
+  },
+  {
+    "id": "w13",
+    "text": "the",
+    "start": 4.24,
+    "end": 4.32
+  },
+  {
+    "id": "w14",
+    "text": "batters",
+    "start": 4.32,
+    "end": 4.96
+  },
+  {
+    "id": "w15",
+    "text": "run.",
+    "start": 4.96,
+    "end": 5.52
+  },
+  {
+    "id": "w16",
+    "text": "A",
+    "start": 5.52,
+    "end": 5.68
+  },
+  {
+    "id": "w17",
+    "text": "no-ball",
+    "start": 5.68,
+    "end": 6.4
+  },
+  {
+    "id": "w18",
+    "text": "means",
+    "start": 6.56,
+    "end": 6.88
+  },
+  {
+    "id": "w19",
+    "text": "a",
+    "start": 6.88,
+    "end": 6.96
+  },
+  {
+    "id": "w20",
+    "text": "free",
+    "start": 6.96,
+    "end": 7.36
+  },
+  {
+    "id": "w21",
+    "text": "hit.",
+    "start": 7.36,
+    "end": 7.84
+  },
+  {
+    "id": "w22",
+    "text": "The",
+    "start": 7.84,
+    "end": 8
+  },
+  {
+    "id": "w23",
+    "text": "batter",
+    "start": 8,
+    "end": 8.56
+  },
+  {
+    "id": "w24",
+    "text": "can't",
+    "start": 8.56,
+    "end": 8.8
+  },
+  {
+    "id": "w25",
+    "text": "be",
+    "start": 8.8,
+    "end": 8.96
+  },
+  {
+    "id": "w26",
+    "text": "bowled",
+    "start": 8.96,
+    "end": 9.44
+  },
+  {
+    "id": "w27",
+    "text": "or",
+    "start": 9.44,
+    "end": 9.68
+  },
+  {
+    "id": "w28",
+    "text": "caught",
+    "start": 9.68,
+    "end": 10.08
+  },
+  {
+    "id": "w29",
+    "text": "off",
+    "start": 10.08,
+    "end": 10.32
+  },
+  {
+    "id": "w30",
+    "text": "it.",
+    "start": 10.32,
+    "end": 10.72
+  },
+  {
+    "id": "w31",
+    "text": "But",
+    "start": 10.72,
+    "end": 10.96
+  },
+  {
+    "id": "w32",
+    "text": "here's",
+    "start": 10.96,
+    "end": 11.36
+  },
+  {
+    "id": "w33",
+    "text": "the",
+    "start": 11.36,
+    "end": 11.52
+  },
+  {
+    "id": "w34",
+    "text": "trap.",
+    "start": 11.52,
+    "end": 12.08
+  },
+  {
+    "id": "w35",
+    "text": "If",
+    "start": 12.32,
+    "end": 12.48
+  },
+  {
+    "id": "w36",
+    "text": "the",
+    "start": 12.48,
+    "end": 12.64
+  },
+  {
+    "id": "w37",
+    "text": "same",
+    "start": 12.64,
+    "end": 12.88
+  },
+  {
+    "id": "w38",
+    "text": "batter",
+    "start": 12.88,
+    "end": 13.44
+  },
+  {
+    "id": "w39",
+    "text": "is",
+    "start": 13.44,
+    "end": 13.6
+  },
+  {
+    "id": "w40",
+    "text": "on",
+    "start": 13.6,
+    "end": 13.76
+  },
+  {
+    "id": "w41",
+    "text": "strike,",
+    "start": 13.76,
+    "end": 14.4
+  },
+  {
+    "id": "w42",
+    "text": "the",
+    "start": 14.4,
+    "end": 14.56
+  },
+  {
+    "id": "w43",
+    "text": "fielders",
+    "start": 14.56,
+    "end": 15.28
+  },
+  {
+    "id": "w44",
+    "text": "are",
+    "start": 15.28,
+    "end": 15.44
+  },
+  {
+    "id": "w45",
+    "text": "frozen.",
+    "start": 15.44,
+    "end": 16.32
+  },
+  {
+    "id": "w46",
+    "text": "Nobody",
+    "start": 16.32,
+    "end": 16.88
+  },
+  {
+    "id": "w47",
+    "text": "moves.",
+    "start": 16.88,
+    "end": 17.6
+  },
+  {
+    "id": "w48",
+    "text": "So",
+    "start": 17.6,
+    "end": 17.84
+  },
+  {
+    "id": "w49",
+    "text": "a",
+    "start": 17.84,
+    "end": 18
+  },
+  {
+    "id": "w50",
+    "text": "field",
+    "start": 18,
+    "end": 18.4
+  },
+  {
+    "id": "w51",
+    "text": "set",
+    "start": 18.4,
+    "end": 18.72
+  },
+  {
+    "id": "w52",
+    "text": "for",
+    "start": 18.72,
+    "end": 18.8
+  },
+  {
+    "id": "w53",
+    "text": "a",
+    "start": 18.8,
+    "end": 18.96
+  },
+  {
+    "id": "w54",
+    "text": "yorker",
+    "start": 18.96,
+    "end": 19.76
+  },
+  {
+    "id": "w55",
+    "text": "stays",
+    "start": 19.92,
+    "end": 20.4
+  },
+  {
+    "id": "w56",
+    "text": "set",
+    "start": 20.4,
+    "end": 20.72
+  },
+  {
+    "id": "w57",
+    "text": "for",
+    "start": 20.72,
+    "end": 20.88
+  },
+  {
+    "id": "w58",
+    "text": "the",
+    "start": 20.88,
+    "end": 21.04
+  },
+  {
+    "id": "w59",
+    "text": "free",
+    "start": 21.04,
+    "end": 21.44
+  },
+  {
+    "id": "w60",
+    "text": "hit.",
+    "start": 21.44,
+    "end": 21.92
+  },
+  {
+    "id": "w61",
+    "text": "But",
+    "start": 21.92,
+    "end": 22.08
+  },
+  {
+    "id": "w62",
+    "text": "if",
+    "start": 22.08,
+    "end": 22.24
+  },
+  {
+    "id": "w63",
+    "text": "the",
+    "start": 22.24,
+    "end": 22.32
+  },
+  {
+    "id": "w64",
+    "text": "batters",
+    "start": 22.32,
+    "end": 22.88
+  },
+  {
+    "id": "w65",
+    "text": "ran",
+    "start": 22.88,
+    "end": 23.12
+  },
+  {
+    "id": "w66",
+    "text": "a",
+    "start": 23.12,
+    "end": 23.2
+  },
+  {
+    "id": "w67",
+    "text": "single",
+    "start": 23.2,
+    "end": 23.6
+  },
+  {
+    "id": "w68",
+    "text": "off",
+    "start": 23.6,
+    "end": 23.76
+  },
+  {
+    "id": "w69",
+    "text": "the",
+    "start": 23.76,
+    "end": 23.92
+  },
+  {
+    "id": "w70",
+    "text": "no-ball,",
+    "start": 23.92,
+    "end": 24.64
+  },
+  {
+    "id": "w71",
+    "text": "there's",
+    "start": 24.64,
+    "end": 24.88
+  },
+  {
+    "id": "w72",
+    "text": "a",
+    "start": 24.88,
+    "end": 25.04
+  },
+  {
+    "id": "w73",
+    "text": "new",
+    "start": 25.04,
+    "end": 25.28
+  },
+  {
+    "id": "w74",
+    "text": "striker,",
+    "start": 25.28,
+    "end": 26
+  },
+  {
+    "id": "w75",
+    "text": "and",
+    "start": 26,
+    "end": 26.24
+  },
+  {
+    "id": "w76",
+    "text": "the",
+    "start": 26.24,
+    "end": 26.4
+  },
+  {
+    "id": "w77",
+    "text": "captain",
+    "start": 26.4,
+    "end": 26.88
+  },
+  {
+    "id": "w78",
+    "text": "can",
+    "start": 26.88,
+    "end": 27.12
+  },
+  {
+    "id": "w79",
+    "text": "reset",
+    "start": 27.12,
+    "end": 27.76
+  },
+  {
+    "id": "w80",
+    "text": "everything.",
+    "start": 27.76,
+    "end": 28.56
+  },
+  {
+    "id": "w81",
+    "text": "That's",
+    "start": 28.56,
+    "end": 28.88
+  },
+  {
+    "id": "w82",
+    "text": "why",
+    "start": 28.88,
+    "end": 29.12
+  },
+  {
+    "id": "w83",
+    "text": "bowlers",
+    "start": 29.12,
+    "end": 29.76
+  },
+  {
+    "id": "w84",
+    "text": "go",
+    "start": 29.76,
+    "end": 29.92
+  },
+  {
+    "id": "w85",
+    "text": "wide",
+    "start": 29.92,
+    "end": 30.32
+  },
+  {
+    "id": "w86",
+    "text": "and",
+    "start": 30.32,
+    "end": 30.48
+  },
+  {
+    "id": "w87",
+    "text": "full.",
+    "start": 30.48,
+    "end": 31.2
+  },
+  {
+    "id": "w88",
+    "text": "No",
+    "start": 31.2,
+    "end": 31.44
+  },
+  {
+    "id": "w89",
+    "text": "room,",
+    "start": 31.44,
+    "end": 32
+  },
+  {
+    "id": "w90",
+    "text": "nothing",
+    "start": 32,
+    "end": 32.4
+  },
+  {
+    "id": "w91",
+    "text": "to",
+    "start": 32.4,
+    "end": 32.56
+  },
+  {
+    "id": "w92",
+    "text": "swing",
+    "start": 32.56,
+    "end": 33.04
+  },
+  {
+    "id": "w93",
+    "text": "at.",
+    "start": 33.04,
+    "end": 33.52
+  },
+  {
+    "id": "w94",
+    "text": "One",
+    "start": 33.52,
+    "end": 33.92
+  },
+  {
+    "id": "w95",
+    "text": "small",
+    "start": 33.92,
+    "end": 34.32
+  },
+  {
+    "id": "w96",
+    "text": "rule,",
+    "start": 34.32,
+    "end": 35.04
+  },
+  {
+    "id": "w97",
+    "text": "a",
+    "start": 35.04,
+    "end": 35.2
+  },
+  {
+    "id": "w98",
+    "text": "whole",
+    "start": 35.2,
+    "end": 35.6
+  },
+  {
+    "id": "w99",
+    "text": "chess",
+    "start": 35.6,
+    "end": 36
+  },
+  {
+    "id": "w100",
+    "text": "game.",
+    "start": 36,
+    "end": 36.56
+  },
+  {
+    "id": "w101",
+    "text": "You're",
+    "start": 36.56,
+    "end": 36.88
+  },
+  {
+    "id": "w102",
+    "text": "bowling",
+    "start": 36.88,
+    "end": 37.36
+  },
+  {
+    "id": "w103",
+    "text": "the",
+    "start": 37.36,
+    "end": 37.52
+  },
+  {
+    "id": "w104",
+    "text": "free",
+    "start": 37.52,
+    "end": 37.84
+  },
+  {
+    "id": "w105",
+    "text": "hit.",
+    "start": 37.84,
+    "end": 38.32
+  },
+  {
+    "id": "w106",
+    "text": "Wide",
+    "start": 38.32,
+    "end": 38.56
+  },
+  {
+    "id": "w107",
+    "text": "Yorker",
+    "start": 38.72,
+    "end": 39.2
+  },
+  {
+    "id": "w108",
+    "text": "or",
+    "start": 39.36,
+    "end": 39.6
+  },
+  {
+    "id": "w109",
+    "text": "slower",
+    "start": 39.6,
+    "end": 40
+  },
+  {
+    "id": "w110",
+    "text": "ball?",
+    "start": 40.16,
+    "end": 40.56
+  }
+]

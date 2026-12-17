@@ -1,0 +1,74 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>God's Toolkit style sheet</title>
+<style>
+@font-face{font-family:"Anton";src:url("Anton-Regular.ttf") format("truetype");}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1560px;background:#143D30;font-family:"Anton",sans-serif;overflow:hidden}
+.title{position:absolute;left:50px;top:26px;font-size:46px;color:#F6F1E4;letter-spacing:2px}
+.title small{font-family:"Courier New",monospace;font-size:20px;color:#E3B23C;letter-spacing:0;margin-left:14px}
+.card{position:absolute;width:326px;height:496px;background:#D69E73;
+  clip-path:polygon(0 1%,3% 0,97% 1%,100% 0,99% 98%,100% 100%,2% 99%,0 100%);}
+.wrap{position:absolute;filter:drop-shadow(9px 11px 0 rgba(0,0,0,.3))}
+.card::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;background:#B98458}
+.card svg{position:absolute;left:0;top:0;width:326px;height:496px}
+.tape{position:absolute;left:50%;top:-6px;width:96px;height:34px;margin-left:-48px;background:#E3B23C;transform:rotate(-3deg);opacity:.95;z-index:2;
+  clip-path:polygon(0 0,100% 6%,97% 100%,3% 92%)}
+.name{position:absolute;left:0;right:0;bottom:26px;text-align:center}
+.name span{display:inline-block;background:#F6F1E4;color:#1B1B1B;font-size:40px;padding:6px 22px 10px;letter-spacing:1px;
+  clip-path:polygon(0 8%,2% 0,98% 4%,100% 0,99% 100%,1% 96%)}
+.tag{position:absolute;left:12px;top:14px;font-family:"Courier New",monospace;font-weight:bold;font-size:17px;color:#1B1B1B;background:#F6F1E4;padding:3px 9px;z-index:2}
+.cap{position:absolute;left:50px;top:1240px;width:980px;text-align:center}
+.cap span{display:inline-block;padding:14px 34px 20px;background:#F6F1E4;color:#1B1B1B;font-size:88px;line-height:1.06;letter-spacing:1px;text-transform:uppercase;filter:drop-shadow(9px 11px 0 rgba(0,0,0,.35))}
+.cap b{font-weight:400;color:#C1121F}
+.row2{position:absolute;left:50px;top:1010px}
+</style></head><body>
+<div class="title">GOD'S TOOLKIT <small>style sheet v1 · flat colour, no texture, no light</small></div>
+<div id="stage"></div>
+<div class="cap"><span>Exhibit 3: <b>Afridi</b></span></div>
+<script>
+const C={paper:"#F6F1E4",ink:"#1B1B1B",gold:"#E3B23C",red:"#B3261E",stamp:"#C1121F"};
+function guy(o){
+  const skin=o.skin||"#E9B990",sk2=o.sk2||"#D69E73",hair=o.hair||"#3A2616",cap=o.cap,band=o.band||"#0F2A3A",btn=o.btn||C.gold,shirt=o.shirt||C.paper,collar=o.collar||"#DDD5C0";
+  const mouths={flat:'<rect x="-44" y="112" width="88" height="13" rx="6" fill="#7A2E22"/>',
+    smirk:'<path d="M-48 116 Q14 150 62 98" stroke="#7A2E22" stroke-width="13" fill="none" stroke-linecap="round"/>',
+    frown:'<path d="M-48 138 Q0 98 48 138" stroke="#7A2E22" stroke-width="13" fill="none" stroke-linecap="round"/>',
+    grin:'<rect x="-58" y="96" width="116" height="46" rx="14" fill="#fff" stroke="#7A2E22" stroke-width="9"/><path d="M-20 98V140M20 98V140" stroke="#C9B9A8" stroke-width="4"/>'};
+  const eyes=(dx)=>[-62,62].map(x=>`<circle cx="${x}" cy="5" r="36" fill="#fff"/><circle cx="${x+dx}" cy="5" r="16" fill="${C.ink}"/>`).join("");
+  return `<g class="cut">
+  <path d="M-250 430 Q-255 255 -105 218 L105 218 Q255 255 250 430Z" fill="${shirt}"/>
+  <path d="M-62 218 L0 305 L62 218 L38 200 L-38 200Z" fill="${collar}"/>
+  <rect x="-46" y="150" width="92" height="95" rx="20" fill="${sk2}"/>
+  <ellipse cx="-148" cy="15" rx="26" ry="40" fill="${sk2}"/><ellipse cx="148" cy="15" rx="26" ry="40" fill="${sk2}"/>
+  <rect x="-145" y="-160" width="290" height="345" rx="135" fill="${skin}"/>
+  ${o.long?`<path d="M-150 -90 L-168 70 Q-150 100 -120 70 L-124 -40Z M150 -90 L168 70 Q150 100 120 70 L124 -40Z" fill="${hair}"/>`:`<path d="M-150 -60 L-150 -95 L-118 -95 L-128 -20Z M150 -60 L150 -95 L118 -95 L128 -20Z" fill="${hair}"/>`}
+  ${o.beard?`<path d="M-145 30 Q-150 190 0 187 Q150 190 145 30 Q118 150 0 152 Q-118 150 -145 30Z" fill="${hair}"/>`:""}
+  ${o.stubble?`<path d="M-140 50 Q-140 185 0 183 Q140 185 140 50 Q110 150 0 150 Q-110 150 -140 50Z" fill="${hair}" opacity=".35"/>`:""}
+  <path d="M-158 -92 Q-160 -262 0 -262 Q160 -262 158 -92Z" fill="${cap}"/>
+  <path d="M-176 -96 Q0 -132 176 -96 Q196 -62 0 -72 Q-196 -62 -176 -96Z" fill="${band}"/>
+  <circle cx="0" cy="-185" r="30" fill="${btn}"/>
+  ${eyes(o.look||0)}
+  <rect x="-102" y="${-58-(o.brow||0)}" width="80" height="17" rx="6" fill="${hair}"/><rect x="22" y="${-58-(o.brow||0)}" width="80" height="17" rx="6" fill="${hair}"/>
+  <path d="M-10 30 Q-4 72 22 62" stroke="${sk2}" stroke-width="9" fill="none" stroke-linecap="round"/>
+  ${mouths[o.m||"flat"]}
+  ${o.extra||""}
+  </g>`;
+}
+const halo='<ellipse cx="0" cy="-318" rx="120" ry="30" fill="none" stroke="#E3B23C" stroke-width="22"/>';
+const cast=[
+ {n:"PAT",t:"AUS",cap:"#174D3A",band:"#0F3B2C",shirt:C.paper,m:"flat",look:-10,extra:halo},
+ {n:"ATHERTON",t:"ENG · 1994",cap:"#1C2B3A",band:"#101A24",btn:"#C9A25E",shirt:"#EFE8D6",hair:"#6A4A2A",m:"frown",brow:6},
+ {n:"DRAVID",t:"IND · 2004",cap:"#2F5DA8",band:"#1F3E73",btn:"#F6F1E4",shirt:"#2F5DA8",collar:"#1F3E73",skin:"#C98F62",sk2:"#B27A4F",hair:"#1B1B1B",stubble:1,m:"smirk"},
+ {n:"AFRIDI",t:"PAK · 2010",cap:"#2E7D32",band:"#1F5A24",btn:"#F6F1E4",shirt:"#2E7D32",collar:"#1F5A24",skin:"#D9A877",sk2:"#C28F5E",hair:"#1B1B1B",long:1,m:"grin"},
+ {n:"FAF",t:"RSA · 2013 / 2016",cap:"#1E6B3A",band:"#E3B23C",btn:"#E3B23C",shirt:"#1E6B3A",collar:"#E3B23C",hair:"#B0804C",stubble:1,m:"smirk"},
+ {n:"BANCROFT",t:"AUS · 2018",cap:"#174D3A",band:"#0F3B2C",shirt:C.paper,hair:"#5A3A22",beard:1,m:"o",look:8}
+];
+cast[5].m="flat";
+let h="";
+cast.forEach((c,i)=>{
+  const x=50+(i%3)*347, y=100+Math.floor(i/3)*540;
+  h+=`<div class="wrap" style="left:${x}px;top:${y}px"><div class="card"><div class="tape"></div><div class="tag">${c.t}</div>
+  <svg viewBox="-260 -340 520 800"><g transform="translate(0 0)">${guy(c)}</g></svg><div class="name"><span>${c.n}</span></div></div></div>`;
+});
+document.getElementById("stage").innerHTML=h;
+</script>
+</body></html>

@@ -1,0 +1,596 @@
+[
+  {
+    "id": "w0",
+    "text": "Every",
+    "start": 0.16,
+    "end": 0.48
+  },
+  {
+    "id": "w1",
+    "text": "football",
+    "start": 0.48,
+    "end": 0.96
+  },
+  {
+    "id": "w2",
+    "text": "hat",
+    "start": 0.96,
+    "end": 1.2
+  },
+  {
+    "id": "w3",
+    "text": "trick",
+    "start": 1.28,
+    "end": 1.6
+  },
+  {
+    "id": "w4",
+    "text": "borrows",
+    "start": 1.68,
+    "end": 2
+  },
+  {
+    "id": "w5",
+    "text": "its",
+    "start": 2,
+    "end": 2.16
+  },
+  {
+    "id": "w6",
+    "text": "name",
+    "start": 2.16,
+    "end": 2.32
+  },
+  {
+    "id": "w7",
+    "text": "from",
+    "start": 2.32,
+    "end": 2.48
+  },
+  {
+    "id": "w8",
+    "text": "a",
+    "start": 2.48,
+    "end": 2.56
+  },
+  {
+    "id": "w9",
+    "text": "cricketer",
+    "start": 2.56,
+    "end": 3.28
+  },
+  {
+    "id": "w10",
+    "text": "in",
+    "start": 3.28,
+    "end": 3.44
+  },
+  {
+    "id": "w11",
+    "text": "Sheffield!",
+    "start": 3.44,
+    "end": 4.24
+  },
+  {
+    "id": "w12",
+    "text": "1858.",
+    "start": 4.56,
+    "end": 6
+  },
+  {
+    "id": "w13",
+    "text": "H.",
+    "start": 6,
+    "end": 6.4
+  },
+  {
+    "id": "w14",
+    "text": "H.",
+    "start": 6.4,
+    "end": 6.8
+  },
+  {
+    "id": "w15",
+    "text": "Stevenson.",
+    "start": 6.8,
+    "end": 7.68
+  },
+  {
+    "id": "w16",
+    "text": "Bowling",
+    "start": 7.68,
+    "end": 8.16
+  },
+  {
+    "id": "w17",
+    "text": "for",
+    "start": 8.16,
+    "end": 8.24
+  },
+  {
+    "id": "w18",
+    "text": "the",
+    "start": 8.24,
+    "end": 8.4
+  },
+  {
+    "id": "w19",
+    "text": "All",
+    "start": 8.4,
+    "end": 8.64
+  },
+  {
+    "id": "w20",
+    "text": "England",
+    "start": 8.64,
+    "end": 9.04
+  },
+  {
+    "id": "w21",
+    "text": "1",
+    "start": 9.04,
+    "end": 9.44
+  },
+  {
+    "id": "w22",
+    "text": "at",
+    "start": 9.44,
+    "end": 9.6
+  },
+  {
+    "id": "w23",
+    "text": "Hyde",
+    "start": 9.6,
+    "end": 10.08
+  },
+  {
+    "id": "w24",
+    "text": "Park,",
+    "start": 10.08,
+    "end": 10.4
+  },
+  {
+    "id": "w25",
+    "text": "Sheffield.",
+    "start": 10.4,
+    "end": 11.36
+  },
+  {
+    "id": "w26",
+    "text": "Three",
+    "start": 11.36,
+    "end": 11.68
+  },
+  {
+    "id": "w27",
+    "text": "balls,",
+    "start": 11.68,
+    "end": 12.32
+  },
+  {
+    "id": "w28",
+    "text": "three",
+    "start": 12.32,
+    "end": 12.72
+  },
+  {
+    "id": "w29",
+    "text": "wickets.",
+    "start": 12.72,
+    "end": 13.68
+  },
+  {
+    "id": "w30",
+    "text": "The",
+    "start": 13.68,
+    "end": 13.92
+  },
+  {
+    "id": "w31",
+    "text": "story",
+    "start": 13.92,
+    "end": 14.32
+  },
+  {
+    "id": "w32",
+    "text": "goes,",
+    "start": 14.32,
+    "end": 14.96
+  },
+  {
+    "id": "w33",
+    "text": "a",
+    "start": 14.96,
+    "end": 15.12
+  },
+  {
+    "id": "w34",
+    "text": "collection",
+    "start": 15.12,
+    "end": 15.68
+  },
+  {
+    "id": "w35",
+    "text": "was",
+    "start": 15.68,
+    "end": 15.84
+  },
+  {
+    "id": "w36",
+    "text": "taken",
+    "start": 15.84,
+    "end": 16.16
+  },
+  {
+    "id": "w37",
+    "text": "and",
+    "start": 16.24,
+    "end": 16.48
+  },
+  {
+    "id": "w38",
+    "text": "he",
+    "start": 16.48,
+    "end": 16.64
+  },
+  {
+    "id": "w39",
+    "text": "was",
+    "start": 16.64,
+    "end": 16.8
+  },
+  {
+    "id": "w40",
+    "text": "given",
+    "start": 16.8,
+    "end": 17.12
+  },
+  {
+    "id": "w41",
+    "text": "a",
+    "start": 17.12,
+    "end": 17.2
+  },
+  {
+    "id": "w42",
+    "text": "hat.",
+    "start": 17.2,
+    "end": 17.76
+  },
+  {
+    "id": "w43",
+    "text": "That's",
+    "start": 17.76,
+    "end": 18.08
+  },
+  {
+    "id": "w44",
+    "text": "the",
+    "start": 18.08,
+    "end": 18.24
+  },
+  {
+    "id": "w45",
+    "text": "hat",
+    "start": 18.24,
+    "end": 18.48
+  },
+  {
+    "id": "w46",
+    "text": "in",
+    "start": 18.48,
+    "end": 18.64
+  },
+  {
+    "id": "w47",
+    "text": "hat-trick.",
+    "start": 18.64,
+    "end": 19.68
+  },
+  {
+    "id": "w48",
+    "text": "The",
+    "start": 19.68,
+    "end": 19.84
+  },
+  {
+    "id": "w49",
+    "text": "word",
+    "start": 19.84,
+    "end": 20.08
+  },
+  {
+    "id": "w50",
+    "text": "spread",
+    "start": 20.08,
+    "end": 20.4
+  },
+  {
+    "id": "w51",
+    "text": "to",
+    "start": 20.4,
+    "end": 20.64
+  },
+  {
+    "id": "w52",
+    "text": "football,",
+    "start": 20.64,
+    "end": 21.2
+  },
+  {
+    "id": "w53",
+    "text": "then",
+    "start": 21.2,
+    "end": 21.52
+  },
+  {
+    "id": "w54",
+    "text": "hockey.",
+    "start": 21.52,
+    "end": 22.32
+  },
+  {
+    "id": "w55",
+    "text": "But",
+    "start": 22.32,
+    "end": 22.48
+  },
+  {
+    "id": "w56",
+    "text": "here's",
+    "start": 22.48,
+    "end": 22.8
+  },
+  {
+    "id": "w57",
+    "text": "the",
+    "start": 22.8,
+    "end": 23.04
+  },
+  {
+    "id": "w58",
+    "text": "twist.",
+    "start": 23.04,
+    "end": 23.76
+  },
+  {
+    "id": "w59",
+    "text": "Historians",
+    "start": 23.76,
+    "end": 24.64
+  },
+  {
+    "id": "w60",
+    "text": "still",
+    "start": 24.64,
+    "end": 25.04
+  },
+  {
+    "id": "w61",
+    "text": "argue",
+    "start": 25.04,
+    "end": 25.52
+  },
+  {
+    "id": "w62",
+    "text": "about",
+    "start": 25.52,
+    "end": 25.76
+  },
+  {
+    "id": "w63",
+    "text": "the",
+    "start": 25.76,
+    "end": 26
+  },
+  {
+    "id": "w64",
+    "text": "prize.",
+    "start": 26,
+    "end": 26.72
+  },
+  {
+    "id": "w65",
+    "text": "A",
+    "start": 26.72,
+    "end": 26.96
+  },
+  {
+    "id": "w66",
+    "text": "hat?",
+    "start": 26.96,
+    "end": 27.36
+  },
+  {
+    "id": "w67",
+    "text": "A",
+    "start": 27.6,
+    "end": 27.76
+  },
+  {
+    "id": "w68",
+    "text": "cap?",
+    "start": 27.76,
+    "end": 28.4
+  },
+  {
+    "id": "w69",
+    "text": "Cash?",
+    "start": 28.48,
+    "end": 29.36
+  },
+  {
+    "id": "w70",
+    "text": "One",
+    "start": 29.36,
+    "end": 29.68
+  },
+  {
+    "id": "w71",
+    "text": "newspaper",
+    "start": 29.68,
+    "end": 30.32
+  },
+  {
+    "id": "w72",
+    "text": "from",
+    "start": 30.32,
+    "end": 30.48
+  },
+  {
+    "id": "w73",
+    "text": "that",
+    "start": 30.48,
+    "end": 30.64
+  },
+  {
+    "id": "w74",
+    "text": "year",
+    "start": 30.64,
+    "end": 30.96
+  },
+  {
+    "id": "w75",
+    "text": "may",
+    "start": 30.96,
+    "end": 31.2
+  },
+  {
+    "id": "w76",
+    "text": "describe",
+    "start": 31.2,
+    "end": 31.68
+  },
+  {
+    "id": "w77",
+    "text": "something",
+    "start": 31.68,
+    "end": 32
+  },
+  {
+    "id": "w78",
+    "text": "else",
+    "start": 32,
+    "end": 32.32
+  },
+  {
+    "id": "w79",
+    "text": "entirely.",
+    "start": 32.32,
+    "end": 33.2
+  },
+  {
+    "id": "w80",
+    "text": "The",
+    "start": 33.2,
+    "end": 33.52
+  },
+  {
+    "id": "w81",
+    "text": "word",
+    "start": 33.52,
+    "end": 33.84
+  },
+  {
+    "id": "w82",
+    "text": "is",
+    "start": 33.84,
+    "end": 34.08
+  },
+  {
+    "id": "w83",
+    "text": "definitely",
+    "start": 34.08,
+    "end": 34.64
+  },
+  {
+    "id": "w84",
+    "text": "cricketets.",
+    "start": 34.64,
+    "end": 35.6
+  },
+  {
+    "id": "w85",
+    "text": "The",
+    "start": 35.6,
+    "end": 35.92
+  },
+  {
+    "id": "w86",
+    "text": "hat",
+    "start": 35.92,
+    "end": 36.24
+  },
+  {
+    "id": "w87",
+    "text": "might",
+    "start": 36.56,
+    "end": 36.96
+  },
+  {
+    "id": "w88",
+    "text": "be",
+    "start": 36.96,
+    "end": 37.12
+  },
+  {
+    "id": "w89",
+    "text": "a",
+    "start": 37.12,
+    "end": 37.28
+  },
+  {
+    "id": "w90",
+    "text": "myth.",
+    "start": 37.28,
+    "end": 38
+  },
+  {
+    "id": "w91",
+    "text": "What's",
+    "start": 38,
+    "end": 38.4
+  },
+  {
+    "id": "w92",
+    "text": "the",
+    "start": 38.4,
+    "end": 38.56
+  },
+  {
+    "id": "w93",
+    "text": "best",
+    "start": 38.56,
+    "end": 38.8
+  },
+  {
+    "id": "w94",
+    "text": "hat",
+    "start": 38.8,
+    "end": 39.04
+  },
+  {
+    "id": "w95",
+    "text": "trick",
+    "start": 39.12,
+    "end": 39.44
+  },
+  {
+    "id": "w96",
+    "text": "you've",
+    "start": 39.52,
+    "end": 39.84
+  },
+  {
+    "id": "w97",
+    "text": "ever",
+    "start": 39.84,
+    "end": 40
+  },
+  {
+    "id": "w98",
+    "text": "seen?",
+    "start": 40,
+    "end": 40.4
+  }
+]

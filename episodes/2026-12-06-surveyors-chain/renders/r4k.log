@@ -1,0 +1,19 @@
+  Waiting for another render to finish (pid 4996, project C:\Users\masud\Desktop\Cricket\episodes\2026-12-06-pink-ball-sunset, running 2m 51s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: C:\Users\masud\.cache\hyperframes\locks\render.lock
+  Waiting for another render to finish (pid 5056, project C:\Users\masud\Desktop\Cricket\episodes\2026-12-06-free-hit-field, running 52s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: C:\Users\masud\.cache\hyperframes\locks\render.lock
+  Waiting for another render to finish (pid 15480, project C:\Users\masud\Desktop\Cricket\episodes\2026-12-06-leg-spin-t20, running 1m 27s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: C:\Users\masud\.cache\hyperframes\locks\render.lock
+  Waiting for another render to finish (pid 14800, project C:\Users\masud\Desktop\Cricket\episodes\2026-12-06-underarm-1981, running 2m 6s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: C:\Users\masud\.cache\hyperframes\locks\render.lock
+  Waiting for another render to finish (pid 21332, project C:\Users\masud\Desktop\Cricket\episodes\2026-12-06-half-a-second, running 7m 23s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: C:\Users\masud\.cache\hyperframes\locks\render.lock
+  Waiting for another render to finish (pid 22876, project C:\Users\masud\Desktop\Cricket\episodes\2026-12-06-sydney-barnes, running 10m 59s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: C:\Users\masud\.cache\hyperframes\locks\render.lock
+  Waiting for another render to finish (pid 14508, project C:\Users\masud\Desktop\Cricket\episodes\2026-12-06-leg-spin-t20, running 5m 26s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: C:\Users\masud\.cache\hyperframes\locks\render.lock
+  Waiting for another render to finish (pid 16300, project C:\Users\masud\Desktop\Cricket\episodes\2026-12-06-sydney-barnes, running 3m 54s). Renders run one at a time per user account; pass --no-wait to stop instead.
+  Lock: C:\Users\masud\.cache\hyperframes\locks\render.lock
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Intel)" renderer="ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A8) Direct3D11 vs_5_0 ps_5_0, D3D11)")
+[engine] --experimental-fast-capture disabled for this render: drawElementImage ignores deviceScaleFactor, so scaled (DPR other than 1) output uses screenshot capture.
+[FrameCapture] Timed out closing browser; forcing browser process shutdown

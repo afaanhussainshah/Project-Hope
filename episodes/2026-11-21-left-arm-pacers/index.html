@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #143d30; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .gag { z-index: 20; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.3)); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 12; }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1390px; height: 230px; z-index: 10; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #f6f1e4; color: #1b1b1b;
+        font-size: 88px; line-height: 1.06; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.35)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -20px; width: 120px; height: 36px; margin-left: -60px; background: #e3b23c;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #c1121f; }
+      .cap i { font-style: normal; background: #e3b23c; padding: 0 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="33" data-width="1080" data-height="1920">
+      <div id="sA" class="clip scene" data-start="0" data-duration="4.03" data-track-index="0"><div class="cam"></div></div>
+      <div id="sB" class="clip scene" data-start="4.03" data-duration="3.77" data-track-index="0"><div class="cam"></div></div>
+      <div id="m1" class="clip scene" data-start="7.8" data-duration="3.78" data-track-index="0"><div class="cam"></div></div>
+      <div id="m2" class="clip scene" data-start="11.58" data-duration="3.78" data-track-index="0"><div class="cam"></div></div>
+      <div id="m3" class="clip scene" data-start="15.36" data-duration="3.77" data-track-index="0"><div class="cam"></div></div>
+      <div id="m4" class="clip scene" data-start="19.13" data-duration="3.78" data-track-index="0"><div class="cam"></div></div>
+      <div id="m5" class="clip scene" data-start="22.91" data-duration="3.78" data-track-index="0"><div class="cam"></div></div>
+      <div id="sP" class="clip scene" data-start="26.69" data-duration="3.77" data-track-index="0"><div class="cam"></div></div>
+      <div id="sZ" class="clip scene" data-start="30.46" data-duration="2.54" data-track-index="0"><div class="cam"></div></div>
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="32.75" data-volume="1" data-track-index="3"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="33" data-volume="0.8" data-track-index="2"></audio>
+      <div id="wipe"><svg width="1500" height="2300" viewBox="0 0 1500 2300"><rect width="1500" height="2300" fill="#C9A25E"/><rect width="44" height="2300" fill="#A67C44"/><rect x="1456" width="44" height="2300" fill="#A67C44"/><rect x="60" y="0" width="14" height="2300" fill="#B98E52"/><rect x="1426" y="0" width="14" height="2300" fill="#B98E52"/></svg></div>
+      <div class="clip cap" data-start="0.12" data-duration="1.58" data-track-index="1"><span>WHY IS A <b>LEFT-ARM</b> QUICK</span></div>
+      <div class="clip cap" data-start="1.72" data-duration="1.73" data-track-index="1"><span>SO <b>IMPOSSIBLE</b> TO FACE?</span></div>
+      <div class="clip cap" data-start="4.06" data-duration="0.84" data-track-index="1"><span>IT ANGLES <b>IN</b></span></div>
+      <div class="clip cap" data-start="4.9" data-duration="1.98" data-track-index="1"><span>THEN <b>SEAMS</b> AWAY</span></div>
+      <div class="clip cap" data-start="6.88" data-duration="0.9" data-track-index="1"><span><b>TOO LATE.</b></span></div>
+      <div class="clip cap" data-start="7.85" data-duration="0.7" data-track-index="1"><span><b>WASIM</b> AKRAM</span></div>
+      <div class="clip cap" data-start="8.57" data-duration="1.23" data-track-index="1"><span><b>1992</b> FINAL</span></div>
+      <div class="clip cap" data-start="9.85" data-duration="0.85" data-track-index="1"><span>TWO <b>BALLS</b></span></div>
+      <div class="clip cap" data-start="10.75" data-duration="0.8" data-track-index="1"><span>TWO <b>WICKETS</b></span></div>
+      <div class="clip cap" data-start="11.7" data-duration="0.82" data-track-index="1"><span>MITCHELL <b>JOHNSON</b></span></div>
+      <div class="clip cap" data-start="12.66" data-duration="0.7" data-track-index="1"><span>ONE <b>ASHES</b></span></div>
+      <div class="clip cap" data-start="13.48" data-duration="1.8" data-track-index="1"><span><b>37</b> WICKETS</span></div>
+      <div class="clip cap" data-start="15.4" data-duration="0.92" data-track-index="1"><span>MITCHELL <b>STARC</b></span></div>
+      <div class="clip cap" data-start="16.33" data-duration="1.37" data-track-index="1"><span><b>FIRST BALL</b> OF THE FINAL</span></div>
+      <div class="clip cap" data-start="17.72" data-duration="0.62" data-track-index="1"><span><b>McCULLUM</b></span></div>
+      <div class="clip cap" data-start="18.35" data-duration="0.75" data-track-index="1"><span><b>BOWLED</b></span></div>
+      <div class="clip cap" data-start="19.17" data-duration="0.73" data-track-index="1"><span>TRENT <b>BOULT</b></span></div>
+      <div class="clip cap" data-start="19.92" data-duration="0.63" data-track-index="1"><span><b>NEW BALL</b></span></div>
+      <div class="clip cap" data-start="20.6" data-duration="2.28" data-track-index="1"><span><b>5 FOR 27</b></span></div>
+      <div class="clip cap" data-start="22.93" data-duration="1.22" data-track-index="1"><span>SHAHEEN <b>AFRIDI</b></span></div>
+      <div class="clip cap" data-start="24.2" data-duration="0.95" data-track-index="1"><span><b>FIRST BALL</b></span></div>
+      <div class="clip cap" data-start="25.2" data-duration="0.82" data-track-index="1"><span><b>ROHIT</b></span></div>
+      <div class="clip cap" data-start="26.05" data-duration="0.62" data-track-index="1"><span><b>GONE.</b></span></div>
+      <div class="clip cap" data-start="26.72" data-duration="0.73" data-track-index="1"><span>WRONG <b>ANGLE</b></span></div>
+      <div class="clip cap" data-start="27.47" data-duration="0.98" data-track-index="1"><span>LATE <b>SWING</b></span></div>
+      <div class="clip cap" data-start="28.5" data-duration="1.9" data-track-index="1"><span>A BOWLER THEY <b>RARELY FACE</b></span></div>
+      <div class="clip cap" data-start="30.15" data-duration="1.4" data-track-index="1"><span>THAT&rsquo;S WHY <b>LEFT-ARM</b> IS</span></div>
+      <div class="clip cap" data-start="31.58" data-duration="1.42" data-track-index="1"><span><b>LETHAL!</b></span></div>
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

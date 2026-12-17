@@ -1,0 +1,13 @@
+{
+  "name": "era-averages",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.9.42 preview",
+    "check": "npx --yes hyperframes@0.9.42 check",
+    "render": "npm run render:1080 && npm run render:4k",
+    "publish": "npx --yes hyperframes@0.9.42 publish",
+    "render:1080": "npx --yes hyperframes@0.9.42 render --resolution portrait -o renders/era-averages-1080.mp4",
+    "render:4k": "npx --yes hyperframes@0.9.42 render --resolution portrait-4k -o renders/era-averages-4k.mp4"
+  }
+}

@@ -1,0 +1,21 @@
+{"dur": 40.45, "vo": 37.8, "sfxVol": 0.5,
+"scenes": [["sA",0,4.8],["sB",4.8,13.6],["sC",13.6,22.56],["sD",22.56,30.16],["sE",30.16,33.98],["sQ",33.98,40.1],["sX",40.1,40.45]],
+"caps": [
+[0.0,2.6,"TEST CRICKET USES <b>THREE BALLS</b>"],
+[2.6,4.8,"THEY PLAY LIKE <b>THREE SPORTS</b>"],
+[4.8,7.6,"ENGLAND + WEST INDIES: <b>DUKES</b>"],
+[7.6,9.8,"HAND-STITCHED <b>ALL THE WAY ROUND</b>"],
+[9.8,11.2,"A PROUD <b>SEAM</b>"],
+[11.2,13.6,"IT SWINGS, AND <b>KEEPS SWINGING</b>"],
+[13.6,16.7,"AUSTRALIA + MOST: <b>KOOKABURRA</b>"],
+[16.7,19.7,"ONLY THE <b>OUTER ROWS</b> ARE HAND-STITCHED"],
+[19.7,21.1,"SWINGS <b>EARLY</b>"],
+[21.1,22.56,"THEN GOES <b>SOFT</b>"],
+[22.56,24.9,"INDIA: THE <b>SG</b>"],
+[24.9,27.2,"THICK SEAM. SPINNERS <b>GRIP</b>"],
+[27.2,30.16,"IT SCUFFS UP. THE <b>OLD BALL</b> TAKES OVER"],
+[30.16,32.6,"TOURING ISN'T JUST <b>NEW PITCHES</b>"],
+[32.6,33.98,"IT'S A <b>NEW BALL</b>"],
+[33.98,36.5,"ONE BALL, <b>EVERY TEST</b>?"],
+[36.5,40.1,"WHICH SHOULD IT BE? <b>1, 2 OR 3</b>"]
+]}

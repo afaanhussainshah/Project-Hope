@@ -1,0 +1,144 @@
+{
+ "dur": 39.65,
+ "vo": 37.64,
+ "sfxVol": 0.5,
+ "scenes": [
+  [
+   "sA",
+   0,
+   5.68
+  ],
+  [
+   "sB",
+   5.68,
+   9.92
+  ],
+  [
+   "sC",
+   9.92,
+   14.88
+  ],
+  [
+   "sD",
+   14.88,
+   21.44
+  ],
+  [
+   "sE",
+   21.44,
+   24.0
+  ],
+  [
+   "sF",
+   24.0,
+   28.8
+  ],
+  [
+   "sG",
+   28.8,
+   35.68
+  ],
+  [
+   "sQ",
+   35.68,
+   39.2
+  ],
+  [
+   "sX",
+   39.2,
+   39.65
+  ]
+ ],
+ "caps": [
+  [
+   0,
+   2.56,
+   "THE FIRST <b>INTERNATIONAL</b> MATCH"
+  ],
+  [
+   2.56,
+   3.6,
+   "NO <b>ENGLAND</b>"
+  ],
+  [
+   3.6,
+   4.8,
+   "NO <b>AUSTRALIA</b>"
+  ],
+  [
+   4.8,
+   5.68,
+   "NO <b>INDIA</b>"
+  ],
+  [
+   5.68,
+   7.76,
+   "IT WAS PLAYED IN <b>MANHATTAN</b>"
+  ],
+  [
+   7.76,
+   9.92,
+   "<b>SEPTEMBER 1844</b>"
+  ],
+  [
+   9.92,
+   12.16,
+   "<b>ST GEORGE'S</b> CRICKET CLUB"
+  ],
+  [
+   12.16,
+   14.88,
+   "NEAR <b>30TH ST</b> AND <b>BROADWAY</b>"
+  ],
+  [
+   14.88,
+   18.0,
+   "BILLED AS <b>USA</b> VS <b>CANADA</b>"
+  ],
+  [
+   18.0,
+   19.44,
+   "<b>CROWDS</b> CAME"
+  ],
+  [
+   19.44,
+   21.44,
+   "<b>$1,000</b> ON THE LINE"
+  ],
+  [
+   21.44,
+   24.0,
+   "<b>CANADA</b> WON BY <b>23 RUNS</b>"
+  ],
+  [
+   24.0,
+   26.96,
+   "CRICKET WAS <b>HUGE</b> IN AMERICA"
+  ],
+  [
+   26.96,
+   28.8,
+   "THEN <b>BASEBALL</b> TOOK OVER"
+  ],
+  [
+   28.8,
+   31.36,
+   "NEW YORKERS <b>WALK PAST</b> IT"
+  ],
+  [
+   31.36,
+   33.52,
+   "EVERY DAY. <b>NO IDEA.</b>"
+  ],
+  [
+   33.52,
+   35.68,
+   "INTERNATIONAL CRICKET <b>STARTED HERE</b>"
+  ],
+  [
+   35.68,
+   39.2,
+   "SEND THIS TO SOMEONE <b>IN NEW YORK</b>"
+  ]
+ ]
+}

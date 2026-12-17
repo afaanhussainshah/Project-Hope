@@ -1,0 +1,8 @@
+{
+  "video": "renders/__SLUG__-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": { "caption": "" },
+  "youtube": { "title": "", "description": "", "tags": ["cricket"] },
+  "pinned_comment": "",
+  "publish_at": null
+}

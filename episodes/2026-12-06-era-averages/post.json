@@ -1,0 +1,20 @@
+{
+  "video": "renders/era-averages-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "Not all 50s are equal. In the 1950s a Test wicket cost 28.6 runs. In the 2000s, 34.2. In the 2020s, 30.6. So a 50 then and a 50 now are different animals. Who's the best batter of the 2020s? Send this to the friend who ranks batters by average. #cricket #testcricket #statwars"
+  },
+  "youtube": {
+    "title": "A 50 Isn't Always a 50 #cricket #shorts",
+    "description": "Runs per wicket by decade (Statsguru, all Tests): 1950s 28.60, 2000s 34.18, 2020s 30.62. Same average, different era.",
+    "tags": [
+      "cricket",
+      "test cricket",
+      "batting average",
+      "stats",
+      "statwars"
+    ]
+  },
+  "pinned_comment": "Source: ESPNcricinfo Statsguru, all Tests, runs per wicket: 1950-59 28.60, 2000-09 34.18, 2020-Dec 2026 30.62. Since 2019: 30.31 (ESPN, Jun 2025). Ratios rounded.",
+  "publish_at": null
+}

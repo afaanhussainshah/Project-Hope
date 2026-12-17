@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #143d30; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .gag { z-index: 20; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.3)); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 12; }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1280px; height: 230px; z-index: 10; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #f6f1e4; color: #1b1b1b;
+        font-size: 88px; line-height: 1.06; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.35)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -20px; width: 120px; height: 36px; margin-left: -60px; background: #e3b23c;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #c1121f; }
+      .cap i { font-style: normal; background: #e3b23c; padding: 0 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="40.2" data-width="1080" data-height="1920">
+      <div id="sA" class="clip scene" data-start="0" data-duration="4.1" data-track-index="0"><div class="cam"></div></div>
+      <div id="sB" class="clip scene" data-start="4.1" data-duration="1.8" data-track-index="0"><div class="cam"></div></div>
+      <div id="sC" class="clip scene" data-start="5.9" data-duration="4.5" data-track-index="0"><div class="cam"></div></div>
+      <div id="sD" class="clip scene" data-start="10.4" data-duration="4.5" data-track-index="0"><div class="cam"></div></div>
+      <div id="sE" class="clip scene" data-start="14.9" data-duration="1.6" data-track-index="0"><div class="cam"></div></div>
+      <div id="sF1" class="clip scene" data-start="16.5" data-duration="7.2" data-track-index="0"><div class="cam"></div></div>
+      <div id="sF2" class="clip scene" data-start="23.7" data-duration="2.5" data-track-index="0"><div class="cam"></div></div>
+      <div id="sG" class="clip scene" data-start="26.2" data-duration="3.0" data-track-index="0"><div class="cam"></div></div>
+      <div id="sH" class="clip scene" data-start="29.2" data-duration="4.1" data-track-index="0"><div class="cam"></div></div>
+      <div id="sI" class="clip scene" data-start="33.3" data-duration="5.6" data-track-index="0"><div class="cam"></div></div>
+      <div id="sK" class="clip scene" data-start="38.9" data-duration="1.3" data-track-index="0"><div class="cam"></div></div>
+
+
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="40.2" data-volume="1" data-track-index="3"></audio>
+
+      <div id="wipe"><svg width="1500" height="2300" viewBox="0 0 1500 2300"><rect width="1500" height="2300" fill="#C9A25E"/><rect width="44" height="2300" fill="#A67C44"/><rect x="1456" width="44" height="2300" fill="#A67C44"/><rect x="60" y="0" width="14" height="2300" fill="#B98E52"/><rect x="1426" y="0" width="14" height="2300" fill="#B98E52"/></svg></div>
+
+      <div class="clip cap" data-start="0.05" data-duration="2.3" data-track-index="1"><span>TAILENDER <b>IN LATE</b></span></div>
+      <div class="clip cap" data-start="2.4" data-duration="1.7" data-track-index="1"><span>TO PROTECT THE <b>STAR</b></span></div>
+      <div class="clip cap" data-start="4.15" data-duration="1.7" data-track-index="1"><span>DOES IT <b>WORK?</b></span></div>
+      <div class="clip cap" data-start="5.95" data-duration="2.4" data-track-index="1"><span>NIGHTWATCHMAN'S JOB:</span></div>
+      <div class="clip cap" data-start="8.45" data-duration="1.9" data-track-index="1"><span>SURVIVE UNTIL <b>STUMPS</b></span></div>
+      <div class="clip cap" data-start="10.45" data-duration="1.6" data-track-index="1"><span>AND MOSTLY, <b>THEY DO</b></span></div>
+      <div class="clip cap" data-start="12.05" data-duration="2.8" data-track-index="1"><span>NEARLY <b>70%</b> MAKE IT</span></div>
+      <div class="clip cap" data-start="14.95" data-duration="1.5" data-track-index="1"><span>HERE'S THE <b>PROBLEM</b></span></div>
+      <div class="clip cap" data-start="16.55" data-duration="2.6" data-track-index="1"><span>TESTS, <b>1980–98</b></span></div>
+      <div class="clip cap" data-start="19.2" data-duration="2.0" data-track-index="1"><span>TEAMS WITH ONE FINISHED</span></div>
+      <div class="clip cap" data-start="21.3" data-duration="2.3" data-track-index="1"><span>BELOW <b>EXPECTED</b></span></div>
+      <div class="clip cap" data-start="23.75" data-duration="1.7" data-track-index="1"><span>MORE THAN <b>25 RUNS</b></span></div>
+      <div class="clip cap" data-start="25.4" data-duration="0.8" data-track-index="1"><span><b>SHORT</b></span></div>
+      <div class="clip cap" data-start="26.3" data-duration="1.8" data-track-index="1"><span>SURVIVING ISN&rsquo;T</span></div>
+      <div class="clip cap" data-start="28.1" data-duration="1.1" data-track-index="1"><span><b>HELPING</b></span></div>
+      <div class="clip cap" data-start="29.3" data-duration="1.5" data-track-index="1"><span>THE FAMOUS <b>EXCEPTION?</b></span></div>
+      <div class="clip cap" data-start="30.7" data-duration="2.5" data-track-index="1"><span>JASON <b>GILLESPIE</b></span></div>
+      <div class="clip cap" data-start="33.35" data-duration="1.8" data-track-index="1"><span>SENT IN AS <b>NIGHTWATCHMAN</b></span></div>
+      <div class="clip cap" data-start="35.3" data-duration="1.6" data-track-index="1"><span><b>201</b> NOT OUT</span></div>
+      <div class="clip cap" data-start="37.2" data-duration="1.6" data-track-index="1"><span>HIS <b>FINAL</b> TEST</span></div>
+      <div class="clip cap" data-start="38.95" data-duration="1.25" data-track-index="1"><span>WOULD YOU <b>SEND ONE IN?</b></span></div>
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

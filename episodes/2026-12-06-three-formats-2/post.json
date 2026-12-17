@@ -1,0 +1,21 @@
+{
+  "video": "renders/three-formats-p2-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "Test vs ODI vs T20, part 2: the rules nobody notices. Two balls, three brands, and a red card. Send it to the friend who \"knows cricket\". 🏏 #cricket #cricketfacts #cricketrules #odi #crickmythscentral"
+  },
+  "youtube": {
+    "title": "Test vs ODI vs T20: rules nobody notices, Part 2",
+    "description": "Two new balls, three ball brands, the 2-minute rule, over-rate penalties, and how ODIs and T20Is were born by accident. Part 2 of 2.\nSources: ICC Playing Conditions (June 2025, Oct 2026), ICC T20I clause 40, ESPNcricinfo on the first ODI (1971) and the first T20I (2005).",
+    "tags": [
+      "cricket",
+      "odi",
+      "t20",
+      "test cricket",
+      "cricket rules",
+      "cricket history"
+    ]
+  },
+  "pinned_comment": "Which one surprised you? Sources: ICC Playing Conditions (June 2025, Oct 2026), ICC T20I clause 40, ESPNcricinfo on the first ODI (1971) and the first T20I (2005).",
+  "publish_at": null
+}

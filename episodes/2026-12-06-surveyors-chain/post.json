@@ -1,0 +1,18 @@
+{
+  "video": "renders/surveyors-chain-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "The length of a cricket pitch was set by a land surveyor. 22 yards = one Gunter's chain (66 ft, 100 links). Send this to whoever wins your pub quiz. #cricket #cricketfacts #soundslikeamyth"
+  },
+  "youtube": {
+    "title": "Why a cricket pitch is exactly 22 yards (a surveyor's chain) #shorts",
+    "description": "Edmund Gunter's measuring chain, c. 1620: 66 feet, 100 links. The 1744 Laws set the pitch at one chain.",
+    "tags": [
+      "cricket",
+      "cricket facts",
+      "laws of cricket"
+    ]
+  },
+  "pinned_comment": "Sources: Edmund Gunter's chain (introduced c. 1620; 66 ft = 22 yd; 10 chains = 1 furlong; 10 square chains = 1 acre). 1744 Laws of Cricket set the wicket distance at 22 yards.",
+  "publish_at": null
+}

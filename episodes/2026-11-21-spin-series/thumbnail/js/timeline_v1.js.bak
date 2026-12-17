@@ -1,0 +1,7 @@
+const XS = [135, 340, 540, 740, 945];
+CAST.forEach(([id], i) => { gsap.set(`#${id}w`, { x: XS[i], y: 1560, scale: i === 2 ? 0.6 : 0.52, svgOrigin: "0 0" }); prep(id, { m: "flat" }); });
+const E = [{ m: "o", brow: [-8, 8, -10], look: [-10, -22], head: [-6, 0] }, { m: "wide", brow: [-16, 16, -12], eye: 1.15, look: [0, -18] }, { m: "grin", brow: [-14, 14, -10], eye: 1.1, look: [0, -20] }, { m: "wobble", brow: [10, -10, -6], look: [12, -20], head: [6, 0] }, { m: "o", brow: [-8, 8, -10], look: [10, -22], head: [6, 0] }];
+CAST.forEach(([id], i) => face(id, 0, E[i], 0.01));
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+tl.seek(0);

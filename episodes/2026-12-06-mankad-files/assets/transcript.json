@@ -1,0 +1,638 @@
+[
+  {
+    "id": "w0",
+    "text": "Everyone",
+    "start": 0,
+    "end": 0.48
+  },
+  {
+    "id": "w1",
+    "text": "says",
+    "start": 0.48,
+    "end": 0.72
+  },
+  {
+    "id": "w2",
+    "text": "the",
+    "start": 0.72,
+    "end": 0.8
+  },
+  {
+    "id": "w3",
+    "text": "Mankad",
+    "start": 0.8,
+    "end": 1.44
+  },
+  {
+    "id": "w4",
+    "text": "is",
+    "start": 1.6,
+    "end": 1.76
+  },
+  {
+    "id": "w5",
+    "text": "cheating.",
+    "start": 1.76,
+    "end": 2.48
+  },
+  {
+    "id": "w6",
+    "text": "Wrong.",
+    "start": 2.48,
+    "end": 3.12
+  },
+  {
+    "id": "w7",
+    "text": "It's",
+    "start": 3.12,
+    "end": 3.44
+  },
+  {
+    "id": "w8",
+    "text": "a",
+    "start": 3.44,
+    "end": 3.52
+  },
+  {
+    "id": "w9",
+    "text": "runout,",
+    "start": 3.52,
+    "end": 4.08
+  },
+  {
+    "id": "w10",
+    "text": "and",
+    "start": 4.08,
+    "end": 4.24
+  },
+  {
+    "id": "w11",
+    "text": "the",
+    "start": 4.24,
+    "end": 4.4
+  },
+  {
+    "id": "w12",
+    "text": "law",
+    "start": 4.4,
+    "end": 4.72
+  },
+  {
+    "id": "w13",
+    "text": "says",
+    "start": 4.72,
+    "end": 5.04
+  },
+  {
+    "id": "w14",
+    "text": "so.",
+    "start": 5.04,
+    "end": 5.6
+  },
+  {
+    "id": "w15",
+    "text": "Exhibit",
+    "start": 5.6,
+    "end": 6.24
+  },
+  {
+    "id": "w16",
+    "text": "1.",
+    "start": 6.24,
+    "end": 6.8
+  },
+  {
+    "id": "w17",
+    "text": "Sydney,",
+    "start": 6.8,
+    "end": 7.6
+  },
+  {
+    "id": "w18",
+    "text": "1947.",
+    "start": 7.6,
+    "end": 8.88
+  },
+  {
+    "id": "w19",
+    "text": "Vinu",
+    "start": 8.88,
+    "end": 9.2
+  },
+  {
+    "id": "w20",
+    "text": "Mankad",
+    "start": 9.44,
+    "end": 10
+  },
+  {
+    "id": "w21",
+    "text": "warns",
+    "start": 10.08,
+    "end": 10.4
+  },
+  {
+    "id": "w22",
+    "text": "Bill",
+    "start": 10.4,
+    "end": 10.64
+  },
+  {
+    "id": "w23",
+    "text": "Brown",
+    "start": 10.64,
+    "end": 11.04
+  },
+  {
+    "id": "w24",
+    "text": "for",
+    "start": 11.04,
+    "end": 11.2
+  },
+  {
+    "id": "w25",
+    "text": "leaving",
+    "start": 11.2,
+    "end": 11.44
+  },
+  {
+    "id": "w26",
+    "text": "his",
+    "start": 11.44,
+    "end": 11.52
+  },
+  {
+    "id": "w27",
+    "text": "crease",
+    "start": 11.52,
+    "end": 12.08
+  },
+  {
+    "id": "w28",
+    "text": "early,",
+    "start": 12.08,
+    "end": 12.56
+  },
+  {
+    "id": "w29",
+    "text": "then",
+    "start": 12.56,
+    "end": 12.8
+  },
+  {
+    "id": "w30",
+    "text": "takes",
+    "start": 12.8,
+    "end": 13.04
+  },
+  {
+    "id": "w31",
+    "text": "the",
+    "start": 13.04,
+    "end": 13.12
+  },
+  {
+    "id": "w32",
+    "text": "bails",
+    "start": 13.12,
+    "end": 13.68
+  },
+  {
+    "id": "w33",
+    "text": "off.",
+    "start": 13.68,
+    "end": 14.08
+  },
+  {
+    "id": "w34",
+    "text": "Even",
+    "start": 14.08,
+    "end": 14.4
+  },
+  {
+    "id": "w35",
+    "text": "Australia's",
+    "start": 14.4,
+    "end": 15.04
+  },
+  {
+    "id": "w36",
+    "text": "captain",
+    "start": 15.04,
+    "end": 15.36
+  },
+  {
+    "id": "w37",
+    "text": "Don",
+    "start": 15.44,
+    "end": 15.68
+  },
+  {
+    "id": "w38",
+    "text": "Bradman",
+    "start": 15.84,
+    "end": 16.4
+  },
+  {
+    "id": "w39",
+    "text": "calls",
+    "start": 16.56,
+    "end": 16.72
+  },
+  {
+    "id": "w40",
+    "text": "it",
+    "start": 16.72,
+    "end": 16.88
+  },
+  {
+    "id": "w41",
+    "text": "legitimate.",
+    "start": 16.88,
+    "end": 17.84
+  },
+  {
+    "id": "w42",
+    "text": "Exhibit",
+    "start": 17.84,
+    "end": 18.4
+  },
+  {
+    "id": "w43",
+    "text": "2.",
+    "start": 18.4,
+    "end": 18.96
+  },
+  {
+    "id": "w44",
+    "text": "Jaipur",
+    "start": 18.96,
+    "end": 19.76
+  },
+  {
+    "id": "w45",
+    "text": "2019.",
+    "start": 19.92,
+    "end": 20.88
+  },
+  {
+    "id": "w46",
+    "text": "Ashwin",
+    "start": 20.88,
+    "end": 21.6
+  },
+  {
+    "id": "w47",
+    "text": "does",
+    "start": 21.6,
+    "end": 21.76
+  },
+  {
+    "id": "w48",
+    "text": "it",
+    "start": 21.76,
+    "end": 21.84
+  },
+  {
+    "id": "w49",
+    "text": "to",
+    "start": 21.84,
+    "end": 21.92
+  },
+  {
+    "id": "w50",
+    "text": "Joss",
+    "start": 21.92,
+    "end": 22.24
+  },
+  {
+    "id": "w51",
+    "text": "Butler",
+    "start": 22.24,
+    "end": 22.72
+  },
+  {
+    "id": "w52",
+    "text": "on",
+    "start": 22.72,
+    "end": 22.96
+  },
+  {
+    "id": "w53",
+    "text": "69.",
+    "start": 22.96,
+    "end": 23.92
+  },
+  {
+    "id": "w54",
+    "text": "The",
+    "start": 23.92,
+    "end": 24.16
+  },
+  {
+    "id": "w55",
+    "text": "IPL",
+    "start": 24.16,
+    "end": 24.96
+  },
+  {
+    "id": "w56",
+    "text": "loses",
+    "start": 24.96,
+    "end": 25.52
+  },
+  {
+    "id": "w57",
+    "text": "its",
+    "start": 25.52,
+    "end": 25.76
+  },
+  {
+    "id": "w58",
+    "text": "mind.",
+    "start": 26,
+    "end": 26.72
+  },
+  {
+    "id": "w59",
+    "text": "Exhibit",
+    "start": 26.72,
+    "end": 27.36
+  },
+  {
+    "id": "w60",
+    "text": "3.",
+    "start": 27.36,
+    "end": 28
+  },
+  {
+    "id": "w61",
+    "text": "Lords,",
+    "start": 28,
+    "end": 28.8
+  },
+  {
+    "id": "w62",
+    "text": "2022.",
+    "start": 28.8,
+    "end": 29.92
+  },
+  {
+    "id": "w63",
+    "text": "Deep",
+    "start": 29.92,
+    "end": 30.24
+  },
+  {
+    "id": "w64",
+    "text": "T",
+    "start": 30.32,
+    "end": 30.4
+  },
+  {
+    "id": "w65",
+    "text": "Sharma",
+    "start": 30.56,
+    "end": 31.12
+  },
+  {
+    "id": "w66",
+    "text": "runs",
+    "start": 31.12,
+    "end": 31.36
+  },
+  {
+    "id": "w67",
+    "text": "out",
+    "start": 31.36,
+    "end": 31.44
+  },
+  {
+    "id": "w68",
+    "text": "Charlie",
+    "start": 31.44,
+    "end": 31.84
+  },
+  {
+    "id": "w69",
+    "text": "Dean",
+    "start": 31.84,
+    "end": 32.08
+  },
+  {
+    "id": "w70",
+    "text": "in",
+    "start": 32.08,
+    "end": 32.24
+  },
+  {
+    "id": "w71",
+    "text": "Julangoswami's",
+    "start": 32.24,
+    "end": 33.6
+  },
+  {
+    "id": "w72",
+    "text": "Farewell",
+    "start": 33.6,
+    "end": 34.08
+  },
+  {
+    "id": "w73",
+    "text": "Match.",
+    "start": 34.08,
+    "end": 34.64
+  },
+  {
+    "id": "w74",
+    "text": "The",
+    "start": 34.64,
+    "end": 34.8
+  },
+  {
+    "id": "w75",
+    "text": "crowd",
+    "start": 34.8,
+    "end": 35.36
+  },
+  {
+    "id": "w76",
+    "text": "boos.",
+    "start": 35.36,
+    "end": 36.24
+  },
+  {
+    "id": "w77",
+    "text": "Seven",
+    "start": 36.24,
+    "end": 36.64
+  },
+  {
+    "id": "w78",
+    "text": "days",
+    "start": 36.64,
+    "end": 36.96
+  },
+  {
+    "id": "w79",
+    "text": "later,",
+    "start": 36.96,
+    "end": 37.52
+  },
+  {
+    "id": "w80",
+    "text": "a",
+    "start": 37.52,
+    "end": 37.68
+  },
+  {
+    "id": "w81",
+    "text": "new",
+    "start": 37.68,
+    "end": 37.92
+  },
+  {
+    "id": "w82",
+    "text": "law",
+    "start": 37.92,
+    "end": 38.24
+  },
+  {
+    "id": "w83",
+    "text": "moves",
+    "start": 38.24,
+    "end": 38.56
+  },
+  {
+    "id": "w84",
+    "text": "it",
+    "start": 38.56,
+    "end": 38.72
+  },
+  {
+    "id": "w85",
+    "text": "out",
+    "start": 38.72,
+    "end": 38.88
+  },
+  {
+    "id": "w86",
+    "text": "of",
+    "start": 38.88,
+    "end": 38.96
+  },
+  {
+    "id": "w87",
+    "text": "unfair",
+    "start": 38.96,
+    "end": 39.52
+  },
+  {
+    "id": "w88",
+    "text": "play",
+    "start": 39.52,
+    "end": 39.92
+  },
+  {
+    "id": "w89",
+    "text": "and",
+    "start": 39.92,
+    "end": 40.16
+  },
+  {
+    "id": "w90",
+    "text": "into",
+    "start": 40.16,
+    "end": 40.48
+  },
+  {
+    "id": "w91",
+    "text": "runouts.",
+    "start": 40.48,
+    "end": 41.44
+  },
+  {
+    "id": "w92",
+    "text": "Sounds",
+    "start": 41.44,
+    "end": 41.92
+  },
+  {
+    "id": "w93",
+    "text": "like",
+    "start": 41.92,
+    "end": 42.08
+  },
+  {
+    "id": "w94",
+    "text": "a",
+    "start": 42.08,
+    "end": 42.24
+  },
+  {
+    "id": "w95",
+    "text": "myth.",
+    "start": 42.24,
+    "end": 42.96
+  },
+  {
+    "id": "w96",
+    "text": "It",
+    "start": 42.96,
+    "end": 43.2
+  },
+  {
+    "id": "w97",
+    "text": "happened.",
+    "start": 43.2,
+    "end": 44.08
+  },
+  {
+    "id": "w98",
+    "text": "ManCad.",
+    "start": 44.08,
+    "end": 44.96
+  },
+  {
+    "id": "w99",
+    "text": "Fair",
+    "start": 45.12,
+    "end": 45.52
+  },
+  {
+    "id": "w100",
+    "text": "or",
+    "start": 45.52,
+    "end": 45.76
+  },
+  {
+    "id": "w101",
+    "text": "not",
+    "start": 45.76,
+    "end": 45.84
+  },
+  {
+    "id": "w102",
+    "text": "cricket.",
+    "start": 46,
+    "end": 46.88
+  },
+  {
+    "id": "w103",
+    "text": "One",
+    "start": 46.88,
+    "end": 47.28
+  },
+  {
+    "id": "w104",
+    "text": "or",
+    "start": 47.28,
+    "end": 47.52
+  },
+  {
+    "id": "w105",
+    "text": "two.",
+    "start": 47.52,
+    "end": 47.92
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "video": "renders/steyn-strike-rate-1080p.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "Dale Steyn took a Test wicket every 42 balls. Strike rate beats average. Send this to an Anderson fan. #cricket #testcricket #dalesteyn #jimmyanderson"
+  },
+  "youtube": {
+    "title": "Steyn's 42-ball wicket rate",
+    "description": "Steyn SR 42.3 vs Anderson SR 56.8. Source: Statsguru, Dec 2026, min 400 Test wickets.",
+    "tags": [
+      "cricket",
+      "testcricket",
+      "dalesteyn",
+      "jimmyanderson",
+      "statwars"
+    ]
+  },
+  "pinned_comment": "Sources: Statsguru, Dec 2026, min 400 Test wickets. Steyn SR 42.3 (439 wkts), Anderson SR 56.8 (704 wkts). Who gets your new ball?",
+  "publish_at": null
+}

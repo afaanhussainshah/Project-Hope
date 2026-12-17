@@ -1,0 +1,22 @@
+{"dur": 38.05, "vo": 37.15, "sfxVol": 0.5,
+"scenes": [["sA",0,4.54],["sB",4.54,10.9],["sC",10.9,18.9],["sD",18.9,27.0],["sE",27.0,30.95],["sF",30.95,34.4],["sQ",34.4,37.6],["sX",37.6,38.05]],
+"caps": [
+[0.0,1.44,"IN <b>1908</b>"],
+[1.44,3.76,"THE BEST BOWLER IN ENGLAND"],
+[3.76,4.54,"<b>AMERICAN.</b>"],
+[4.54,7.9,"<b>1.</b> PHILADELPHIA: A SERIOUS <b>CRICKET CITY</b>"],
+[7.9,9.4,"ITS CLUBS TOURED <b>ENGLAND</b>"],
+[9.4,10.9,"VS THE <b>COUNTIES</b>"],
+[10.9,14.96,"<b>2.</b> THEIR STAR: A TALL, <b>FAST</b> BOWLER"],
+[14.96,17.8,"HE MADE THE BALL <b>SWING LATE</b>"],
+[17.8,18.9,"ON <b>PURPOSE</b>"],
+[18.9,21.9,"<b>3.</b> 1908, AGED <b>35</b>"],
+[21.9,25.2,"<b>87 WICKETS</b> AT 11 EACH"],
+[25.2,27.0,"TOP OF THE <b>ENGLISH AVERAGES</b>"],
+[27.0,29.4,"<b>4.</b> THEN AMERICAN CRICKET <b>FADED</b>"],
+[29.4,30.95,"AND <b>HE</b> FADED WITH IT"],
+[30.95,32.08,"HIS <b>NAME</b>..."],
+[32.08,33.2,"<b>BART KING</b>"],
+[33.2,34.4,"NOW YOU <b>KNOW</b>"],
+[34.4,37.6,"WHO'S THE MOST <b>FORGOTTEN GREAT</b> YOU KNOW OF?"]
+]}

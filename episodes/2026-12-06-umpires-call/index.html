@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #143d30; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .gag { z-index: 20; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(6px 6px 0 rgba(0, 0, 0, 0.25)); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 12; }
+      .cap { position: absolute; left: 60px; width: 900px; bottom: 500px; z-index: 10; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 900px; padding: 12px 30px 16px; background: #f6f1e4; color: #1b1b1b;
+        font-size: 82px; line-height: 1.05; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(6px 6px 0 rgba(0, 0, 0, 0.25)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -18px; width: 120px; height: 34px; margin-left: -60px; background: #e3b23c;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #c1121f; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="40.75" data-width="1080" data-height="1920">
+      <div id="sA" class="clip scene" data-start="0" data-duration="5.92" data-track-index="0"><div class="cam"></div></div>
+      <div id="sB" class="clip scene" data-start="5.92" data-duration="5.92" data-track-index="0"><div class="cam"></div></div>
+      <div id="sC" class="clip scene" data-start="11.84" data-duration="4.88" data-track-index="0"><div class="cam"></div></div>
+      <div id="sD" class="clip scene" data-start="16.72" data-duration="3.12" data-track-index="0"><div class="cam"></div></div>
+      <div id="sE" class="clip scene" data-start="19.84" data-duration="4.88" data-track-index="0"><div class="cam"></div></div>
+      <div id="sF" class="clip scene" data-start="24.72" data-duration="4.16" data-track-index="0"><div class="cam"></div></div>
+      <div id="sG" class="clip scene" data-start="28.88" data-duration="4.64" data-track-index="0"><div class="cam"></div></div>
+      <div id="sH" class="clip scene" data-start="33.52" data-duration="2.16" data-track-index="0"><div class="cam"></div></div>
+      <div id="sQ" class="clip scene" data-start="35.68" data-duration="4.62" data-track-index="0"><div class="cam"></div></div>
+      <div id="sX" class="clip scene" data-start="40.3" data-duration="0.45" data-track-index="0"><div class="cam"></div></div>
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="39.16" data-volume="1" data-track-index="3"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="40.75" data-volume="0.5" data-track-index="2"></audio>
+      <div id="wipe"><svg width="1500" height="2300" viewBox="0 0 1500 2300"><rect width="1500" height="2300" fill="#C9A25E"/><rect width="44" height="2300" fill="#A67C44"/><rect x="1456" width="44" height="2300" fill="#A67C44"/><rect x="60" y="0" width="14" height="2300" fill="#B98E52"/><rect x="1426" y="0" width="14" height="2300" fill="#B98E52"/></svg></div>
+      <div id="c0" class="clip cap" data-start="0.0" data-duration="3.28" data-track-index="1"><span>IF HAWK-EYE SHOWS <b>HITTING</b>, IT'S OUT?</span></div>
+      <div id="c1" class="clip cap" data-start="3.28" data-duration="0.72" data-track-index="1"><span><b>WRONG.</b></span></div>
+      <div id="c2" class="clip cap" data-start="4.0" data-duration="1.92" data-track-index="1"><span><b>HALF A BALL</b> DECIDES IT</span></div>
+      <div id="c3" class="clip cap" data-start="5.92" data-duration="2.96" data-track-index="1"><span><b>1.</b> TRACKING CAN'T SEE <b>THE FUTURE</b></span></div>
+      <div id="c4" class="clip cap" data-start="8.88" data-duration="2.96" data-track-index="1"><span>AFTER THE PAD, IT'S A <b>PREDICTION</b></span></div>
+      <div id="c5" class="clip cap" data-start="11.84" data-duration="2.32" data-track-index="1"><span><b>2.</b> HALF THE BALL HAS TO HIT</span></div>
+      <div id="c6" class="clip cap" data-start="14.16" data-duration="2.56" data-track-index="1"><span>THE <b>ZONE</b> OVER THE STUMPS</span></div>
+      <div id="c7" class="clip cap" data-start="16.72" data-duration="3.12" data-track-index="1"><span><b>3.</b> LESS THAN HALF? THE <b>CALL STANDS</b></span></div>
+      <div id="c8" class="clip cap" data-start="19.84" data-duration="1.44" data-track-index="1"><span><b>OUT</b> STAYS OUT</span></div>
+      <div id="c9" class="clip cap" data-start="21.28" data-duration="1.84" data-track-index="1"><span><b>NOT OUT</b> STAYS NOT OUT</span></div>
+      <div id="c10" class="clip cap" data-start="23.12" data-duration="1.6" data-track-index="1"><span>THAT'S <b>UMPIRE'S CALL</b></span></div>
+      <div id="c11" class="clip cap" data-start="24.72" data-duration="2.16" data-track-index="1"><span><b>4.</b> IN 2021, THE ZONE</span></div>
+      <div id="c12" class="clip cap" data-start="26.88" data-duration="2.0" data-track-index="1"><span>GREW TO THE <b>TOP OF THE BAILS</b></span></div>
+      <div id="c13" class="clip cap" data-start="28.88" data-duration="1.76" data-track-index="1"><span>HAWK-EYE'S OWN <b>INVENTOR</b> SAID</span></div>
+      <div id="c14" class="clip cap" data-start="30.64" data-duration="2.88" data-track-index="1"><span>IT CAN BE OFF BY UP TO <b>10 MM</b></span></div>
+      <div id="c15" class="clip cap" data-start="33.52" data-duration="1.2" data-track-index="1"><span><b>SAME</b> REPLAY.</span></div>
+      <div id="c16" class="clip cap" data-start="34.72" data-duration="0.96" data-track-index="1"><span><b>TWO</b> ANSWERS.</span></div>
+      <div id="c17" class="clip cap" data-start="35.68" data-duration="2.4" data-track-index="1"><span>KEEP <b>UMPIRE'S CALL</b> OR SCRAP IT?</span></div>
+      <div id="c18" class="clip cap" data-start="38.08" data-duration="2.22" data-track-index="1"><span><b>1 OR 2</b></span></div>
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/kit.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

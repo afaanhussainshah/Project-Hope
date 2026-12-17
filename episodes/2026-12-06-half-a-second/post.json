@@ -1,0 +1,19 @@
+{
+  "video": "renders/half-a-second-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "At 145 km/h a batter gets about half a second, and the decision comes even sooner. That gap is the corridor of uncertainty. Send this to the friend who says \"just leave it\". #cricket #cricketfacts #bowling #batting"
+  },
+  "youtube": {
+    "title": "The corridor of uncertainty, explained (0.5s)",
+    "description": "About half a second from release to bat at 145 km/h. The corridor of uncertainty is a gap in decision time.",
+    "tags": [
+      "cricket",
+      "bowling",
+      "batting",
+      "cricket explained"
+    ]
+  },
+  "pinned_comment": "Sources: basic kinematics (20.12 m at 145 km/h is about 0.5s, ignoring bounce slowdown). Leave or play at 'just outside off': which would you pick?",
+  "publish_at": null
+}

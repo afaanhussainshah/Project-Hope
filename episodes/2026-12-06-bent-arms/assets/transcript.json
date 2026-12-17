@@ -1,0 +1,650 @@
+[
+  {
+    "id": "w0",
+    "text": "Everyone",
+    "start": 0,
+    "end": 0.48
+  },
+  {
+    "id": "w1",
+    "text": "says",
+    "start": 0.48,
+    "end": 0.72
+  },
+  {
+    "id": "w2",
+    "text": "a",
+    "start": 0.72,
+    "end": 0.88
+  },
+  {
+    "id": "w3",
+    "text": "legal",
+    "start": 0.88,
+    "end": 1.28
+  },
+  {
+    "id": "w4",
+    "text": "action",
+    "start": 1.28,
+    "end": 1.6
+  },
+  {
+    "id": "w5",
+    "text": "means",
+    "start": 1.6,
+    "end": 1.84
+  },
+  {
+    "id": "w6",
+    "text": "a",
+    "start": 1.84,
+    "end": 2
+  },
+  {
+    "id": "w7",
+    "text": "straight",
+    "start": 2,
+    "end": 2.4
+  },
+  {
+    "id": "w8",
+    "text": "arm.",
+    "start": 2.4,
+    "end": 3.04
+  },
+  {
+    "id": "w9",
+    "text": "Wrong!",
+    "start": 3.04,
+    "end": 3.84
+  },
+  {
+    "id": "w10",
+    "text": "Almost",
+    "start": 3.84,
+    "end": 4.24
+  },
+  {
+    "id": "w11",
+    "text": "every",
+    "start": 4.24,
+    "end": 4.56
+  },
+  {
+    "id": "w12",
+    "text": "bowler",
+    "start": 4.56,
+    "end": 4.96
+  },
+  {
+    "id": "w13",
+    "text": "bends",
+    "start": 5.12,
+    "end": 5.52
+  },
+  {
+    "id": "w14",
+    "text": "it.",
+    "start": 5.52,
+    "end": 5.92
+  },
+  {
+    "id": "w15",
+    "text": "In",
+    "start": 5.92,
+    "end": 6.16
+  },
+  {
+    "id": "w16",
+    "text": "2004,",
+    "start": 6.16,
+    "end": 6.96
+  },
+  {
+    "id": "w17",
+    "text": "the",
+    "start": 6.96,
+    "end": 7.12
+  },
+  {
+    "id": "w18",
+    "text": "ICC",
+    "start": 7.12,
+    "end": 7.68
+  },
+  {
+    "id": "w19",
+    "text": "filmed",
+    "start": 7.68,
+    "end": 8.08
+  },
+  {
+    "id": "w20",
+    "text": "the",
+    "start": 8.08,
+    "end": 8.16
+  },
+  {
+    "id": "w21",
+    "text": "best",
+    "start": 8.16,
+    "end": 8.4
+  },
+  {
+    "id": "w22",
+    "text": "bowlers",
+    "start": 8.4,
+    "end": 8.88
+  },
+  {
+    "id": "w23",
+    "text": "in",
+    "start": 8.88,
+    "end": 8.96
+  },
+  {
+    "id": "w24",
+    "text": "the",
+    "start": 8.96,
+    "end": 9.04
+  },
+  {
+    "id": "w25",
+    "text": "world",
+    "start": 9.04,
+    "end": 9.28
+  },
+  {
+    "id": "w26",
+    "text": "at",
+    "start": 9.28,
+    "end": 9.44
+  },
+  {
+    "id": "w27",
+    "text": "the",
+    "start": 9.44,
+    "end": 9.52
+  },
+  {
+    "id": "w28",
+    "text": "champions'",
+    "start": 9.52,
+    "end": 10.16
+  },
+  {
+    "id": "w29",
+    "text": "trophy",
+    "start": 10.16,
+    "end": 10.56
+  },
+  {
+    "id": "w30",
+    "text": "and",
+    "start": 10.64,
+    "end": 10.8
+  },
+  {
+    "id": "w31",
+    "text": "measured",
+    "start": 10.8,
+    "end": 11.2
+  },
+  {
+    "id": "w32",
+    "text": "every",
+    "start": 11.2,
+    "end": 11.52
+  },
+  {
+    "id": "w33",
+    "text": "elbow.",
+    "start": 11.52,
+    "end": 12.32
+  },
+  {
+    "id": "w34",
+    "text": "Thirteen",
+    "start": 12.32,
+    "end": 12.88
+  },
+  {
+    "id": "w35",
+    "text": "of",
+    "start": 12.88,
+    "end": 13.12
+  },
+  {
+    "id": "w36",
+    "text": "23",
+    "start": 13.12,
+    "end": 13.84
+  },
+  {
+    "id": "w37",
+    "text": "bent",
+    "start": 13.84,
+    "end": 14.32
+  },
+  {
+    "id": "w38",
+    "text": "past",
+    "start": 14.32,
+    "end": 14.56
+  },
+  {
+    "id": "w39",
+    "text": "the",
+    "start": 14.56,
+    "end": 14.64
+  },
+  {
+    "id": "w40",
+    "text": "limit.",
+    "start": 14.64,
+    "end": 15.28
+  },
+  {
+    "id": "w41",
+    "text": "Only",
+    "start": 15.28,
+    "end": 15.6
+  },
+  {
+    "id": "w42",
+    "text": "one",
+    "start": 15.6,
+    "end": 15.84
+  },
+  {
+    "id": "w43",
+    "text": "man",
+    "start": 15.84,
+    "end": 16.08
+  },
+  {
+    "id": "w44",
+    "text": "kept",
+    "start": 16.08,
+    "end": 16.4
+  },
+  {
+    "id": "w45",
+    "text": "it",
+    "start": 16.4,
+    "end": 16.56
+  },
+  {
+    "id": "w46",
+    "text": "dead",
+    "start": 16.56,
+    "end": 16.88
+  },
+  {
+    "id": "w47",
+    "text": "straight,",
+    "start": 16.88,
+    "end": 17.36
+  },
+  {
+    "id": "w48",
+    "text": "Ramnaresh",
+    "start": 17.36,
+    "end": 18.32
+  },
+  {
+    "id": "w49",
+    "text": "Sawan,",
+    "start": 18.32,
+    "end": 18.96
+  },
+  {
+    "id": "w50",
+    "text": "a",
+    "start": 19.04,
+    "end": 19.12
+  },
+  {
+    "id": "w51",
+    "text": "part",
+    "start": 19.12,
+    "end": 19.36
+  },
+  {
+    "id": "w52",
+    "text": "time",
+    "start": 19.36,
+    "end": 19.44
+  },
+  {
+    "id": "w53",
+    "text": "leg",
+    "start": 19.6,
+    "end": 19.84
+  },
+  {
+    "id": "w54",
+    "text": "spinner.",
+    "start": 19.84,
+    "end": 20.48
+  },
+  {
+    "id": "w55",
+    "text": "Back",
+    "start": 20.48,
+    "end": 20.64
+  },
+  {
+    "id": "w56",
+    "text": "then,",
+    "start": 20.64,
+    "end": 20.96
+  },
+  {
+    "id": "w57",
+    "text": "spinners",
+    "start": 20.96,
+    "end": 21.52
+  },
+  {
+    "id": "w58",
+    "text": "were",
+    "start": 21.52,
+    "end": 21.6
+  },
+  {
+    "id": "w59",
+    "text": "allowed",
+    "start": 21.6,
+    "end": 22
+  },
+  {
+    "id": "w60",
+    "text": "5",
+    "start": 22,
+    "end": 22.24
+  },
+  {
+    "id": "w61",
+    "text": "degrees,",
+    "start": 22.24,
+    "end": 22.72
+  },
+  {
+    "id": "w62",
+    "text": "and",
+    "start": 22.72,
+    "end": 22.88
+  },
+  {
+    "id": "w63",
+    "text": "Muralither",
+    "start": 22.88,
+    "end": 23.68
+  },
+  {
+    "id": "w64",
+    "text": "and",
+    "start": 23.68,
+    "end": 23.76
+  },
+  {
+    "id": "w65",
+    "text": "Dusra",
+    "start": 23.84,
+    "end": 24.48
+  },
+  {
+    "id": "w66",
+    "text": "had",
+    "start": 24.48,
+    "end": 24.64
+  },
+  {
+    "id": "w67",
+    "text": "measured",
+    "start": 24.64,
+    "end": 24.96
+  },
+  {
+    "id": "w68",
+    "text": "14.",
+    "start": 24.96,
+    "end": 25.68
+  },
+  {
+    "id": "w69",
+    "text": "So",
+    "start": 25.68,
+    "end": 25.92
+  },
+  {
+    "id": "w70",
+    "text": "the",
+    "start": 25.92,
+    "end": 26.08
+  },
+  {
+    "id": "w71",
+    "text": "scientists",
+    "start": 26.08,
+    "end": 26.64
+  },
+  {
+    "id": "w72",
+    "text": "asked,",
+    "start": 26.64,
+    "end": 27.2
+  },
+  {
+    "id": "w73",
+    "text": "why",
+    "start": 27.2,
+    "end": 27.6
+  },
+  {
+    "id": "w74",
+    "text": "punish",
+    "start": 27.6,
+    "end": 28
+  },
+  {
+    "id": "w75",
+    "text": "a",
+    "start": 28,
+    "end": 28.16
+  },
+  {
+    "id": "w76",
+    "text": "bend",
+    "start": 28.16,
+    "end": 28.48
+  },
+  {
+    "id": "w77",
+    "text": "the",
+    "start": 28.56,
+    "end": 28.64
+  },
+  {
+    "id": "w78",
+    "text": "eye",
+    "start": 28.64,
+    "end": 28.96
+  },
+  {
+    "id": "w79",
+    "text": "can't",
+    "start": 28.96,
+    "end": 29.28
+  },
+  {
+    "id": "w80",
+    "text": "even",
+    "start": 29.28,
+    "end": 29.44
+  },
+  {
+    "id": "w81",
+    "text": "see?",
+    "start": 29.44,
+    "end": 29.84
+  },
+  {
+    "id": "w82",
+    "text": "Anything",
+    "start": 30,
+    "end": 30.48
+  },
+  {
+    "id": "w83",
+    "text": "under",
+    "start": 30.48,
+    "end": 30.72
+  },
+  {
+    "id": "w84",
+    "text": "15",
+    "start": 30.72,
+    "end": 31.2
+  },
+  {
+    "id": "w85",
+    "text": "degrees",
+    "start": 31.2,
+    "end": 31.6
+  },
+  {
+    "id": "w86",
+    "text": "is",
+    "start": 31.6,
+    "end": 31.84
+  },
+  {
+    "id": "w87",
+    "text": "invisible.",
+    "start": 31.84,
+    "end": 32.64
+  },
+  {
+    "id": "w88",
+    "text": "The",
+    "start": 32.64,
+    "end": 32.8
+  },
+  {
+    "id": "w89",
+    "text": "ICC",
+    "start": 32.8,
+    "end": 33.52
+  },
+  {
+    "id": "w90",
+    "text": "made",
+    "start": 33.52,
+    "end": 33.68
+  },
+  {
+    "id": "w91",
+    "text": "it",
+    "start": 33.68,
+    "end": 33.84
+  },
+  {
+    "id": "w92",
+    "text": "15",
+    "start": 33.84,
+    "end": 34.48
+  },
+  {
+    "id": "w93",
+    "text": "for",
+    "start": 34.48,
+    "end": 34.64
+  },
+  {
+    "id": "w94",
+    "text": "everyone.",
+    "start": 34.64,
+    "end": 35.2
+  },
+  {
+    "id": "w95",
+    "text": "Sounds",
+    "start": 35.52,
+    "end": 35.92
+  },
+  {
+    "id": "w96",
+    "text": "like",
+    "start": 35.92,
+    "end": 36.08
+  },
+  {
+    "id": "w97",
+    "text": "a",
+    "start": 36.08,
+    "end": 36.24
+  },
+  {
+    "id": "w98",
+    "text": "myth.",
+    "start": 36.24,
+    "end": 36.88
+  },
+  {
+    "id": "w99",
+    "text": "It",
+    "start": 36.88,
+    "end": 37.12
+  },
+  {
+    "id": "w100",
+    "text": "happened.",
+    "start": 37.12,
+    "end": 37.68
+  },
+  {
+    "id": "w101",
+    "text": "Murreli.",
+    "start": 37.92,
+    "end": 38.88
+  },
+  {
+    "id": "w102",
+    "text": "Legend",
+    "start": 38.88,
+    "end": 39.36
+  },
+  {
+    "id": "w103",
+    "text": "or",
+    "start": 39.36,
+    "end": 39.6
+  },
+  {
+    "id": "w104",
+    "text": "loophole?",
+    "start": 39.6,
+    "end": 40.48
+  },
+  {
+    "id": "w105",
+    "text": "One",
+    "start": 40.48,
+    "end": 40.88
+  },
+  {
+    "id": "w106",
+    "text": "or",
+    "start": 40.88,
+    "end": 41.12
+  },
+  {
+    "id": "w107",
+    "text": "two.",
+    "start": 41.12,
+    "end": 41.52
+  }
+]

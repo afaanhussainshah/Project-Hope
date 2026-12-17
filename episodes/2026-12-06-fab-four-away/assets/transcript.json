@@ -1,0 +1,434 @@
+[
+  {
+    "id": "w0",
+    "text": "Rank",
+    "start": 0.08,
+    "end": 0.32
+  },
+  {
+    "id": "w1",
+    "text": "Cole,",
+    "start": 0.48,
+    "end": 1.12
+  },
+  {
+    "id": "w2",
+    "text": "Smith,",
+    "start": 1.12,
+    "end": 1.6
+  },
+  {
+    "id": "w3",
+    "text": "Root,",
+    "start": 1.6,
+    "end": 2.08
+  },
+  {
+    "id": "w4",
+    "text": "and",
+    "start": 2.08,
+    "end": 2.24
+  },
+  {
+    "id": "w5",
+    "text": "Williamson",
+    "start": 2.24,
+    "end": 2.72
+  },
+  {
+    "id": "w6",
+    "text": "by",
+    "start": 2.8,
+    "end": 3.04
+  },
+  {
+    "id": "w7",
+    "text": "away",
+    "start": 3.04,
+    "end": 3.36
+  },
+  {
+    "id": "w8",
+    "text": "tests",
+    "start": 3.52,
+    "end": 3.76
+  },
+  {
+    "id": "w9",
+    "text": "only.",
+    "start": 3.92,
+    "end": 4.24
+  },
+  {
+    "id": "w10",
+    "text": "And",
+    "start": 4.24,
+    "end": 4.48
+  },
+  {
+    "id": "w11",
+    "text": "the",
+    "start": 4.48,
+    "end": 4.64
+  },
+  {
+    "id": "w12",
+    "text": "order",
+    "start": 4.64,
+    "end": 5.04
+  },
+  {
+    "id": "w13",
+    "text": "changes.",
+    "start": 5.04,
+    "end": 5.92
+  },
+  {
+    "id": "w14",
+    "text": "Career",
+    "start": 5.92,
+    "end": 6.4
+  },
+  {
+    "id": "w15",
+    "text": "averages",
+    "start": 6.4,
+    "end": 7.04
+  },
+  {
+    "id": "w16",
+    "text": "first.",
+    "start": 7.04,
+    "end": 7.68
+  },
+  {
+    "id": "w17",
+    "text": "Smith,",
+    "start": 7.68,
+    "end": 8.4
+  },
+  {
+    "id": "w18",
+    "text": "55.",
+    "start": 8.4,
+    "end": 9.36
+  },
+  {
+    "id": "w19",
+    "text": "Williamson,",
+    "start": 9.36,
+    "end": 10.16
+  },
+  {
+    "id": "w20",
+    "text": "54.",
+    "start": 10.16,
+    "end": 11.12
+  },
+  {
+    "id": "w21",
+    "text": "Root",
+    "start": 11.12,
+    "end": 11.6
+  },
+  {
+    "id": "w22",
+    "text": "50.",
+    "start": 11.76,
+    "end": 12.32
+  },
+  {
+    "id": "w23",
+    "text": "Coley",
+    "start": 12.48,
+    "end": 13.12
+  },
+  {
+    "id": "w24",
+    "text": "47.",
+    "start": 13.28,
+    "end": 14.4
+  },
+  {
+    "id": "w25",
+    "text": "Now",
+    "start": 14.4,
+    "end": 14.72
+  },
+  {
+    "id": "w26",
+    "text": "remove",
+    "start": 14.72,
+    "end": 15.28
+  },
+  {
+    "id": "w27",
+    "text": "every",
+    "start": 15.28,
+    "end": 15.6
+  },
+  {
+    "id": "w28",
+    "text": "home",
+    "start": 15.6,
+    "end": 16.08
+  },
+  {
+    "id": "w29",
+    "text": "test.",
+    "start": 16.08,
+    "end": 16.8
+  },
+  {
+    "id": "w30",
+    "text": "Smith",
+    "start": 16.8,
+    "end": 17.44
+  },
+  {
+    "id": "w31",
+    "text": "barely",
+    "start": 17.44,
+    "end": 17.92
+  },
+  {
+    "id": "w32",
+    "text": "moves,",
+    "start": 17.92,
+    "end": 18.64
+  },
+  {
+    "id": "w33",
+    "text": "53.",
+    "start": 18.64,
+    "end": 19.68
+  },
+  {
+    "id": "w34",
+    "text": "Root",
+    "start": 19.68,
+    "end": 20.08
+  },
+  {
+    "id": "w35",
+    "text": "holds",
+    "start": 20.24,
+    "end": 20.56
+  },
+  {
+    "id": "w36",
+    "text": "at",
+    "start": 20.56,
+    "end": 20.72
+  },
+  {
+    "id": "w37",
+    "text": "46.5",
+    "start": 20.72,
+    "end": 21.68
+  },
+  {
+    "id": "w38",
+    "text": "and",
+    "start": 21.92,
+    "end": 22.08
+  },
+  {
+    "id": "w39",
+    "text": "climb",
+    "start": 22.08,
+    "end": 22.56
+  },
+  {
+    "id": "w40",
+    "text": "to",
+    "start": 22.56,
+    "end": 22.8
+  },
+  {
+    "id": "w41",
+    "text": "second.",
+    "start": 22.8,
+    "end": 23.44
+  },
+  {
+    "id": "w42",
+    "text": "Cole",
+    "start": 23.44,
+    "end": 23.76
+  },
+  {
+    "id": "w43",
+    "text": "41.5.",
+    "start": 24.32,
+    "end": 25.6
+  },
+  {
+    "id": "w44",
+    "text": "And",
+    "start": 25.6,
+    "end": 25.84
+  },
+  {
+    "id": "w45",
+    "text": "Williamson?",
+    "start": 25.84,
+    "end": 26.8
+  },
+  {
+    "id": "w46",
+    "text": "66",
+    "start": 26.8,
+    "end": 27.44
+  },
+  {
+    "id": "w47",
+    "text": "at",
+    "start": 27.6,
+    "end": 27.84
+  },
+  {
+    "id": "w48",
+    "text": "home.",
+    "start": 27.84,
+    "end": 28.4
+  },
+  {
+    "id": "w49",
+    "text": "41",
+    "start": 28.4,
+    "end": 29.2
+  },
+  {
+    "id": "w50",
+    "text": "away.",
+    "start": 29.2,
+    "end": 30
+  },
+  {
+    "id": "w51",
+    "text": "From",
+    "start": 30,
+    "end": 30.4
+  },
+  {
+    "id": "w52",
+    "text": "second",
+    "start": 30.4,
+    "end": 30.96
+  },
+  {
+    "id": "w53",
+    "text": "to",
+    "start": 31.2,
+    "end": 31.52
+  },
+  {
+    "id": "w54",
+    "text": "last.",
+    "start": 31.52,
+    "end": 32.4
+  },
+  {
+    "id": "w55",
+    "text": "Home",
+    "start": 32.4,
+    "end": 32.8
+  },
+  {
+    "id": "w56",
+    "text": "runs",
+    "start": 32.8,
+    "end": 33.28
+  },
+  {
+    "id": "w57",
+    "text": "count,",
+    "start": 33.28,
+    "end": 33.84
+  },
+  {
+    "id": "w58",
+    "text": "but",
+    "start": 33.84,
+    "end": 34.08
+  },
+  {
+    "id": "w59",
+    "text": "the",
+    "start": 34.08,
+    "end": 34.24
+  },
+  {
+    "id": "w60",
+    "text": "hardest",
+    "start": 34.24,
+    "end": 34.72
+  },
+  {
+    "id": "w61",
+    "text": "runs",
+    "start": 34.72,
+    "end": 35.12
+  },
+  {
+    "id": "w62",
+    "text": "are",
+    "start": 35.12,
+    "end": 35.28
+  },
+  {
+    "id": "w63",
+    "text": "made",
+    "start": 35.28,
+    "end": 35.6
+  },
+  {
+    "id": "w64",
+    "text": "away.",
+    "start": 35.6,
+    "end": 36.24
+  },
+  {
+    "id": "w65",
+    "text": "Who's",
+    "start": 36.24,
+    "end": 36.64
+  },
+  {
+    "id": "w66",
+    "text": "the",
+    "start": 36.64,
+    "end": 36.8
+  },
+  {
+    "id": "w67",
+    "text": "best",
+    "start": 36.8,
+    "end": 37.12
+  },
+  {
+    "id": "w68",
+    "text": "traveller",
+    "start": 37.12,
+    "end": 37.44
+  },
+  {
+    "id": "w69",
+    "text": "of",
+    "start": 37.6,
+    "end": 37.76
+  },
+  {
+    "id": "w70",
+    "text": "the",
+    "start": 37.76,
+    "end": 37.92
+  },
+  {
+    "id": "w71",
+    "text": "four?",
+    "start": 37.92,
+    "end": 38.32
+  }
+]

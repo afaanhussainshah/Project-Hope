@@ -1,0 +1,16 @@
+{
+  "video": "renders/chase-418-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "418. Still the record. Four teams have ever chased 400+ in a Test, and nobody has gone higher than West Indies at Antigua in 2003. Which team breaks it next? Data as of Dec 2026. #cricket #testcricket #statwars"
+  },
+  "youtube": {
+    "title": "Nobody Has Chased More Than 418 in a Test",
+    "description": "Only four teams have ever chased 400+ in Test cricket. The record is 418 (West Indies, Antigua 2003). As of Dec 2026.",
+    "tags": [
+      "cricket"
+    ]
+  },
+  "pinned_comment": "Sources: ESPNcricinfo, Guinness World Records. Chases: Australia 404/3 (Headingley 1948), India 406/4 (Port of Spain 1976), West Indies 418/7 (Antigua 2003), South Africa 414/4 (Perth 2008). As of Dec 2026.",
+  "publish_at": null
+}

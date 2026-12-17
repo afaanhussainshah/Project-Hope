@@ -1,0 +1,692 @@
+[
+  {
+    "id": "w0",
+    "text": "Everyone",
+    "start": 0,
+    "end": 0.48
+  },
+  {
+    "id": "w1",
+    "text": "says",
+    "start": 0.48,
+    "end": 0.64
+  },
+  {
+    "id": "w2",
+    "text": "bowl",
+    "start": 0.8,
+    "end": 1.28
+  },
+  {
+    "id": "w3",
+    "text": "first",
+    "start": 1.28,
+    "end": 1.44
+  },
+  {
+    "id": "w4",
+    "text": "when",
+    "start": 1.52,
+    "end": 1.68
+  },
+  {
+    "id": "w5",
+    "text": "it's",
+    "start": 1.68,
+    "end": 1.84
+  },
+  {
+    "id": "w6",
+    "text": "cloud,",
+    "start": 1.84,
+    "end": 2.48
+  },
+  {
+    "id": "w7",
+    "text": "the",
+    "start": 2.48,
+    "end": 2.64
+  },
+  {
+    "id": "w8",
+    "text": "ball",
+    "start": 2.64,
+    "end": 2.96
+  },
+  {
+    "id": "w9",
+    "text": "will",
+    "start": 2.96,
+    "end": 3.12
+  },
+  {
+    "id": "w10",
+    "text": "swing.",
+    "start": 3.12,
+    "end": 3.92
+  },
+  {
+    "id": "w11",
+    "text": "Wrong!",
+    "start": 3.92,
+    "end": 4.64
+  },
+  {
+    "id": "w12",
+    "text": "Scientists",
+    "start": 4.64,
+    "end": 5.36
+  },
+  {
+    "id": "w13",
+    "text": "tested!",
+    "start": 5.36,
+    "end": 6.4
+  },
+  {
+    "id": "w14",
+    "text": "1.",
+    "start": 6.4,
+    "end": 7.2
+  },
+  {
+    "id": "w15",
+    "text": "In",
+    "start": 7.2,
+    "end": 7.44
+  },
+  {
+    "id": "w16",
+    "text": "2012,",
+    "start": 7.44,
+    "end": 8.4
+  },
+  {
+    "id": "w17",
+    "text": "researchers",
+    "start": 8.4,
+    "end": 9.04
+  },
+  {
+    "id": "w18",
+    "text": "put",
+    "start": 9.04,
+    "end": 9.2
+  },
+  {
+    "id": "w19",
+    "text": "cricket",
+    "start": 9.2,
+    "end": 9.52
+  },
+  {
+    "id": "w20",
+    "text": "balls",
+    "start": 9.68,
+    "end": 10
+  },
+  {
+    "id": "w21",
+    "text": "in",
+    "start": 10,
+    "end": 10.08
+  },
+  {
+    "id": "w22",
+    "text": "a",
+    "start": 10.08,
+    "end": 10.16
+  },
+  {
+    "id": "w23",
+    "text": "weather",
+    "start": 10.16,
+    "end": 10.56
+  },
+  {
+    "id": "w24",
+    "text": "chamber",
+    "start": 10.56,
+    "end": 10.88
+  },
+  {
+    "id": "w25",
+    "text": "and",
+    "start": 10.88,
+    "end": 11.04
+  },
+  {
+    "id": "w26",
+    "text": "took",
+    "start": 11.04,
+    "end": 11.28
+  },
+  {
+    "id": "w27",
+    "text": "them",
+    "start": 11.28,
+    "end": 11.44
+  },
+  {
+    "id": "w28",
+    "text": "from",
+    "start": 11.44,
+    "end": 11.6
+  },
+  {
+    "id": "w29",
+    "text": "bone",
+    "start": 11.6,
+    "end": 12.08
+  },
+  {
+    "id": "w30",
+    "text": "dry",
+    "start": 12.08,
+    "end": 12.48
+  },
+  {
+    "id": "w31",
+    "text": "to",
+    "start": 12.48,
+    "end": 12.64
+  },
+  {
+    "id": "w32",
+    "text": "fully",
+    "start": 12.64,
+    "end": 13.12
+  },
+  {
+    "id": "w33",
+    "text": "humid.",
+    "start": 13.12,
+    "end": 13.92
+  },
+  {
+    "id": "w34",
+    "text": "2.",
+    "start": 13.92,
+    "end": 14.48
+  },
+  {
+    "id": "w35",
+    "text": "A",
+    "start": 14.64,
+    "end": 14.8
+  },
+  {
+    "id": "w36",
+    "text": "laser",
+    "start": 14.8,
+    "end": 15.28
+  },
+  {
+    "id": "w37",
+    "text": "scanner",
+    "start": 15.28,
+    "end": 15.76
+  },
+  {
+    "id": "w38",
+    "text": "checked",
+    "start": 15.76,
+    "end": 16.16
+  },
+  {
+    "id": "w39",
+    "text": "every",
+    "start": 16.16,
+    "end": 16.48
+  },
+  {
+    "id": "w40",
+    "text": "ball.",
+    "start": 16.48,
+    "end": 17.12
+  },
+  {
+    "id": "w41",
+    "text": "Humidity",
+    "start": 17.12,
+    "end": 17.84
+  },
+  {
+    "id": "w42",
+    "text": "didn't",
+    "start": 17.84,
+    "end": 18.16
+  },
+  {
+    "id": "w43",
+    "text": "change",
+    "start": 18.16,
+    "end": 18.4
+  },
+  {
+    "id": "w44",
+    "text": "its",
+    "start": 18.4,
+    "end": 18.64
+  },
+  {
+    "id": "w45",
+    "text": "shape",
+    "start": 18.64,
+    "end": 19.04
+  },
+  {
+    "id": "w46",
+    "text": "at",
+    "start": 19.04,
+    "end": 19.36
+  },
+  {
+    "id": "w47",
+    "text": "all.",
+    "start": 19.36,
+    "end": 19.84
+  },
+  {
+    "id": "w48",
+    "text": "3.",
+    "start": 19.84,
+    "end": 20.4
+  },
+  {
+    "id": "w49",
+    "text": "The",
+    "start": 20.64,
+    "end": 20.88
+  },
+  {
+    "id": "w50",
+    "text": "swing?",
+    "start": 20.88,
+    "end": 21.6
+  },
+  {
+    "id": "w51",
+    "text": "Full",
+    "start": 21.6,
+    "end": 22
+  },
+  {
+    "id": "w52",
+    "text": "humidity",
+    "start": 22,
+    "end": 22.72
+  },
+  {
+    "id": "w53",
+    "text": "actually",
+    "start": 22.72,
+    "end": 23.12
+  },
+  {
+    "id": "w54",
+    "text": "cut",
+    "start": 23.12,
+    "end": 23.52
+  },
+  {
+    "id": "w55",
+    "text": "it",
+    "start": 23.52,
+    "end": 23.76
+  },
+  {
+    "id": "w56",
+    "text": "by",
+    "start": 23.76,
+    "end": 24
+  },
+  {
+    "id": "w57",
+    "text": "about",
+    "start": 24,
+    "end": 24.24
+  },
+  {
+    "id": "w58",
+    "text": "5",
+    "start": 24.24,
+    "end": 24.56
+  },
+  {
+    "id": "w59",
+    "text": "millimeters.",
+    "start": 24.56,
+    "end": 25.6
+  },
+  {
+    "id": "w60",
+    "text": "So",
+    "start": 25.6,
+    "end": 25.84
+  },
+  {
+    "id": "w61",
+    "text": "what",
+    "start": 25.92,
+    "end": 26.16
+  },
+  {
+    "id": "w62",
+    "text": "really",
+    "start": 26.16,
+    "end": 26.48
+  },
+  {
+    "id": "w63",
+    "text": "swings",
+    "start": 26.48,
+    "end": 27.04
+  },
+  {
+    "id": "w64",
+    "text": "it?",
+    "start": 27.04,
+    "end": 27.52
+  },
+  {
+    "id": "w65",
+    "text": "The",
+    "start": 27.52,
+    "end": 27.76
+  },
+  {
+    "id": "w66",
+    "text": "seam.",
+    "start": 27.76,
+    "end": 28.56
+  },
+  {
+    "id": "w67",
+    "text": "Angle",
+    "start": 28.56,
+    "end": 29.04
+  },
+  {
+    "id": "w68",
+    "text": "it",
+    "start": 29.04,
+    "end": 29.2
+  },
+  {
+    "id": "w69",
+    "text": "about",
+    "start": 29.2,
+    "end": 29.44
+  },
+  {
+    "id": "w70",
+    "text": "20",
+    "start": 29.44,
+    "end": 29.84
+  },
+  {
+    "id": "w71",
+    "text": "degrees,",
+    "start": 29.84,
+    "end": 30.4
+  },
+  {
+    "id": "w72",
+    "text": "bowl",
+    "start": 30.4,
+    "end": 30.8
+  },
+  {
+    "id": "w73",
+    "text": "around",
+    "start": 30.8,
+    "end": 31.12
+  },
+  {
+    "id": "w74",
+    "text": "70",
+    "start": 31.12,
+    "end": 31.52
+  },
+  {
+    "id": "w75",
+    "text": "miles",
+    "start": 31.52,
+    "end": 31.84
+  },
+  {
+    "id": "w76",
+    "text": "an",
+    "start": 31.84,
+    "end": 32
+  },
+  {
+    "id": "w77",
+    "text": "hour,",
+    "start": 32,
+    "end": 32.32
+  },
+  {
+    "id": "w78",
+    "text": "and",
+    "start": 32.32,
+    "end": 32.56
+  },
+  {
+    "id": "w79",
+    "text": "the",
+    "start": 32.56,
+    "end": 32.64
+  },
+  {
+    "id": "w80",
+    "text": "air",
+    "start": 32.64,
+    "end": 33.04
+  },
+  {
+    "id": "w81",
+    "text": "does",
+    "start": 33.04,
+    "end": 33.28
+  },
+  {
+    "id": "w82",
+    "text": "the",
+    "start": 33.28,
+    "end": 33.52
+  },
+  {
+    "id": "w83",
+    "text": "rest.",
+    "start": 33.52,
+    "end": 34
+  },
+  {
+    "id": "w84",
+    "text": "The",
+    "start": 34,
+    "end": 34.16
+  },
+  {
+    "id": "w85",
+    "text": "scientists",
+    "start": 34.16,
+    "end": 34.8
+  },
+  {
+    "id": "w86",
+    "text": "think",
+    "start": 34.8,
+    "end": 35.12
+  },
+  {
+    "id": "w87",
+    "text": "clouds",
+    "start": 35.12,
+    "end": 35.68
+  },
+  {
+    "id": "w88",
+    "text": "might",
+    "start": 35.68,
+    "end": 36
+  },
+  {
+    "id": "w89",
+    "text": "just",
+    "start": 36,
+    "end": 36.16
+  },
+  {
+    "id": "w90",
+    "text": "mean",
+    "start": 36.16,
+    "end": 36.48
+  },
+  {
+    "id": "w91",
+    "text": "calmer",
+    "start": 36.48,
+    "end": 36.96
+  },
+  {
+    "id": "w92",
+    "text": "air.",
+    "start": 36.96,
+    "end": 37.52
+  },
+  {
+    "id": "w93",
+    "text": "Nobody's",
+    "start": 37.52,
+    "end": 38.08
+  },
+  {
+    "id": "w94",
+    "text": "proved",
+    "start": 38.08,
+    "end": 38.4
+  },
+  {
+    "id": "w95",
+    "text": "it",
+    "start": 38.4,
+    "end": 38.56
+  },
+  {
+    "id": "w96",
+    "text": "yet.",
+    "start": 38.56,
+    "end": 39.2
+  },
+  {
+    "id": "w97",
+    "text": "Clouds",
+    "start": 39.2,
+    "end": 39.68
+  },
+  {
+    "id": "w98",
+    "text": "look",
+    "start": 39.68,
+    "end": 39.92
+  },
+  {
+    "id": "w99",
+    "text": "good",
+    "start": 39.92,
+    "end": 40.08
+  },
+  {
+    "id": "w100",
+    "text": "on",
+    "start": 40.08,
+    "end": 40.32
+  },
+  {
+    "id": "w101",
+    "text": "TV.",
+    "start": 40.32,
+    "end": 41.04
+  },
+  {
+    "id": "w102",
+    "text": "The",
+    "start": 41.04,
+    "end": 41.2
+  },
+  {
+    "id": "w103",
+    "text": "seam",
+    "start": 41.2,
+    "end": 41.68
+  },
+  {
+    "id": "w104",
+    "text": "does",
+    "start": 41.68,
+    "end": 41.92
+  },
+  {
+    "id": "w105",
+    "text": "the",
+    "start": 41.92,
+    "end": 42
+  },
+  {
+    "id": "w106",
+    "text": "work.",
+    "start": 42,
+    "end": 42.56
+  },
+  {
+    "id": "w107",
+    "text": "Still",
+    "start": 42.56,
+    "end": 42.8
+  },
+  {
+    "id": "w108",
+    "text": "bowling",
+    "start": 42.88,
+    "end": 43.28
+  },
+  {
+    "id": "w109",
+    "text": "first",
+    "start": 43.44,
+    "end": 43.6
+  },
+  {
+    "id": "w110",
+    "text": "under",
+    "start": 43.68,
+    "end": 43.92
+  },
+  {
+    "id": "w111",
+    "text": "clouds?",
+    "start": 43.92,
+    "end": 44.72
+  },
+  {
+    "id": "w112",
+    "text": "One",
+    "start": 44.72,
+    "end": 45.04
+  },
+  {
+    "id": "w113",
+    "text": "or",
+    "start": 45.04,
+    "end": 45.28
+  },
+  {
+    "id": "w114",
+    "text": "two.",
+    "start": 45.28,
+    "end": 45.68
+  }
+]

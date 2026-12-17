@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Anton";
+        src: url("assets/fonts/Anton-Regular.ttf") format("truetype");
+        font-weight: 400;
+        font-style: normal;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #080c1b;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        font-family: "Anton", sans-serif;
+      }
+      .scene {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        z-index: 1;
+      }
+      .cam, .cam svg {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1080px;
+        height: 1920px;
+        display: block;
+      }
+      .cut {
+        filter: drop-shadow(9px 12px 0 rgba(0, 0, 0, 0.35));
+      }
+      #wipe {
+        position: absolute;
+        left: 0;
+        top: -190px;
+        width: 1500px;
+        height: 2300px;
+        z-index: 12;
+      }
+      .cap {
+        position: absolute;
+        left: 50px;
+        width: 980px;
+        top: 1520px;
+        height: 220px;
+        z-index: 10;
+        text-align: center;
+      }
+      .cap span {
+        position: relative;
+        display: inline-block;
+        max-width: 960px;
+        padding: 16px 36px 22px;
+        background: #f6f1e4;
+        color: #1b1b1b;
+        font-size: 80px;
+        line-height: 1.06;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        filter: drop-shadow(9px 12px 0 rgba(0, 0, 0, 0.4));
+      }
+      .cap span::before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: -18px;
+        width: 130px;
+        height: 34px;
+        margin-left: -65px;
+        background: #e3b23c;
+        transform: rotate(-2.5deg);
+        clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%);
+      }
+      .cap b {
+        font-weight: 400;
+        color: #c1121f;
+      }
+      .cap i {
+        font-style: normal;
+        background: #e3b23c;
+        padding: 0 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="30.0" data-width="1080" data-height="1920">
+      <!-- Visual Scenes -->
+      <div id="s1" class="clip scene" data-start="0" data-duration="4.5" data-track-index="0"><div class="cam"></div></div>
+      <div id="s2" class="clip scene" data-start="4.5" data-duration="4.5" data-track-index="0"><div class="cam"></div></div>
+      <div id="s3" class="clip scene" data-start="9.0" data-duration="5.0" data-track-index="0"><div class="cam"></div></div>
+      <div id="s4" class="clip scene" data-start="14.0" data-duration="6.5" data-track-index="0"><div class="cam"></div></div>
+      <div id="s5" class="clip scene" data-start="20.5" data-duration="5.0" data-track-index="0"><div class="cam"></div></div>
+      <div id="s6" class="clip scene" data-start="25.5" data-duration="4.5" data-track-index="0"><div class="cam"></div></div>
+
+      <!-- SFX Audio Track (Synthesized Sound Effects) -->
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="30.0" data-volume="0.85" data-track-index="2"></audio>
+
+      <!-- Paper Wipe Transition overlay -->
+      <div id="wipe">
+        <svg width="1500" height="2300" viewBox="0 0 1500 2300">
+          <rect width="1500" height="2300" fill="#C9A25E" />
+          <rect width="44" height="2300" fill="#A67C44" />
+          <rect x="1456" width="44" height="2300" fill="#A67C44" />
+          <rect x="60" y="0" width="14" height="2300" fill="#B98E52" />
+          <rect x="1426" y="0" width="14" height="2300" fill="#B98E52" />
+        </svg>
+      </div>
+
+      <!-- Burned-in Captions (Timed to 30s with proper reading floors) -->
+      <div class="clip cap" data-start="0.1" data-duration="1.6" data-track-index="1"><span>INDIA A <b>VS</b> PAKISTAN A</span></div>
+      <div class="clip cap" data-start="1.7" data-duration="1.4" data-track-index="1"><span>THE <b>COIN</b> GOES UP</span></div>
+      <div class="clip cap" data-start="3.1" data-duration="1.8" data-track-index="1"><span>THE REFEREE CALLS <b>TAILS</b></span></div>
+      <div class="clip cap" data-start="4.9" data-duration="2.0" data-track-index="1"><span>EXCEPT... IT <b>WASN'T</b> TAILS</span></div>
+      <div class="clip cap" data-start="6.9" data-duration="2.0" data-track-index="1"><span>SAMAD CALLED <b>HEADS</b></span></div>
+      <div class="clip cap" data-start="8.9" data-duration="2.1" data-track-index="1"><span>THE COIN LANDED <b>HEADS</b></span></div>
+      <div class="clip cap" data-start="11.0" data-duration="2.8" data-track-index="1"><span>AND THE REF GAVE IT TO <b>INDIA</b></span></div>
+      <div class="clip cap" data-start="13.8" data-duration="2.4" data-track-index="1"><span>BUT SAMAD <b>SAW IT</b></span></div>
+      <div class="clip cap" data-start="16.2" data-duration="2.4" data-track-index="1"><span>POINTED AT THE <b>COIN</b></span></div>
+      <div class="clip cap" data-start="18.6" data-duration="1.9" data-track-index="1"><span><b>"IT'S HEADS! IT'S HEADS!"</b></span></div>
+      <div class="clip cap" data-start="20.5" data-duration="2.4" data-track-index="1"><span>LIVE ON CAMERA... <b>CALL REVERSED</b></span></div>
+      <div class="clip cap" data-start="22.9" data-duration="2.6" data-track-index="1"><span><b>NO HANDSHAKE.</b> JUST CORRECTION.</span></div>
+      <div class="clip cap" data-start="25.5" data-duration="2.2" data-track-index="1"><span>THE <b>COIN</b> DOESN'T LIE.</span></div>
+      <div class="clip cap" data-start="27.7" data-duration="2.3" data-track-index="1"><span>AUTOMATE THE <b>TOSS?</b> 1 OR 2?</span></div>
+    </div>
+
+    <!-- Animation Scripts -->
+    <script src="js/lib.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

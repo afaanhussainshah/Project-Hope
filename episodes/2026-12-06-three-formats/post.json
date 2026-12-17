@@ -1,0 +1,21 @@
+{
+  "video": "renders/three-formats-p1-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "Test vs ODI vs T20, part 1: the differences everyone should know, on one board. Save it. 🏏 #cricket #testcricket #odi #t20 #cricketrules #crickmythscentral"
+  },
+  "youtube": {
+    "title": "Test vs ODI vs T20: every difference, Part 1",
+    "description": "Ball colour, overs, kits, bouncers, no-balls, free hits and what happens on a tie. Part 1 of 2.\nSources: ICC Men's Test, ODI and T20I Playing Conditions (Oct 2026).",
+    "tags": [
+      "cricket",
+      "test cricket",
+      "odi",
+      "t20",
+      "cricket rules",
+      "cricket formats"
+    ]
+  },
+  "pinned_comment": "Which format would you keep if the other two vanished? Sources: ICC Men's Test, ODI and T20I Playing Conditions (Oct 2026).",
+  "publish_at": null
+}

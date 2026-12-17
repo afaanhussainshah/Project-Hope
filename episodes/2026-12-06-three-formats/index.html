@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #E4E3B6; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; background: #E4E3B6; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(6px 8px 0 rgba(50, 30, 20, 0.24)); }
+      .fg { position: absolute; left: 0; top: -100px; width: 1700px; height: 2200px; z-index: 12; visibility: hidden; }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1262px; height: 220px; z-index: 10; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #F6EDD9; color: #2A2024;
+        font-size: 80px; line-height: 1.06; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(7px 9px 0 rgba(50, 30, 20, 0.3)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -20px; width: 120px; height: 36px; margin-left: -60px; background: #F2C14E;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #C8402E; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="69.25" data-width="1080" data-height="1920">
+      <div id="s1" class="clip scene" data-start="0" data-duration="2.8" data-track-index="0"><div class="cam"></div></div>
+      <div id="s2" class="clip scene" data-start="2.8" data-duration="3.28" data-track-index="0"><div class="cam"></div></div>
+      <div id="s3" class="clip scene" data-start="6.08" data-duration="4.48" data-track-index="0"><div class="cam"></div></div>
+      <div id="s4" class="clip scene" data-start="10.56" data-duration="2.72" data-track-index="0"><div class="cam"></div></div>
+      <div id="s5" class="clip scene" data-start="13.28" data-duration="2.32" data-track-index="0"><div class="cam"></div></div>
+      <div id="s6" class="clip scene" data-start="15.6" data-duration="3.04" data-track-index="0"><div class="cam"></div></div>
+      <div id="s7" class="clip scene" data-start="18.64" data-duration="5.36" data-track-index="0"><div class="cam"></div></div>
+      <div id="s8" class="clip scene" data-start="24.0" data-duration="3.36" data-track-index="0"><div class="cam"></div></div>
+      <div id="s9" class="clip scene" data-start="27.36" data-duration="5.12" data-track-index="0"><div class="cam"></div></div>
+      <div id="s10" class="clip scene" data-start="32.48" data-duration="10.32" data-track-index="0"><div class="cam"></div></div>
+      <div id="s11" class="clip scene" data-start="42.8" data-duration="3.68" data-track-index="0"><div class="cam"></div></div>
+      <div id="s12" class="clip scene" data-start="46.48" data-duration="2.0" data-track-index="0"><div class="cam"></div></div>
+      <div id="s13" class="clip scene" data-start="48.48" data-duration="1.92" data-track-index="0"><div class="cam"></div></div>
+      <div id="s14" class="clip scene" data-start="50.4" data-duration="2.08" data-track-index="0"><div class="cam"></div></div>
+      <div id="s15" class="clip scene" data-start="52.48" data-duration="2.64" data-track-index="0"><div class="cam"></div></div>
+      <div id="s16" class="clip scene" data-start="55.12" data-duration="5.03" data-track-index="0"><div class="cam"></div></div>
+      <div id="s17" class="clip scene" data-start="60.15" data-duration="2.96" data-track-index="0"><div class="cam"></div></div>
+      <div id="s18" class="clip scene" data-start="63.11" data-duration="6.14" data-track-index="0"><div class="cam"></div></div>
+
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="69.25" data-volume="1" data-track-index="3"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="69.25" data-volume="0.55" data-track-index="4"></audio>
+
+      <div id="fg-grass" class="fg"></div>
+      <div id="fg-trunk" class="fg"></div>
+      <div id="fg-pillar" class="fg"></div>
+
+      <div id="c1" class="clip cap" data-start="0.16" data-duration="2.62" data-track-index="1"><span>TEST · ODI · <b>T20</b></span></div>
+      <div id="c2" class="clip cap" data-start="2.8" data-duration="1.1" data-track-index="1"><span>SAME <b>SPORT?</b></span></div>
+      <div id="c3" class="clip cap" data-start="3.92" data-duration="2.14" data-track-index="1"><span>NOT EVEN THE SAME <b>BALL</b></span></div>
+      <div id="c4" class="clip cap" data-start="6.08" data-duration="2.3" data-track-index="1"><span>A TEST: UP TO <b>5 DAYS</b></span></div>
+      <div id="c5" class="clip cap" data-start="8.4" data-duration="2.14" data-track-index="1"><span>EACH SIDE BATS <b>TWICE</b></span></div>
+      <div id="c6" class="clip cap" data-start="10.56" data-duration="2.7" data-track-index="1"><span>ODI: <b>50 OVERS</b> A SIDE</span></div>
+      <div id="c7" class="clip cap" data-start="13.28" data-duration="2.3" data-track-index="1"><span>T20: JUST <b>20</b></span></div>
+      <div id="c8" class="clip cap" data-start="15.6" data-duration="1.74" data-track-index="1"><span>TESTS: <b>RED</b> BALL</span></div>
+      <div id="c9" class="clip cap" data-start="17.36" data-duration="1.26" data-track-index="1"><span><b>PINK</b> UNDER LIGHTS</span></div>
+      <div id="c10" class="clip cap" data-start="18.64" data-duration="2.54" data-track-index="1"><span>ODI + T20: <b>WHITE</b> BALL</span></div>
+      <div id="c11" class="clip cap" data-start="21.2" data-duration="2.78" data-track-index="1"><span>SO WHITES BECOME <b>COLOURS</b></span></div>
+      <div id="c12" class="clip cap" data-start="24.0" data-duration="3.34" data-track-index="1"><span>TEST: BOWL <b>ALL DAY</b></span></div>
+      <div id="c13" class="clip cap" data-start="27.36" data-duration="3.1" data-track-index="1"><span>ODI: MAX <b>10 OVERS</b> EACH</span></div>
+      <div id="c14" class="clip cap" data-start="30.48" data-duration="1.98" data-track-index="1"><span>T20: MAX <b>4 OVERS</b></span></div>
+      <div id="c15" class="clip cap" data-start="32.48" data-duration="2.38" data-track-index="1"><span>TESTS: <b>NO</b> FIELDING LIMITS</span></div>
+      <div id="c16" class="clip cap" data-start="34.88" data-duration="4.94" data-track-index="1"><span>ODI OVERS 1–10: ONLY <b>2 OUTSIDE</b></span></div>
+      <div id="c17" class="clip cap" data-start="39.84" data-duration="2.94" data-track-index="1"><span>T20: THE FIRST <b>6 OVERS</b></span></div>
+      <div id="c18" class="clip cap" data-start="42.8" data-duration="3.66" data-track-index="1"><span>TEST + ODI: <b>2 BOUNCERS</b> AN OVER</span></div>
+      <div id="c19" class="clip cap" data-start="46.48" data-duration="1.98" data-track-index="1"><span>T20: JUST <b>ONE</b></span></div>
+      <div id="c20" class="clip cap" data-start="48.48" data-duration="1.9" data-track-index="1"><span>OVERSTEP? <b>NO-BALL</b></span></div>
+      <div id="c21" class="clip cap" data-start="50.4" data-duration="2.06" data-track-index="1"><span>WHITE BALL: NEXT IS A <b>FREE HIT</b></span></div>
+      <div id="c22" class="clip cap" data-start="52.48" data-duration="2.62" data-track-index="1"><span>IN A TEST: JUST <b>+1 RUN</b></span></div>
+      <div id="c23" class="clip cap" data-start="55.12" data-duration="2.54" data-track-index="1"><span>ONLY TESTS CAN <b>DRAW</b></span></div>
+      <div id="c24" class="clip cap" data-start="57.68" data-duration="2.45" data-track-index="1"><span>5 DAYS. <b>NOBODY WINS</b></span></div>
+      <div id="c25" class="clip cap" data-start="60.15" data-duration="2.94" data-track-index="1"><span>TIED T20? <b>SUPER OVER</b></span></div>
+      <div id="c26" class="clip cap" data-start="63.11" data-duration="1.98" data-track-index="1"><span>THAT'S <b>PART 1</b></span></div>
+      <div id="c27" class="clip cap" data-start="65.11" data-duration="3.1" data-track-index="1"><span>PART 2: RULES <b>NOBODY NOTICES</b></span></div>
+      <div id="c28" class="clip cap" data-start="68.23" data-duration="1.0" data-track-index="1"><span><b>SAVE</b> THIS ONE</span></div>
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/rig.js"></script>
+    <script src="js/anim.js"></script>
+    <script src="js/fg.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

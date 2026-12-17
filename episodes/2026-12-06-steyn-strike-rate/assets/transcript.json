@@ -1,0 +1,590 @@
+[
+  {
+    "id": "w0",
+    "text": "Dale",
+    "start": 0,
+    "end": 0.4
+  },
+  {
+    "id": "w1",
+    "text": "Stain",
+    "start": 0.4,
+    "end": 0.72
+  },
+  {
+    "id": "w2",
+    "text": "took",
+    "start": 0.96,
+    "end": 1.12
+  },
+  {
+    "id": "w3",
+    "text": "a",
+    "start": 1.12,
+    "end": 1.2
+  },
+  {
+    "id": "w4",
+    "text": "test",
+    "start": 1.2,
+    "end": 1.36
+  },
+  {
+    "id": "w5",
+    "text": "wicket",
+    "start": 1.52,
+    "end": 1.92
+  },
+  {
+    "id": "w6",
+    "text": "every",
+    "start": 1.92,
+    "end": 2.32
+  },
+  {
+    "id": "w7",
+    "text": "42",
+    "start": 2.32,
+    "end": 3.12
+  },
+  {
+    "id": "w8",
+    "text": "balls.",
+    "start": 3.12,
+    "end": 3.92
+  },
+  {
+    "id": "w9",
+    "text": "That",
+    "start": 3.92,
+    "end": 4.16
+  },
+  {
+    "id": "w10",
+    "text": "number",
+    "start": 4.16,
+    "end": 4.56
+  },
+  {
+    "id": "w11",
+    "text": "matters",
+    "start": 4.56,
+    "end": 5.04
+  },
+  {
+    "id": "w12",
+    "text": "more",
+    "start": 5.04,
+    "end": 5.28
+  },
+  {
+    "id": "w13",
+    "text": "than",
+    "start": 5.28,
+    "end": 5.44
+  },
+  {
+    "id": "w14",
+    "text": "his",
+    "start": 5.44,
+    "end": 5.68
+  },
+  {
+    "id": "w15",
+    "text": "average.",
+    "start": 5.68,
+    "end": 6.48
+  },
+  {
+    "id": "w16",
+    "text": "Fans",
+    "start": 6.48,
+    "end": 6.88
+  },
+  {
+    "id": "w17",
+    "text": "rank",
+    "start": 6.88,
+    "end": 7.36
+  },
+  {
+    "id": "w18",
+    "text": "bowlers",
+    "start": 7.36,
+    "end": 8
+  },
+  {
+    "id": "w19",
+    "text": "by",
+    "start": 8,
+    "end": 8.16
+  },
+  {
+    "id": "w20",
+    "text": "average,",
+    "start": 8.16,
+    "end": 8.96
+  },
+  {
+    "id": "w21",
+    "text": "runs",
+    "start": 8.96,
+    "end": 9.44
+  },
+  {
+    "id": "w22",
+    "text": "per",
+    "start": 9.44,
+    "end": 9.68
+  },
+  {
+    "id": "w23",
+    "text": "wicket.",
+    "start": 9.68,
+    "end": 10.48
+  },
+  {
+    "id": "w24",
+    "text": "But",
+    "start": 10.48,
+    "end": 10.72
+  },
+  {
+    "id": "w25",
+    "text": "in",
+    "start": 10.72,
+    "end": 10.96
+  },
+  {
+    "id": "w26",
+    "text": "a",
+    "start": 10.96,
+    "end": 11.12
+  },
+  {
+    "id": "w27",
+    "text": "test,",
+    "start": 11.12,
+    "end": 11.76
+  },
+  {
+    "id": "w28",
+    "text": "time",
+    "start": 11.76,
+    "end": 12.08
+  },
+  {
+    "id": "w29",
+    "text": "is",
+    "start": 12.16,
+    "end": 12.4
+  },
+  {
+    "id": "w30",
+    "text": "the",
+    "start": 12.4,
+    "end": 12.64
+  },
+  {
+    "id": "w31",
+    "text": "enemy.",
+    "start": 12.64,
+    "end": 13.28
+  },
+  {
+    "id": "w32",
+    "text": "You",
+    "start": 13.28,
+    "end": 13.52
+  },
+  {
+    "id": "w33",
+    "text": "need",
+    "start": 13.52,
+    "end": 13.76
+  },
+  {
+    "id": "w34",
+    "text": "20",
+    "start": 13.76,
+    "end": 14.16
+  },
+  {
+    "id": "w35",
+    "text": "wickets",
+    "start": 14.16,
+    "end": 14.72
+  },
+  {
+    "id": "w36",
+    "text": "before",
+    "start": 14.72,
+    "end": 14.96
+  },
+  {
+    "id": "w37",
+    "text": "the",
+    "start": 14.96,
+    "end": 15.12
+  },
+  {
+    "id": "w38",
+    "text": "draw",
+    "start": 15.12,
+    "end": 15.52
+  },
+  {
+    "id": "w39",
+    "text": "arrives.",
+    "start": 15.52,
+    "end": 16.24
+  },
+  {
+    "id": "w40",
+    "text": "Strike",
+    "start": 16.24,
+    "end": 16.72
+  },
+  {
+    "id": "w41",
+    "text": "rate",
+    "start": 16.8,
+    "end": 17.2
+  },
+  {
+    "id": "w42",
+    "text": "tells",
+    "start": 17.2,
+    "end": 17.44
+  },
+  {
+    "id": "w43",
+    "text": "you",
+    "start": 17.44,
+    "end": 17.6
+  },
+  {
+    "id": "w44",
+    "text": "how",
+    "start": 17.6,
+    "end": 17.84
+  },
+  {
+    "id": "w45",
+    "text": "fast",
+    "start": 17.84,
+    "end": 18.16
+  },
+  {
+    "id": "w46",
+    "text": "they",
+    "start": 18.24,
+    "end": 18.56
+  },
+  {
+    "id": "w47",
+    "text": "come.",
+    "start": 18.56,
+    "end": 19.12
+  },
+  {
+    "id": "w48",
+    "text": "Stain,",
+    "start": 19.12,
+    "end": 20.08
+  },
+  {
+    "id": "w49",
+    "text": "42",
+    "start": 20.08,
+    "end": 20.72
+  },
+  {
+    "id": "w50",
+    "text": "balls",
+    "start": 20.72,
+    "end": 21.04
+  },
+  {
+    "id": "w51",
+    "text": "a",
+    "start": 21.04,
+    "end": 21.2
+  },
+  {
+    "id": "w52",
+    "text": "wicket.",
+    "start": 21.2,
+    "end": 21.92
+  },
+  {
+    "id": "w53",
+    "text": "Jimmy",
+    "start": 21.92,
+    "end": 22.32
+  },
+  {
+    "id": "w54",
+    "text": "Anderson,",
+    "start": 22.32,
+    "end": 23.12
+  },
+  {
+    "id": "w55",
+    "text": "about",
+    "start": 23.12,
+    "end": 23.28
+  },
+  {
+    "id": "w56",
+    "text": "57.",
+    "start": 23.44,
+    "end": 24.56
+  },
+  {
+    "id": "w57",
+    "text": "That's",
+    "start": 24.56,
+    "end": 24.88
+  },
+  {
+    "id": "w58",
+    "text": "more",
+    "start": 24.88,
+    "end": 25.04
+  },
+  {
+    "id": "w59",
+    "text": "than",
+    "start": 25.04,
+    "end": 25.28
+  },
+  {
+    "id": "w60",
+    "text": "two",
+    "start": 25.28,
+    "end": 25.44
+  },
+  {
+    "id": "w61",
+    "text": "overs",
+    "start": 25.6,
+    "end": 26
+  },
+  {
+    "id": "w62",
+    "text": "per",
+    "start": 26.16,
+    "end": 26.4
+  },
+  {
+    "id": "w63",
+    "text": "wicket.",
+    "start": 26.4,
+    "end": 27.12
+  },
+  {
+    "id": "w64",
+    "text": "Across",
+    "start": 27.12,
+    "end": 27.52
+  },
+  {
+    "id": "w65",
+    "text": "20",
+    "start": 27.52,
+    "end": 27.92
+  },
+  {
+    "id": "w66",
+    "text": "wickets,",
+    "start": 27.92,
+    "end": 28.56
+  },
+  {
+    "id": "w67",
+    "text": "nearly",
+    "start": 28.56,
+    "end": 28.96
+  },
+  {
+    "id": "w68",
+    "text": "50",
+    "start": 28.96,
+    "end": 29.52
+  },
+  {
+    "id": "w69",
+    "text": "overs.",
+    "start": 29.52,
+    "end": 30.08
+  },
+  {
+    "id": "w70",
+    "text": "Anderson",
+    "start": 30.32,
+    "end": 30.88
+  },
+  {
+    "id": "w71",
+    "text": "wins",
+    "start": 31.04,
+    "end": 31.28
+  },
+  {
+    "id": "w72",
+    "text": "on",
+    "start": 31.28,
+    "end": 31.52
+  },
+  {
+    "id": "w73",
+    "text": "longevity,",
+    "start": 31.52,
+    "end": 32.64
+  },
+  {
+    "id": "w74",
+    "text": "704",
+    "start": 32.64,
+    "end": 33.68
+  },
+  {
+    "id": "w75",
+    "text": "wickets.",
+    "start": 33.84,
+    "end": 34.8
+  },
+  {
+    "id": "w76",
+    "text": "Stain",
+    "start": 34.8,
+    "end": 35.2
+  },
+  {
+    "id": "w77",
+    "text": "wins",
+    "start": 35.44,
+    "end": 35.76
+  },
+  {
+    "id": "w78",
+    "text": "on",
+    "start": 35.76,
+    "end": 36
+  },
+  {
+    "id": "w79",
+    "text": "speed.",
+    "start": 36,
+    "end": 36.56
+  },
+  {
+    "id": "w80",
+    "text": "Nobody",
+    "start": 36.8,
+    "end": 37.28
+  },
+  {
+    "id": "w81",
+    "text": "with",
+    "start": 37.28,
+    "end": 37.52
+  },
+  {
+    "id": "w82",
+    "text": "400",
+    "start": 37.52,
+    "end": 38.24
+  },
+  {
+    "id": "w83",
+    "text": "test",
+    "start": 38.24,
+    "end": 38.4
+  },
+  {
+    "id": "w84",
+    "text": "wickets",
+    "start": 38.56,
+    "end": 39.04
+  },
+  {
+    "id": "w85",
+    "text": "struck",
+    "start": 39.04,
+    "end": 39.44
+  },
+  {
+    "id": "w86",
+    "text": "faster.",
+    "start": 39.44,
+    "end": 40.32
+  },
+  {
+    "id": "w87",
+    "text": "Five",
+    "start": 40.32,
+    "end": 40.72
+  },
+  {
+    "id": "w88",
+    "text": "days",
+    "start": 40.72,
+    "end": 41.12
+  },
+  {
+    "id": "w89",
+    "text": "to",
+    "start": 41.12,
+    "end": 41.28
+  },
+  {
+    "id": "w90",
+    "text": "win",
+    "start": 41.28,
+    "end": 41.52
+  },
+  {
+    "id": "w91",
+    "text": "a",
+    "start": 41.52,
+    "end": 41.68
+  },
+  {
+    "id": "w92",
+    "text": "test.",
+    "start": 41.68,
+    "end": 42.24
+  },
+  {
+    "id": "w93",
+    "text": "Who",
+    "start": 42.24,
+    "end": 42.48
+  },
+  {
+    "id": "w94",
+    "text": "gets",
+    "start": 42.48,
+    "end": 42.8
+  },
+  {
+    "id": "w95",
+    "text": "the",
+    "start": 42.8,
+    "end": 42.88
+  },
+  {
+    "id": "w96",
+    "text": "new",
+    "start": 42.88,
+    "end": 43.12
+  },
+  {
+    "id": "w97",
+    "text": "ball?",
+    "start": 43.12,
+    "end": 43.52
+  }
+]

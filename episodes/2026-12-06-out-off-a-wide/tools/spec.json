@@ -1,0 +1,21 @@
+{"dur": 35.0, "vo": 34.52, "sfxVol": 0.5,
+"scenes": [["sA",0,3.04],["sB",3.04,9.4],["sC",9.4,15.8],["sD",15.8,21.3],["sE",21.3,27.4],["sF",27.4,31.9],["sQ",31.9,34.7],["sX",34.7,35.0]],
+"caps": [
+[0.0,3.04,"OUT OFF A BALL THAT <b>DOESN'T COUNT</b>?"],
+[3.04,5.36,"A <b>WIDE</b> ISN'T A LEGAL BALL"],
+[5.36,6.88,"NOT ONE OF <b>THE SIX</b>"],
+[6.88,9.4,"STILL OUT <b>FOUR WAYS</b>"],
+[9.4,12.1,"<b>STUMPED</b> IF YOU LEAVE THE CREASE"],
+[12.1,13.0,"<b>RUN OUT</b>"],
+[13.0,14.3,"<b>HIT WICKET</b>"],
+[14.3,15.8,"<b>OBSTRUCTING</b> THE FIELD"],
+[15.8,17.7,"A <b>NO-BALL</b> IS STRICTER"],
+[17.7,19.7,"<b>RUN OUT</b> · <b>OBSTRUCTING</b>"],
+[19.7,21.3,"OR <b>HITTING IT TWICE</b>"],
+[21.3,23.1,"AND <b>HANDLED THE BALL</b>?"],
+[23.1,23.8,"<b>GONE.</b>"],
+[23.8,27.4,"SINCE <b>2017</b>: PART OF OBSTRUCTING"],
+[27.4,30.7,"NOT <b>TEN</b> WAYS ANYMORE"],
+[30.7,31.9,"<b>NINE.</b>"],
+[31.9,34.7,"NAME <b>ALL NINE</b>?"]
+]}

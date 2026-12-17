@@ -1,0 +1,19 @@
+{
+  "video": "renders/left-handers-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "About 1 in 10 people is left-handed. In Test cricket it's 1 in 6 batters. In the top 50 run-scorers it's a third. Rarity is an advantage. Send this to every lefty you know. Lefty or righty: how do you bat?\n\n#cricket #stats #lefthanders #testcricket"
+  },
+  "youtube": {
+    "title": "Why 1 in 3 of the best batters are left-handed #shorts",
+    "description": "1 in 10 people is left-handed, 1 in 6 Test batters, and a third of the top 50 run-scorers. Source: ESPNcricinfo, Anantha Narayanan.",
+    "tags": [
+      "cricket",
+      "left-handers",
+      "test cricket",
+      "stats"
+    ]
+  },
+  "pinned_comment": "Sources: ESPNcricinfo, Anantha Narayanan (about 1 in 6 Test batters bat left-handed); ESPNcricinfo \"Are lefties really prettier?\" (34% of the top 50 run-scorers). Ganguly batted left-handed and bowled right-handed.",
+  "publish_at": null
+}

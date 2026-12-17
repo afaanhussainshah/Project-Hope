@@ -1,0 +1,19 @@
+{
+  "video": "renders/new-ball-gamble-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "After 80 overs a captain can take a new ball. Sometimes he refuses. Why? Take it or wait? Tell us below. #cricket #testcricket #cricketfacts #mythcheck #newball"
+  },
+  "youtube": {
+    "title": "The New-Ball Gamble: Take It or Wait?",
+    "description": "Why captains sometimes refuse the new ball at 80 overs. Source: ICC Men's Test Match Playing Conditions.",
+    "tags": [
+      "cricket",
+      "test cricket",
+      "new ball",
+      "myth check"
+    ]
+  },
+  "pinned_comment": "You're the captain at 80 overs: take the new ball or wait? Source: ICC Men's Test Match Playing Conditions (new ball available after 80 overs).",
+  "publish_at": null
+}

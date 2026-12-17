@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #143d30; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .gag { z-index: 20; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.3)); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 12; }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1280px; height: 230px; z-index: 10; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #f6f1e4; color: #1b1b1b;
+        font-size: 88px; line-height: 1.06; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.35)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -20px; width: 120px; height: 36px; margin-left: -60px; background: #e3b23c;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #c1121f; }
+      .cap i { font-style: normal; background: #e3b23c; padding: 0 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="42.6" data-width="1080" data-height="1920">
+      <div id="sA1" class="clip scene" data-start="0" data-duration="2.64" data-track-index="0"><div class="cam"></div></div>
+      <div id="sA2" class="clip scene" data-start="2.64" data-duration="2.4" data-track-index="0"><div class="cam"></div></div>
+      <div id="sB" class="clip scene" data-start="5.04" data-duration="3" data-track-index="0"><div class="cam"></div></div>
+      <div id="sC1" class="clip scene" data-start="8.04" data-duration="2.9" data-track-index="0"><div class="cam"></div></div>
+      <div id="sC2" class="clip scene" data-start="10.94" data-duration="1.86" data-track-index="0"><div class="cam"></div></div>
+      <div id="sD" class="clip scene" data-start="12.8" data-duration="2.4" data-track-index="0"><div class="cam"></div></div>
+      <div id="sE1" class="clip scene" data-start="15.2" data-duration="1.8" data-track-index="0"><div class="cam"></div></div>
+      <div id="sE2" class="clip scene" data-start="17" data-duration="2.36" data-track-index="0"><div class="cam"></div></div>
+      <div id="sF" class="clip scene" data-start="19.36" data-duration="1.76" data-track-index="0"><div class="cam"></div></div>
+      <div id="sG1" class="clip scene" data-start="21.12" data-duration="1.76" data-track-index="0"><div class="cam"></div></div>
+      <div id="sG2" class="clip scene" data-start="22.88" data-duration="2" data-track-index="0"><div class="cam"></div></div>
+      <div id="sG3" class="clip scene" data-start="24.88" data-duration="1.68" data-track-index="0"><div class="cam"></div></div>
+      <div id="sH1" class="clip scene" data-start="26.56" data-duration="2.48" data-track-index="0"><div class="cam"></div></div>
+      <div id="sH2" class="clip scene" data-start="29.04" data-duration="2.96" data-track-index="0"><div class="cam"></div></div>
+      <div id="sI1" class="clip scene" data-start="32" data-duration="1.44" data-track-index="0"><div class="cam"></div></div>
+      <div id="sI2" class="clip scene" data-start="33.44" data-duration="2.32" data-track-index="0"><div class="cam"></div></div>
+      <div id="sJ1" class="clip scene" data-start="35.76" data-duration="2" data-track-index="0"><div class="cam"></div></div>
+      <div id="sJ2" class="clip scene" data-start="37.76" data-duration="2.16" data-track-index="0"><div class="cam"></div></div>
+      <div id="sK" class="clip scene" data-start="39.92" data-duration="2.68" data-track-index="0"><div class="cam"></div></div>
+
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="42.6" data-volume="1" data-track-index="3"></audio>
+
+      <div id="wipe"><svg width="1500" height="2300" viewBox="0 0 1500 2300"><rect width="1500" height="2300" fill="#C9A25E"/><rect width="44" height="2300" fill="#A67C44"/><rect x="1456" width="44" height="2300" fill="#A67C44"/><rect x="60" y="0" width="14" height="2300" fill="#B98E52"/><rect x="1426" y="0" width="14" height="2300" fill="#B98E52"/></svg></div>
+
+      <div class="clip cap" data-start="0.1" data-duration="1.18" data-track-index="1"><span>ONE OF THE <b>GREATEST</b></span></div>
+      <div class="clip cap" data-start="1.28" data-duration="1.32" data-track-index="1"><span>TEST <b>BOWLERS</b> EVER</span></div>
+      <div class="clip cap" data-start="2.64" data-duration="2.36" data-track-index="1"><span>BARELY BOTHERED WITH <b>COUNTY</b> CRICKET</span></div>
+      <div class="clip cap" data-start="5.06" data-duration="1.34" data-track-index="1"><span><b>SYDNEY BARNES</b></span></div>
+      <div class="clip cap" data-start="6.4" data-duration="1.6" data-track-index="1"><span>EARLY <b>1900s</b></span></div>
+      <div class="clip cap" data-start="8.1" data-duration="1.2" data-track-index="1"><span><b>SWING</b> IT</span></div>
+      <div class="clip cap" data-start="9.34" data-duration="0.76" data-track-index="1"><span><b>CUT</b> IT</span></div>
+      <div class="clip cap" data-start="10.14" data-duration="0.76" data-track-index="1"><span><b>SPIN</b> IT</span></div>
+      <div class="clip cap" data-start="10.96" data-duration="1.8" data-track-index="1"><span>BRISK <b>MEDIUM</b> PACE</span></div>
+      <div class="clip cap" data-start="12.82" data-duration="2.28" data-track-index="1"><span>COUNTY DIDN'T <b>PAY ENOUGH</b></span></div>
+      <div class="clip cap" data-start="15.2" data-duration="1.7" data-track-index="1"><span>SO HE PLAYED THE <b>LEAGUES</b></span></div>
+      <div class="clip cap" data-start="16.95" data-duration="1.35" data-track-index="1"><span>FOR <b>STAFFORDSHIRE</b></span></div>
+      <div class="clip cap" data-start="18.3" data-duration="1" data-track-index="1"><span>A MINOR <b>COUNTY</b></span></div>
+      <div class="clip cap" data-start="19.38" data-duration="1.7" data-track-index="1"><span>ENGLAND <b>PICKED HIM</b> ANYWAY</span></div>
+      <div class="clip cap" data-start="21.14" data-duration="1.7" data-track-index="1"><span><b>27</b> TESTS</span></div>
+      <div class="clip cap" data-start="22.9" data-duration="1.94" data-track-index="1"><span><b>189</b> WICKETS</span></div>
+      <div class="clip cap" data-start="24.9" data-duration="1.6" data-track-index="1"><span><b>16</b> RUNS EACH</span></div>
+      <div class="clip cap" data-start="26.58" data-duration="2.42" data-track-index="1"><span>SOUTH AFRICA, <b>1913</b></span></div>
+      <div class="clip cap" data-start="29.06" data-duration="2.9" data-track-index="1"><span><b>49</b> WICKETS IN 4 TESTS</span></div>
+      <div class="clip cap" data-start="32.02" data-duration="1.38" data-track-index="1"><span>THEN MISSED <b>THE FIFTH</b></span></div>
+      <div class="clip cap" data-start="33.46" data-duration="2.24" data-track-index="1"><span><b>REPORTEDLY</b> A ROW OVER MONEY</span></div>
+      <div class="clip cap" data-start="35.78" data-duration="1.94" data-track-index="1"><span>THE <b>BEST BOWLER</b> OF HIS AGE</span></div>
+      <div class="clip cap" data-start="37.78" data-duration="2.1" data-track-index="1"><span><b>PART-TIME</b> BY CHOICE</span></div>
+      <div class="clip cap" data-start="39.94" data-duration="2.61" data-track-index="1"><span>GREATEST BOWLER <b>EVER?</b></span></div>
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

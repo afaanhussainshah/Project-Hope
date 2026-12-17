@@ -1,0 +1,19 @@
+{
+  "video": "renders/pink-ball-sunset-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "The scariest hour in a day-night Test isn't night. It's sunset. Send this to whoever has the tickets. #cricket #pinkball #daynighttest #testcricket"
+  },
+  "youtube": {
+    "title": "Why sunset is the scariest hour in cricket",
+    "description": "",
+    "tags": [
+      "cricket",
+      "pink ball",
+      "day night test",
+      "shorts"
+    ]
+  },
+  "pinned_comment": "At sunset in a pink-ball Test: bat or bowl? Sources: Kookaburra pink-ball info; Cricinfo day-night Test analysis. Swing and visibility claims are player reports.",
+  "publish_at": null
+}

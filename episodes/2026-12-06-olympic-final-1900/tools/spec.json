@@ -1,0 +1,18 @@
+{"dur": 38.9, "vo": 38.35, "sfxVol": 0.5,
+"scenes": [["sA",0,6.0],["sB",6.0,10.0],["sC",10.0,18.7],["sD",18.7,21.4],["sE",21.4,28.8],["sF",28.8,32.8],["sG",32.8,36.4],["sQ",36.4,38.75],["sX",38.75,38.9]],
+"caps": [
+[0.0,3.28,"CRICKET'S ONLY <b>OLYMPIC FINAL</b>"],
+[3.28,6.0,"BOTH TEAMS <b>BASICALLY BRITISH</b>"],
+[6.0,8.0,"<b>1.</b> PARIS, <b>1900</b>"],
+[8.0,10.0,"ONLY <b>2 TEAMS</b> TURNED UP"],
+[10.0,13.7,"<b>2.</b> A TOURING <b>CLUB SIDE</b>"],
+[13.7,16.4,"VS A “<b>FRENCH</b>” TEAM"],
+[16.4,18.7,"MOSTLY <b>BRITISH EXPATS</b>"],
+[18.7,21.4,"<b>3.</b> <b>2 DAYS</b> AT A VELODROME"],
+[21.4,24.8,"FRANCE ALL OUT FOR <b>26</b>"],
+[24.8,28.8,"WANDERERS WON BY <b>158 RUNS</b>"],
+[28.8,32.8,"<b>4.</b> THE ONLY OLYMPIC CRICKET FOR <b>128 YEARS</b>"],
+[32.8,35.4,"LOS ANGELES <b>2028</b>"],
+[35.4,36.4,"<b>IT'S BACK</b>"],
+[36.4,38.75,"WHO TAKES <b>GOLD</b> IN LA?"]
+]}

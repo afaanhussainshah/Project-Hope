@@ -1,0 +1,19 @@
+{
+  "video": "renders/sydney-barnes-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "The greatest Test bowler of his age mostly skipped county cricket. Sydney Barnes: 189 Test wickets at 16.43, part-time by choice. Send this to the friend who only rates modern players. #cricket #testcricket #cricketfacts #sydneybarnes"
+  },
+  "youtube": {
+    "title": "Sydney Barnes: the part-time bowler with 189 Test wickets",
+    "description": "Sydney Barnes barely played county cricket yet took 189 Test wickets at 16.43. Sources: Cricinfo, Wisden.",
+    "tags": [
+      "cricket",
+      "sydney barnes",
+      "test cricket",
+      "cricket facts"
+    ]
+  },
+  "pinned_comment": "Sources: Cricinfo (27 Tests, 189 wkts at 16.43; 49 wkts in 1913-14 South Africa). Reason for missing the fifth Test is reported as a money dispute. Greatest bowler ever?",
+  "publish_at": null
+}

@@ -1,0 +1,572 @@
+[
+  {
+    "id": "w0",
+    "text": "You",
+    "start": 0,
+    "end": 0.24
+  },
+  {
+    "id": "w1",
+    "text": "can",
+    "start": 0.24,
+    "end": 0.48
+  },
+  {
+    "id": "w2",
+    "text": "be",
+    "start": 0.48,
+    "end": 0.64
+  },
+  {
+    "id": "w3",
+    "text": "out",
+    "start": 0.64,
+    "end": 0.8
+  },
+  {
+    "id": "w4",
+    "text": "of",
+    "start": 0.8,
+    "end": 1.04
+  },
+  {
+    "id": "w5",
+    "text": "a",
+    "start": 1.04,
+    "end": 1.12
+  },
+  {
+    "id": "w6",
+    "text": "ball",
+    "start": 1.12,
+    "end": 1.44
+  },
+  {
+    "id": "w7",
+    "text": "that",
+    "start": 1.44,
+    "end": 1.68
+  },
+  {
+    "id": "w8",
+    "text": "doesn't",
+    "start": 1.68,
+    "end": 2
+  },
+  {
+    "id": "w9",
+    "text": "even",
+    "start": 2,
+    "end": 2.32
+  },
+  {
+    "id": "w10",
+    "text": "count!",
+    "start": 2.32,
+    "end": 2.8
+  },
+  {
+    "id": "w11",
+    "text": "A",
+    "start": 3.04,
+    "end": 3.28
+  },
+  {
+    "id": "w12",
+    "text": "wide",
+    "start": 3.28,
+    "end": 3.84
+  },
+  {
+    "id": "w13",
+    "text": "isn't",
+    "start": 3.84,
+    "end": 4.16
+  },
+  {
+    "id": "w14",
+    "text": "a",
+    "start": 4.16,
+    "end": 4.32
+  },
+  {
+    "id": "w15",
+    "text": "legal",
+    "start": 4.32,
+    "end": 4.64
+  },
+  {
+    "id": "w16",
+    "text": "delivery.",
+    "start": 4.64,
+    "end": 5.36
+  },
+  {
+    "id": "w17",
+    "text": "It's",
+    "start": 5.36,
+    "end": 5.6
+  },
+  {
+    "id": "w18",
+    "text": "not",
+    "start": 5.6,
+    "end": 5.76
+  },
+  {
+    "id": "w19",
+    "text": "one",
+    "start": 5.76,
+    "end": 5.92
+  },
+  {
+    "id": "w20",
+    "text": "of",
+    "start": 5.92,
+    "end": 6.08
+  },
+  {
+    "id": "w21",
+    "text": "the",
+    "start": 6.08,
+    "end": 6.24
+  },
+  {
+    "id": "w22",
+    "text": "six,",
+    "start": 6.24,
+    "end": 6.88
+  },
+  {
+    "id": "w23",
+    "text": "but",
+    "start": 6.88,
+    "end": 7.04
+  },
+  {
+    "id": "w24",
+    "text": "you",
+    "start": 7.04,
+    "end": 7.2
+  },
+  {
+    "id": "w25",
+    "text": "can",
+    "start": 7.2,
+    "end": 7.44
+  },
+  {
+    "id": "w26",
+    "text": "still",
+    "start": 7.44,
+    "end": 7.68
+  },
+  {
+    "id": "w27",
+    "text": "be",
+    "start": 7.68,
+    "end": 7.92
+  },
+  {
+    "id": "w28",
+    "text": "out",
+    "start": 7.92,
+    "end": 8.24
+  },
+  {
+    "id": "w29",
+    "text": "four",
+    "start": 8.24,
+    "end": 8.64
+  },
+  {
+    "id": "w30",
+    "text": "ways.",
+    "start": 8.64,
+    "end": 9.44
+  },
+  {
+    "id": "w31",
+    "text": "Stumped,",
+    "start": 9.44,
+    "end": 10.24
+  },
+  {
+    "id": "w32",
+    "text": "if",
+    "start": 10.24,
+    "end": 10.4
+  },
+  {
+    "id": "w33",
+    "text": "you",
+    "start": 10.4,
+    "end": 10.48
+  },
+  {
+    "id": "w34",
+    "text": "wander",
+    "start": 10.48,
+    "end": 10.88
+  },
+  {
+    "id": "w35",
+    "text": "out",
+    "start": 10.88,
+    "end": 11.04
+  },
+  {
+    "id": "w36",
+    "text": "of",
+    "start": 11.04,
+    "end": 11.12
+  },
+  {
+    "id": "w37",
+    "text": "your",
+    "start": 11.12,
+    "end": 11.28
+  },
+  {
+    "id": "w38",
+    "text": "crease,",
+    "start": 11.28,
+    "end": 11.92
+  },
+  {
+    "id": "w39",
+    "text": "run",
+    "start": 12.16,
+    "end": 12.4
+  },
+  {
+    "id": "w40",
+    "text": "out,",
+    "start": 12.56,
+    "end": 13.04
+  },
+  {
+    "id": "w41",
+    "text": "hit",
+    "start": 13.04,
+    "end": 13.2
+  },
+  {
+    "id": "w42",
+    "text": "wicket,",
+    "start": 13.36,
+    "end": 14.08
+  },
+  {
+    "id": "w43",
+    "text": "obstructing",
+    "start": 14.32,
+    "end": 14.96
+  },
+  {
+    "id": "w44",
+    "text": "the",
+    "start": 15.04,
+    "end": 15.2
+  },
+  {
+    "id": "w45",
+    "text": "field.",
+    "start": 15.2,
+    "end": 15.84
+  },
+  {
+    "id": "w46",
+    "text": "A",
+    "start": 15.84,
+    "end": 16
+  },
+  {
+    "id": "w47",
+    "text": "no",
+    "start": 16,
+    "end": 16.24
+  },
+  {
+    "id": "w48",
+    "text": "ball",
+    "start": 16.4,
+    "end": 16.72
+  },
+  {
+    "id": "w49",
+    "text": "is",
+    "start": 16.72,
+    "end": 16.88
+  },
+  {
+    "id": "w50",
+    "text": "stricter.",
+    "start": 16.88,
+    "end": 17.76
+  },
+  {
+    "id": "w51",
+    "text": "Only",
+    "start": 17.76,
+    "end": 18.16
+  },
+  {
+    "id": "w52",
+    "text": "run",
+    "start": 18.16,
+    "end": 18.32
+  },
+  {
+    "id": "w53",
+    "text": "out,",
+    "start": 18.48,
+    "end": 18.72
+  },
+  {
+    "id": "w54",
+    "text": "obstructing,",
+    "start": 18.88,
+    "end": 19.52
+  },
+  {
+    "id": "w55",
+    "text": "or",
+    "start": 19.52,
+    "end": 19.76
+  },
+  {
+    "id": "w56",
+    "text": "hitting",
+    "start": 19.76,
+    "end": 20.08
+  },
+  {
+    "id": "w57",
+    "text": "the",
+    "start": 20.08,
+    "end": 20.24
+  },
+  {
+    "id": "w58",
+    "text": "ball",
+    "start": 20.24,
+    "end": 20.56
+  },
+  {
+    "id": "w59",
+    "text": "twice.",
+    "start": 20.56,
+    "end": 21.36
+  },
+  {
+    "id": "w60",
+    "text": "And",
+    "start": 21.36,
+    "end": 21.6
+  },
+  {
+    "id": "w61",
+    "text": "handled",
+    "start": 21.76,
+    "end": 22.32
+  },
+  {
+    "id": "w62",
+    "text": "the",
+    "start": 22.4,
+    "end": 22.48
+  },
+  {
+    "id": "w63",
+    "text": "ball?",
+    "start": 22.48,
+    "end": 22.88
+  },
+  {
+    "id": "w64",
+    "text": "Gone.",
+    "start": 23.12,
+    "end": 23.84
+  },
+  {
+    "id": "w65",
+    "text": "Since",
+    "start": 23.84,
+    "end": 24.24
+  },
+  {
+    "id": "w66",
+    "text": "2017,",
+    "start": 24.24,
+    "end": 25.2
+  },
+  {
+    "id": "w67",
+    "text": "it's",
+    "start": 25.2,
+    "end": 25.52
+  },
+  {
+    "id": "w68",
+    "text": "part",
+    "start": 25.52,
+    "end": 25.76
+  },
+  {
+    "id": "w69",
+    "text": "of",
+    "start": 25.76,
+    "end": 25.92
+  },
+  {
+    "id": "w70",
+    "text": "obstructing",
+    "start": 25.92,
+    "end": 26.64
+  },
+  {
+    "id": "w71",
+    "text": "the",
+    "start": 26.64,
+    "end": 26.8
+  },
+  {
+    "id": "w72",
+    "text": "field.",
+    "start": 26.8,
+    "end": 27.44
+  },
+  {
+    "id": "w73",
+    "text": "So",
+    "start": 27.44,
+    "end": 27.6
+  },
+  {
+    "id": "w74",
+    "text": "cricket",
+    "start": 27.76,
+    "end": 28.16
+  },
+  {
+    "id": "w75",
+    "text": "doesn't",
+    "start": 28.4,
+    "end": 28.64
+  },
+  {
+    "id": "w76",
+    "text": "have",
+    "start": 28.64,
+    "end": 28.8
+  },
+  {
+    "id": "w77",
+    "text": "ten",
+    "start": 28.8,
+    "end": 28.96
+  },
+  {
+    "id": "w78",
+    "text": "ways",
+    "start": 29.12,
+    "end": 29.44
+  },
+  {
+    "id": "w79",
+    "text": "to",
+    "start": 29.44,
+    "end": 29.6
+  },
+  {
+    "id": "w80",
+    "text": "get",
+    "start": 29.6,
+    "end": 29.76
+  },
+  {
+    "id": "w81",
+    "text": "out",
+    "start": 29.76,
+    "end": 30
+  },
+  {
+    "id": "w82",
+    "text": "anymore,",
+    "start": 30,
+    "end": 30.72
+  },
+  {
+    "id": "w83",
+    "text": "it",
+    "start": 30.72,
+    "end": 30.88
+  },
+  {
+    "id": "w84",
+    "text": "has",
+    "start": 30.88,
+    "end": 31.2
+  },
+  {
+    "id": "w85",
+    "text": "nine.",
+    "start": 31.2,
+    "end": 31.92
+  },
+  {
+    "id": "w86",
+    "text": "Can",
+    "start": 31.92,
+    "end": 32.16
+  },
+  {
+    "id": "w87",
+    "text": "you",
+    "start": 32.16,
+    "end": 32.32
+  },
+  {
+    "id": "w88",
+    "text": "name",
+    "start": 32.32,
+    "end": 32.64
+  },
+  {
+    "id": "w89",
+    "text": "all",
+    "start": 32.64,
+    "end": 32.88
+  },
+  {
+    "id": "w90",
+    "text": "nine",
+    "start": 32.88,
+    "end": 33.28
+  },
+  {
+    "id": "w91",
+    "text": "without",
+    "start": 33.28,
+    "end": 33.6
+  },
+  {
+    "id": "w92",
+    "text": "looking",
+    "start": 33.6,
+    "end": 33.92
+  },
+  {
+    "id": "w93",
+    "text": "them",
+    "start": 33.92,
+    "end": 34.08
+  },
+  {
+    "id": "w94",
+    "text": "up?",
+    "start": 34.08,
+    "end": 34.4
+  }
+]

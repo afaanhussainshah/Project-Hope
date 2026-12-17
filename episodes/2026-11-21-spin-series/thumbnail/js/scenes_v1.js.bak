@@ -1,0 +1,22 @@
+// Thumbnail: clean white background, myth board + path fan + the cast
+const COL = { 1: "#2F5DA8", 2: "#D9822B", 3: "#2E7D32", 4: "#C1121F", 5: "#6B4A8E" };
+const IND = { cap: C.blue, band: "#1F3E73", btn: C.paper, shirt: C.blue, collar: "#1F3E73", skin: "#C98F62", sk2: "#B27A4F", hair: "#1B1B1B", stubble: 1 };
+const ENG = { cap: C.navy, band: "#101A24", btn: "#C9A25E", shirt: "#EFE8D6", hair: "#6A4A2A", bigNose: 1 };
+const AUS1 = { cap: "#174D3A", band: "#0F3B2C", btn: C.gold, shirt: C.gold, collar: "#174D3A", hair: "#B0804C", stubble: 1 };
+const PAK = { cap: C.pak, band: "#1F5A24", btn: C.paper, shirt: C.pak, collar: "#1F5A24", skin: "#D9A877", sk2: "#C28F5E", hair: "#1B1B1B", long: 1 };
+const SL = { cap: "#22418F", band: "#16306B", btn: C.gold, shirt: "#22418F", collar: C.gold, skin: "#D9A877", sk2: "#C28F5E", hair: "#1B1B1B", long: 1 };
+const CAST = [["c1", IND], ["c2", ENG], ["c3", AUS1], ["c4", PAK], ["c5", SL]];
+const R0 = 190, R1 = 1015, PX = 520, XE = 900;
+const fan = [[1, 120], [2, -120], [3, 0], [4, -40], [5, 80], [5, -80]];
+const lines = fan.map(([k, dy]) => `<path d="M${R0} ${R1} L${PX} ${R1} L${XE} ${R1 + dy}" stroke="${COL[k]}" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`).join("");
+const badges = fan.map(([k, dy]) => `<circle cx="935" cy="${R1 + dy}" r="21" fill="${COL[k]}"/>${tx(935, R1 + dy + 10, 28, k, C.paper)}`).join("");
+put("sT", svg(`<rect width="1080" height="1920" fill="#FFFFFF"/>
+<g id="tb">${board(120, 240, 840, 470, C.kraft, C.kraftD)}${tape(470, 218, 150, -3)}${tx(540, 440, 150, "SPINNERS", C.ink)}${tx(540, 600, 150, "JUST TURN?", C.stamp)}</g>
+<g class="cut"><rect x="100" y="810" width="880" height="400" rx="22" fill="${C.paper}"/></g>
+<g class="cut"><rect x="150" y="870" width="780" height="290" rx="8" fill="${C.kraft2}"/></g>
+<rect x="190" y="870" width="6" height="290" fill="${C.paper}"/><rect x="890" y="870" width="6" height="290" fill="${C.paper}"/>
+<path d="M${R0} ${R1} L${XE} ${R1}" stroke="${C.ink}" stroke-width="8" stroke-dasharray="1 17" stroke-linecap="round"/>
+${lines}<circle cx="${R0}" cy="${R1}" r="30" fill="${C.navy}"/>${tw(R0, R1 + 9, 26, "R", C.paper)}${badges}
+<g transform="translate(770 722) rotate(-9)">${stampP("tst", "WRONG", 440, 140)}</g>
+${tagChip(130, 818, "5 TRICKS OF FINGER SPIN")}
+${CAST.map(([id, t], i) => `<g id="${id}w"><g class="bob">${guy(id, { ...t, m: "flat" })}</g></g>`).join("")}`, "#FFFFFF"));

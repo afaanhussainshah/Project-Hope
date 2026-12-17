@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #143d30; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .gag { z-index: 20; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(6px 6px 0 rgba(0, 0, 0, 0.25)); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 12; }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1280px; height: 230px; z-index: 10; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #f6f1e4; color: #1b1b1b;
+        font-size: 88px; line-height: 1.06; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(6px 6px 0 rgba(0, 0, 0, 0.25)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -20px; width: 120px; height: 36px; margin-left: -60px; background: #e3b23c;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #c1121f; }
+      .cap i { font-style: normal; background: #e3b23c; padding: 0 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="46.1" data-width="1080" data-height="1920">
+      <div id="sA" class="clip scene" data-start="0" data-duration="6.4" data-track-index="0"><div class="cam"></div></div>
+      <div id="sB" class="clip scene" data-start="6.4" data-duration="7.52" data-track-index="0"><div class="cam"></div></div>
+      <div id="sC" class="clip scene" data-start="13.92" data-duration="5.92" data-track-index="0"><div class="cam"></div></div>
+      <div id="sD" class="clip scene" data-start="19.84" data-duration="5.76" data-track-index="0"><div class="cam"></div></div>
+      <div id="sE" class="clip scene" data-start="25.6" data-duration="8.4" data-track-index="0"><div class="cam"></div></div>
+      <div id="sF" class="clip scene" data-start="34.0" data-duration="5.2" data-track-index="0"><div class="cam"></div></div>
+      <div id="sG" class="clip scene" data-start="39.2" data-duration="3.36" data-track-index="0"><div class="cam"></div></div>
+      <div id="sQ" class="clip scene" data-start="42.56" data-duration="3.54" data-track-index="0"><div class="cam"></div></div>
+      <div id="g1" class="clip scene gag" data-start="39.84" data-duration="0.27" data-track-index="4"><div class="cam"></div></div>
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="45.87" data-volume="1" data-track-index="3"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="46.1" data-volume="0.55" data-track-index="2"></audio>
+      <div id="wipe"><svg width="1500" height="2300" viewBox="0 0 1500 2300"><rect width="1500" height="2300" fill="#C9A25E"/><rect width="44" height="2300" fill="#A67C44"/><rect x="1456" width="44" height="2300" fill="#A67C44"/><rect x="60" y="0" width="14" height="2300" fill="#B98E52"/><rect x="1426" y="0" width="14" height="2300" fill="#B98E52"/></svg></div>
+      <div id="c0" class="clip cap" data-start="0.0" data-duration="1.82" data-track-index="1"><span>EVERYONE: <b>BOWL FIRST</b></span></div>
+      <div id="c1" class="clip cap" data-start="1.84" data-duration="2.06" data-track-index="1"><span>CLOUDY? IT'LL <b>SWING</b></span></div>
+      <div id="c2" class="clip cap" data-start="3.92" data-duration="0.7" data-track-index="1"><span><b>WRONG.</b></span></div>
+      <div id="c3" class="clip cap" data-start="4.64" data-duration="1.74" data-track-index="1"><span>SCIENTISTS <b>TESTED IT</b></span></div>
+      <div id="c4" class="clip cap" data-start="6.4" data-duration="2.0" data-track-index="1"><span>1. IN <b>2012</b></span></div>
+      <div id="c5" class="clip cap" data-start="8.4" data-duration="2.46" data-track-index="1"><span>INTO A <b>WEATHER CHAMBER</b></span></div>
+      <div id="c6" class="clip cap" data-start="10.88" data-duration="1.74" data-track-index="1"><span>FROM <b>BONE DRY</b></span></div>
+      <div id="c7" class="clip cap" data-start="12.62" data-duration="1.28" data-track-index="1"><span>TO <b>FULLY HUMID</b></span></div>
+      <div id="c8" class="clip cap" data-start="13.92" data-duration="1.8" data-track-index="1"><span>2. A <b>LASER SCANNER</b></span></div>
+      <div id="c9" class="clip cap" data-start="15.74" data-duration="1.36" data-track-index="1"><span>CHECKED <b>EVERY BALL</b></span></div>
+      <div id="c10" class="clip cap" data-start="17.12" data-duration="1.5" data-track-index="1"><span>HUMIDITY DIDN'T</span></div>
+      <div id="c11" class="clip cap" data-start="18.64" data-duration="1.18" data-track-index="1"><span>CHANGE ITS <b>SHAPE</b></span></div>
+      <div id="c12" class="clip cap" data-start="19.84" data-duration="1.74" data-track-index="1"><span>3. <b>THE SWING?</b></span></div>
+      <div id="c13" class="clip cap" data-start="21.6" data-duration="1.48" data-track-index="1"><span>FULL HUMIDITY <b>CUT IT</b></span></div>
+      <div id="c14" class="clip cap" data-start="23.1" data-duration="2.48" data-track-index="1"><span>BY ABOUT <b>5 MM</b></span></div>
+      <div id="c15" class="clip cap" data-start="25.6" data-duration="1.9" data-track-index="1"><span>SO WHAT <b>SWINGS</b> IT?</span></div>
+      <div id="c16" class="clip cap" data-start="27.52" data-duration="1.02" data-track-index="1"><span><b>THE SEAM.</b></span></div>
+      <div id="c17" class="clip cap" data-start="28.56" data-duration="1.82" data-track-index="1"><span>ANGLE IT <b>20°</b></span></div>
+      <div id="c18" class="clip cap" data-start="30.4" data-duration="1.9" data-track-index="1"><span>AROUND <b>70 MPH</b></span></div>
+      <div id="c19" class="clip cap" data-start="32.32" data-duration="1.66" data-track-index="1"><span>THE <b>AIR</b> DOES THE REST</span></div>
+      <div id="c20" class="clip cap" data-start="34.0" data-duration="1.1" data-track-index="1"><span>SCIENTISTS THINK&hellip;</span></div>
+      <div id="c21" class="clip cap" data-start="35.12" data-duration="2.38" data-track-index="1"><span>CLOUDS = <b>CALMER AIR?</b></span></div>
+      <div id="c22" class="clip cap" data-start="37.52" data-duration="1.66" data-track-index="1"><span><b>NOBODY'S PROVED IT</b></span></div>
+      <div id="c23" class="clip cap" data-start="39.2" data-duration="1.82" data-track-index="1"><span>CLOUDS LOOK GOOD <b>ON TV</b></span></div>
+      <div id="c24" class="clip cap" data-start="41.04" data-duration="1.5" data-track-index="1"><span><b>SEAM</b> DOES THE WORK</span></div>
+      <div id="c25" class="clip cap" data-start="42.56" data-duration="1.4" data-track-index="1"><span>STILL BOWLING FIRST?</span></div>
+      <div id="c26" class="clip cap" data-start="43.98" data-duration="2.12" data-track-index="1"><span><b>1 OR 2</b></span></div>
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

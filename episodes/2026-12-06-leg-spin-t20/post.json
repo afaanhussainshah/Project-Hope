@@ -1,0 +1,19 @@
+{
+  "video": "renders/leg-spin-t20-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "T20 was meant to kill slow bowling. Leg-spinners run it instead. Send this to your fantasy-league group. Which leg-spinner would you least want to face? #cricket #t20 #legspin #rashidkhan"
+  },
+  "youtube": {
+    "title": "Why leg-spin took over T20",
+    "description": "T20 was supposed to kill slow bowling. Instead, leg-spinners run it. Why the googly and a slow mis-hit make them so hard to attack.",
+    "tags": [
+      "cricket",
+      "t20",
+      "leg spin",
+      "rashid khan"
+    ]
+  },
+  "pinned_comment": "Which leg-spinner would you least want to face? Sources: Cricinfo and CricViz analyses of T20 bowling types.",
+  "publish_at": null
+}

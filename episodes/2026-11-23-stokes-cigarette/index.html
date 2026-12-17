@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #143d30; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .gag { z-index: 20; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.3)); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 12; }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1235px; height: 230px; z-index: 10; display: flex; align-items: flex-end; justify-content: center; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #f6f1e4; color: #1b1b1b;
+        font-size: 88px; line-height: 1.06; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.35)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -20px; width: 120px; height: 36px; margin-left: -60px; background: #e3b23c;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #c1121f; }
+      .cap i { font-style: normal; background: #e3b23c; padding: 0 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="47.8" data-width="1080" data-height="1920">
+      <div id="sA" class="clip scene" data-start="0" data-duration="4.87" data-track-index="0"><div class="cam"></div></div>
+      <div id="sB" class="clip scene" data-start="4.87" data-duration="2.33" data-track-index="0"><div class="cam"></div></div>
+      <div id="sC" class="clip scene" data-start="7.2" data-duration="3.37" data-track-index="0"><div class="cam"></div></div>
+      <div id="sD" class="clip scene" data-start="10.57" data-duration="1.83" data-track-index="0"><div class="cam"></div></div>
+      <div id="sE" class="clip scene" data-start="12.4" data-duration="1.86" data-track-index="0"><div class="cam"></div></div>
+      <div id="sF" class="clip scene" data-start="14.26" data-duration="2.14" data-track-index="0"><div class="cam"></div></div>
+      <div id="sG" class="clip scene" data-start="16.4" data-duration="1.5" data-track-index="0"><div class="cam"></div></div>
+      <div id="sH" class="clip scene" data-start="17.9" data-duration="1.16" data-track-index="0"><div class="cam"></div></div>
+      <div id="sI" class="clip scene" data-start="19.06" data-duration="2.49" data-track-index="0"><div class="cam"></div></div>
+      <div id="sK" class="clip scene" data-start="21.55" data-duration="1.55" data-track-index="0"><div class="cam"></div></div>
+      <div id="sL" class="clip scene" data-start="23.1" data-duration="0.95" data-track-index="0"><div class="cam"></div></div>
+      <div id="sM" class="clip scene" data-start="24.05" data-duration="0.92" data-track-index="0"><div class="cam"></div></div>
+      <div id="sN" class="clip scene" data-start="24.97" data-duration="1.38" data-track-index="0"><div class="cam"></div></div>
+      <div id="sO" class="clip scene" data-start="26.35" data-duration="1.65" data-track-index="0"><div class="cam"></div></div>
+      <div id="sP" class="clip scene" data-start="28.0" data-duration="1.25" data-track-index="0"><div class="cam"></div></div>
+      <div id="sQ" class="clip scene" data-start="29.25" data-duration="2.65" data-track-index="0"><div class="cam"></div></div>
+      <div id="sR" class="clip scene" data-start="31.9" data-duration="1.1" data-track-index="0"><div class="cam"></div></div>
+      <div id="sS" class="clip scene" data-start="33.0" data-duration="1.7" data-track-index="0"><div class="cam"></div></div>
+      <div id="sT" class="clip scene" data-start="34.7" data-duration="1.3" data-track-index="0"><div class="cam"></div></div>
+      <div id="sU" class="clip scene" data-start="36.0" data-duration="2.3" data-track-index="0"><div class="cam"></div></div>
+      <div id="sV" class="clip scene" data-start="38.3" data-duration="2.55" data-track-index="0"><div class="cam"></div></div>
+      <div id="sW" class="clip scene" data-start="40.85" data-duration="1.0" data-track-index="0"><div class="cam"></div></div>
+      <div id="sX" class="clip scene" data-start="41.85" data-duration="1.7" data-track-index="0"><div class="cam"></div></div>
+      <div id="sY" class="clip scene" data-start="43.55" data-duration="1.95" data-track-index="0"><div class="cam"></div></div>
+      <div id="sZ" class="clip scene" data-start="45.5" data-duration="2.3" data-track-index="0"><div class="cam"></div></div>
+      <div id="g1" class="clip scene gag" data-start="22.5" data-duration="0.27" data-track-index="5"><div class="cam"></div></div>
+      <div id="g2" class="clip scene gag" data-start="29.7" data-duration="0.27" data-track-index="5"><div class="cam"></div></div>
+      <audio id="va" src="assets/vo_a.mp3" data-start="0" data-duration="35.97" data-volume="1" data-track-index="3"></audio>
+      <audio id="cl" src="assets/clip.mp3" data-start="36.0" data-duration="4.8" data-volume="0.85" data-track-index="2"></audio>
+      <audio id="vb" src="assets/vo_b.mp3" data-start="40.85" data-duration="6.89" data-volume="1" data-track-index="4"></audio>
+
+
+      <div id="wipe"><svg width="1500" height="2300" viewBox="0 0 1500 2300"><rect width="1500" height="2300" fill="#C9A25E"/><rect width="44" height="2300" fill="#A67C44"/><rect x="1456" width="44" height="2300" fill="#A67C44"/><rect x="60" y="0" width="14" height="2300" fill="#B98E52"/><rect x="1426" y="0" width="14" height="2300" fill="#B98E52"/></svg></div>
+
+      <div class="clip cap" data-start="0.05" data-duration="2.2" data-track-index="1"><span>THE MAN WHO LOST <b>2016</b></span></div>
+      <div class="clip cap" data-start="2.3" data-duration="2.55" data-track-index="1"><span>WON <b>2019</b> IN A SHOWER</span></div>
+      <div class="clip cap" data-start="4.9" data-duration="1.6" data-track-index="1"><span>2016 · T20 <b>FINAL</b></span></div>
+      <div class="clip cap" data-start="6.5" data-duration="1.9" data-track-index="1"><span>WEST INDIES NEED <b>19</b></span></div>
+      <div class="clip cap" data-start="8.45" data-duration="1.0" data-track-index="1"><span><b>4</b> SIXES</span></div>
+      <div class="clip cap" data-start="9.5" data-duration="1.05" data-track-index="1"><span>ENGLAND <b>LOSE</b></span></div>
+      <div class="clip cap" data-start="10.6" data-duration="1.75" data-track-index="1"><span>2017 · <b>SEMI-FINAL</b></span></div>
+      <div class="clip cap" data-start="12.4" data-duration="1.85" data-track-index="1"><span>PAKISTAN WIN. ENGLAND <b>OUT.</b></span></div>
+      <div class="clip cap" data-start="14.3" data-duration="2.0" data-track-index="1"><span>2019 · WORLD CUP <b>FINAL</b></span></div>
+      <div class="clip cap" data-start="16.5" data-duration="1.3" data-track-index="1"><span><b>86</b> FOR <b>4</b></span></div>
+      <div class="clip cap" data-start="17.9" data-duration="1.1" data-track-index="1"><span>STOKES <b>WALKS IN</b></span></div>
+      <div class="clip cap" data-start="19.1" data-duration="1.7" data-track-index="1"><span>LAST OVER. <b>15</b> NEEDED</span></div>
+      <div class="clip cap" data-start="20.85" data-duration="0.7" data-track-index="1"><span>TWO <b>DOTS</b></span></div>
+      <div class="clip cap" data-start="21.6" data-duration="1.45" data-track-index="1"><span>THEN <b>SIX</b></span></div>
+      <div class="clip cap" data-start="23.1" data-duration="0.9" data-track-index="1"><span><b>SIX</b> MORE</span></div>
+      <div class="clip cap" data-start="24.05" data-duration="0.9" data-track-index="1"><span><b>TIED.</b></span></div>
+      <div class="clip cap" data-start="25.0" data-duration="1.35" data-track-index="1"><span>SUPER OVER <b>NEXT</b></span></div>
+      <div class="clip cap" data-start="26.4" data-duration="1.55" data-track-index="1"><span>ACCORDING TO <b>A BOOK</b></span></div>
+      <div class="clip cap" data-start="28.0" data-duration="1.2" data-track-index="1"><span>STOKES HEADS TO THE <b>SHOWERS</b></span></div>
+      <div class="clip cap" data-start="29.3" data-duration="1.2" data-track-index="1"><span><b>LIGHTS UP.</b></span></div>
+      <div class="clip cap" data-start="30.55" data-duration="1.35" data-track-index="1"><span>A FEW MINUTES. <b>ALONE.</b></span></div>
+      <div class="clip cap" data-start="31.9" data-duration="1.05" data-track-index="1"><span>THEN HE <b>WALKS OUT</b></span></div>
+      <div class="clip cap" data-start="33.0" data-duration="1.65" data-track-index="1"><span><b>8</b> RUNS</span></div>
+      <div class="clip cap" data-start="34.7" data-duration="1.25" data-track-index="1"><span>LAST BALL. NEEDS <b>TWO.</b></span></div>
+      <div class="clip cap" data-start="36.0" data-duration="2.05" data-track-index="1"><span><b>RUN OUT!</b></span></div>
+      <div class="clip cap" data-start="38.1" data-duration="2.7" data-track-index="1"><span>BY THE <b>BAREST</b> OF MARGINS</span></div>
+      <div class="clip cap" data-start="40.85" data-duration="0.95" data-track-index="1"><span><b>TIED</b> AGAIN</span></div>
+      <div class="clip cap" data-start="41.9" data-duration="1.6" data-track-index="1"><span>ENGLAND WIN ON <b>BOUNDARIES</b></span></div>
+      <div class="clip cap" data-start="43.6" data-duration="1.85" data-track-index="1"><span>AND STOKES? <b>NEVER COMMENTED</b></span></div>
+      <div class="clip cap" data-start="45.55" data-duration="2.25" data-track-index="1"><span>SOUNDS LIKE A MYTH. <b>IT HAPPENED.</b></span></div>
+
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/stage.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

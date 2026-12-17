@@ -1,0 +1,9 @@
+{"dur": 38.8, "vo": 37.07, "sfxVol": 0.5,
+ "scenes": [["sA",0,5.4],["sB",5.4,11.3],["sC",11.3,18.1],["sD",18.1,24.8],["sE",24.8,29.9],["sF",29.9,34.3],["sQ",34.3,38.3],["sX",38.3,38.8]],
+ "caps": [[0.0,2.86,"<b>WATCH THE BALL</b> ONTO THE BAT"],[2.86,5.4,"YOU CAN'T. <b>NOBODY</b> CAN."],
+  [5.4,8.6,"<b>1.</b> IN 2000, SCIENTISTS FILMED"],[8.6,11.3,"BATTERS' <b>EYES</b> AS THE BALL CAME DOWN"],
+  [11.3,13.9,"<b>2.</b> THE EYES DIDN'T <b>FOLLOW IT</b>"],[13.9,16.9,"THEY <b>JUMPED AHEAD</b> TO THE BOUNCE"],[16.9,18.1,"AND <b>WAITED</b>"],
+  [18.1,20.2,"<b>3.</b> AFTER THE BOUNCE"],[20.2,22.9,"THEY TRACKED IT <b>A FIFTH OF A SECOND</b>, AT MOST"],[22.9,24.8,"THE REST WAS A <b>GUESS</b>"],
+  [24.8,27.8,"<b>4.</b> THE BEST BATTER'S EYES JUMPED <b>FIRST</b>"],[27.8,29.9,"SKILL WAS <b>PREDICTION</b>"],
+  [29.9,32.7,"LATE SWING ISN'T BEATING <b>YOUR EYES</b>"],[32.7,34.3,"IT'S BEATING <b>YOUR GUESS</b>"],
+  [34.3,38.3,"WHAT'S THE <b>HARDEST BALL</b> YOU'VE EVER FACED?"]]}

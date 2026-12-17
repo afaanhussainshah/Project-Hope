@@ -1,0 +1,506 @@
+[
+  {
+    "id": "w0",
+    "text": "Cricket",
+    "start": 0,
+    "end": 0.56
+  },
+  {
+    "id": "w1",
+    "text": "has",
+    "start": 0.56,
+    "end": 0.8
+  },
+  {
+    "id": "w2",
+    "text": "had",
+    "start": 0.8,
+    "end": 0.96
+  },
+  {
+    "id": "w3",
+    "text": "exactly",
+    "start": 0.96,
+    "end": 1.6
+  },
+  {
+    "id": "w4",
+    "text": "one",
+    "start": 1.6,
+    "end": 1.92
+  },
+  {
+    "id": "w5",
+    "text": "Olympic",
+    "start": 1.92,
+    "end": 2.64
+  },
+  {
+    "id": "w6",
+    "text": "final,",
+    "start": 2.64,
+    "end": 3.28
+  },
+  {
+    "id": "w7",
+    "text": "and",
+    "start": 3.28,
+    "end": 3.52
+  },
+  {
+    "id": "w8",
+    "text": "both",
+    "start": 3.52,
+    "end": 3.92
+  },
+  {
+    "id": "w9",
+    "text": "teams",
+    "start": 3.92,
+    "end": 4.32
+  },
+  {
+    "id": "w10",
+    "text": "were",
+    "start": 4.32,
+    "end": 4.56
+  },
+  {
+    "id": "w11",
+    "text": "basically",
+    "start": 4.56,
+    "end": 5.12
+  },
+  {
+    "id": "w12",
+    "text": "British.",
+    "start": 5.12,
+    "end": 6.08
+  },
+  {
+    "id": "w13",
+    "text": "Paris,",
+    "start": 6.08,
+    "end": 6.88
+  },
+  {
+    "id": "w14",
+    "text": "1900.",
+    "start": 6.88,
+    "end": 8.08
+  },
+  {
+    "id": "w15",
+    "text": "Only",
+    "start": 8.08,
+    "end": 8.48
+  },
+  {
+    "id": "w16",
+    "text": "two",
+    "start": 8.48,
+    "end": 8.8
+  },
+  {
+    "id": "w17",
+    "text": "teams",
+    "start": 8.8,
+    "end": 9.2
+  },
+  {
+    "id": "w18",
+    "text": "turned",
+    "start": 9.2,
+    "end": 9.6
+  },
+  {
+    "id": "w19",
+    "text": "up.",
+    "start": 9.6,
+    "end": 10.08
+  },
+  {
+    "id": "w20",
+    "text": "A",
+    "start": 10.08,
+    "end": 10.24
+  },
+  {
+    "id": "w21",
+    "text": "touring",
+    "start": 10.24,
+    "end": 10.8
+  },
+  {
+    "id": "w22",
+    "text": "club",
+    "start": 10.8,
+    "end": 11.12
+  },
+  {
+    "id": "w23",
+    "text": "side,",
+    "start": 11.12,
+    "end": 11.44
+  },
+  {
+    "id": "w24",
+    "text": "the",
+    "start": 11.52,
+    "end": 11.68
+  },
+  {
+    "id": "w25",
+    "text": "Devon",
+    "start": 11.68,
+    "end": 12.16
+  },
+  {
+    "id": "w26",
+    "text": "and",
+    "start": 12.16,
+    "end": 12.32
+  },
+  {
+    "id": "w27",
+    "text": "Somerset",
+    "start": 12.32,
+    "end": 12.88
+  },
+  {
+    "id": "w28",
+    "text": "Wanderers,",
+    "start": 12.88,
+    "end": 13.84
+  },
+  {
+    "id": "w29",
+    "text": "against",
+    "start": 13.84,
+    "end": 14.24
+  },
+  {
+    "id": "w30",
+    "text": "a",
+    "start": 14.24,
+    "end": 14.48
+  },
+  {
+    "id": "w31",
+    "text": "Fren",
+    "start": 14.48,
+    "end": 14.96
+  },
+  {
+    "id": "w32",
+    "text": "made",
+    "start": 15.52,
+    "end": 15.84
+  },
+  {
+    "id": "w33",
+    "text": "up",
+    "start": 15.84,
+    "end": 16
+  },
+  {
+    "id": "w34",
+    "text": "mostly",
+    "start": 16,
+    "end": 16.4
+  },
+  {
+    "id": "w35",
+    "text": "of",
+    "start": 16.4,
+    "end": 16.56
+  },
+  {
+    "id": "w36",
+    "text": "British",
+    "start": 16.56,
+    "end": 16.96
+  },
+  {
+    "id": "w37",
+    "text": "expats",
+    "start": 16.96,
+    "end": 17.6
+  },
+  {
+    "id": "w38",
+    "text": "living",
+    "start": 17.6,
+    "end": 17.92
+  },
+  {
+    "id": "w39",
+    "text": "in",
+    "start": 17.92,
+    "end": 18.08
+  },
+  {
+    "id": "w40",
+    "text": "Paris.",
+    "start": 18.08,
+    "end": 18.8
+  },
+  {
+    "id": "w41",
+    "text": "Two",
+    "start": 18.8,
+    "end": 19.12
+  },
+  {
+    "id": "w42",
+    "text": "days",
+    "start": 19.12,
+    "end": 19.36
+  },
+  {
+    "id": "w43",
+    "text": "at",
+    "start": 19.36,
+    "end": 19.52
+  },
+  {
+    "id": "w44",
+    "text": "a",
+    "start": 19.52,
+    "end": 19.68
+  },
+  {
+    "id": "w45",
+    "text": "velodrome",
+    "start": 19.68,
+    "end": 20.4
+  },
+  {
+    "id": "w46",
+    "text": "in",
+    "start": 20.4,
+    "end": 20.48
+  },
+  {
+    "id": "w47",
+    "text": "Vincennes.",
+    "start": 20.48,
+    "end": 21.52
+  },
+  {
+    "id": "w48",
+    "text": "The",
+    "start": 21.52,
+    "end": 21.68
+  },
+  {
+    "id": "w49",
+    "text": "French",
+    "start": 21.68,
+    "end": 22.08
+  },
+  {
+    "id": "w50",
+    "text": "side",
+    "start": 22.08,
+    "end": 22.32
+  },
+  {
+    "id": "w51",
+    "text": "was",
+    "start": 22.32,
+    "end": 22.48
+  },
+  {
+    "id": "w52",
+    "text": "bowled",
+    "start": 22.48,
+    "end": 22.96
+  },
+  {
+    "id": "w53",
+    "text": "out",
+    "start": 23.04,
+    "end": 23.2
+  },
+  {
+    "id": "w54",
+    "text": "for",
+    "start": 23.2,
+    "end": 23.44
+  },
+  {
+    "id": "w55",
+    "text": "26",
+    "start": 23.44,
+    "end": 24.16
+  },
+  {
+    "id": "w56",
+    "text": "in",
+    "start": 24.16,
+    "end": 24.32
+  },
+  {
+    "id": "w57",
+    "text": "the",
+    "start": 24.32,
+    "end": 24.4
+  },
+  {
+    "id": "w58",
+    "text": "second",
+    "start": 24.4,
+    "end": 24.8
+  },
+  {
+    "id": "w59",
+    "text": "innings.",
+    "start": 24.8,
+    "end": 25.44
+  },
+  {
+    "id": "w60",
+    "text": "The",
+    "start": 25.44,
+    "end": 25.6
+  },
+  {
+    "id": "w61",
+    "text": "Wanderers",
+    "start": 25.6,
+    "end": 26.32
+  },
+  {
+    "id": "w62",
+    "text": "won",
+    "start": 26.32,
+    "end": 26.64
+  },
+  {
+    "id": "w63",
+    "text": "by",
+    "start": 26.64,
+    "end": 26.88
+  },
+  {
+    "id": "w64",
+    "text": "158",
+    "start": 26.88,
+    "end": 28.08
+  },
+  {
+    "id": "w65",
+    "text": "runs.",
+    "start": 28.08,
+    "end": 28.88
+  },
+  {
+    "id": "w66",
+    "text": "That",
+    "start": 28.88,
+    "end": 29.12
+  },
+  {
+    "id": "w67",
+    "text": "was",
+    "start": 29.12,
+    "end": 29.36
+  },
+  {
+    "id": "w68",
+    "text": "Olympic",
+    "start": 29.36,
+    "end": 30
+  },
+  {
+    "id": "w69",
+    "text": "cricket",
+    "start": 30,
+    "end": 30.32
+  },
+  {
+    "id": "w70",
+    "text": "for",
+    "start": 30.64,
+    "end": 30.88
+  },
+  {
+    "id": "w71",
+    "text": "128",
+    "start": 30.88,
+    "end": 32.16
+  },
+  {
+    "id": "w72",
+    "text": "years.",
+    "start": 32.16,
+    "end": 32.8
+  },
+  {
+    "id": "w73",
+    "text": "In",
+    "start": 32.96,
+    "end": 33.12
+  },
+  {
+    "id": "w74",
+    "text": "Los",
+    "start": 33.12,
+    "end": 33.44
+  },
+  {
+    "id": "w75",
+    "text": "Angeles,",
+    "start": 33.44,
+    "end": 34.08
+  },
+  {
+    "id": "w76",
+    "text": "2028,",
+    "start": 34.24,
+    "end": 35.44
+  },
+  {
+    "id": "w77",
+    "text": "it's",
+    "start": 35.44,
+    "end": 35.84
+  },
+  {
+    "id": "w78",
+    "text": "back.",
+    "start": 35.84,
+    "end": 36.48
+  },
+  {
+    "id": "w79",
+    "text": "Who",
+    "start": 36.48,
+    "end": 36.8
+  },
+  {
+    "id": "w80",
+    "text": "takes",
+    "start": 36.8,
+    "end": 37.12
+  },
+  {
+    "id": "w81",
+    "text": "gold",
+    "start": 37.12,
+    "end": 37.44
+  },
+  {
+    "id": "w82",
+    "text": "in",
+    "start": 37.44,
+    "end": 37.6
+  },
+  {
+    "id": "w83",
+    "text": "LA?",
+    "start": 37.6,
+    "end": 38.16
+  }
+]

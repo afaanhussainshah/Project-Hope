@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #143d30; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .gag { z-index: 20; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.3)); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 12; }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1280px; height: 230px; z-index: 10; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #f6f1e4; color: #1b1b1b;
+        font-size: 88px; line-height: 1.06; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.35)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -20px; width: 120px; height: 36px; margin-left: -60px; background: #e3b23c;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #c1121f; }
+      .cap i { font-style: normal; background: #e3b23c; padding: 0 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="40.1" data-width="1080" data-height="1920">
+      <div id="sA" class="clip scene" data-start="0" data-duration="2.88" data-track-index="0"><div class="cam"></div></div>
+      <div id="sB" class="clip scene" data-start="2.88" data-duration="2.1" data-track-index="0"><div class="cam"></div></div>
+      <div id="sC" class="clip scene" data-start="4.98" data-duration="4.0" data-track-index="0"><div class="cam"></div></div>
+      <div id="sD" class="clip scene" data-start="8.98" data-duration="2.4" data-track-index="0"><div class="cam"></div></div>
+      <div id="sE" class="clip scene" data-start="11.38" data-duration="2.92" data-track-index="0"><div class="cam"></div></div>
+      <div id="sF" class="clip scene" data-start="14.3" data-duration="1.94" data-track-index="0"><div class="cam"></div></div>
+      <div id="sG1" class="clip scene" data-start="16.24" data-duration="2.22" data-track-index="0"><div class="cam"></div></div>
+      <div id="sG2" class="clip scene" data-start="18.46" data-duration="1.52" data-track-index="0"><div class="cam"></div></div>
+      <div id="sH" class="clip scene" data-start="19.98" data-duration="2.1" data-track-index="0"><div class="cam"></div></div>
+      <div id="sI" class="clip scene" data-start="22.08" data-duration="2.9" data-track-index="0"><div class="cam"></div></div>
+      <div id="sJ" class="clip scene" data-start="24.98" data-duration="1.12" data-track-index="0"><div class="cam"></div></div>
+      <div id="sK" class="clip scene" data-start="26.1" data-duration="2.76" data-track-index="0"><div class="cam"></div></div>
+      <div id="sL" class="clip scene" data-start="28.86" data-duration="1.8" data-track-index="0"><div class="cam"></div></div>
+      <div id="sM" class="clip scene" data-start="30.66" data-duration="2.34" data-track-index="0"><div class="cam"></div></div>
+      <div id="sN" class="clip scene" data-start="33.0" data-duration="2.92" data-track-index="0"><div class="cam"></div></div>
+      <div id="sO" class="clip scene" data-start="35.92" data-duration="1.98" data-track-index="0"><div class="cam"></div></div>
+      <div id="sP" class="clip scene" data-start="37.9" data-duration="2.2" data-track-index="0"><div class="cam"></div></div>
+      <div id="g1" class="clip scene gag" data-start="8.12" data-duration="0.27" data-track-index="5"><div class="cam"></div></div>
+      <div id="g2" class="clip scene gag" data-start="17.48" data-duration="0.27" data-track-index="5"><div class="cam"></div></div>
+      <div id="g3" class="clip scene gag" data-start="23.6" data-duration="0.23" data-track-index="5"><div class="cam"></div></div>
+      <div id="g4" class="clip scene gag" data-start="29.58" data-duration="0.27" data-track-index="5"><div class="cam"></div></div>
+
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="39.82" data-volume="1" data-track-index="3"></audio>
+
+      <div id="wipe"><svg width="1500" height="2300" viewBox="0 0 1500 2300"><rect width="1500" height="2300" fill="#C9A25E"/><rect width="44" height="2300" fill="#A67C44"/><rect x="1456" width="44" height="2300" fill="#A67C44"/><rect x="60" y="0" width="14" height="2300" fill="#B98E52"/><rect x="1426" y="0" width="14" height="2300" fill="#B98E52"/></svg></div>
+
+      <div class="clip cap" data-start="0.05" data-duration="0.95" data-track-index="1"><span>PAT <b>THINKS</b></span></div>
+      <div class="clip cap" data-start="1.0" data-duration="1.28" data-track-index="1"><span>THE SWING WAS <b>GOD</b></span></div>
+      <div class="clip cap" data-start="2.3" data-duration="0.56" data-track-index="1"><span><b>FINE.</b></span></div>
+      <div class="clip cap" data-start="2.95" data-duration="2.0" data-track-index="1"><span>GOD HAS A <b>CRIMINAL RECORD</b></span></div>
+      <div class="clip cap" data-start="5.0" data-duration="2.3" data-track-index="1"><span>EXHIBIT 1: <b>ATHERTON</b></span></div>
+      <div class="clip cap" data-start="7.34" data-duration="1.6" data-track-index="1"><span><i>DIRT.</i> IN HIS POCKET</span></div>
+      <div class="clip cap" data-start="9.02" data-duration="2.3" data-track-index="1"><span>NOW HE <b>JUDGES</b> EVERYONE</span></div>
+      <div class="clip cap" data-start="11.4" data-duration="1.4" data-track-index="1"><span>EXHIBIT 2: <b>DRAVID</b></span></div>
+      <div class="clip cap" data-start="12.86" data-duration="1.4" data-track-index="1"><span>A COUGH <b>LOZENGE</b></span></div>
+      <div class="clip cap" data-start="14.32" data-duration="1.85" data-track-index="1"><span>THE WALL IS <b>STICKY</b></span></div>
+      <div class="clip cap" data-start="16.26" data-duration="1.2" data-track-index="1"><span>EXHIBIT 3: <b>AFRIDI</b></span></div>
+      <div class="clip cap" data-start="17.46" data-duration="0.98" data-track-index="1"><span>BITES THE <b>BALL</b></span></div>
+      <div class="clip cap" data-start="18.48" data-duration="1.48" data-track-index="1"><span>&ldquo;I WAS TRYING TO <b>SMELL</b> IT&rdquo;</span></div>
+      <div class="clip cap" data-start="20.0" data-duration="0.9" data-track-index="1"><span>GOD WORKS IN</span></div>
+      <div class="clip cap" data-start="20.94" data-duration="1.1" data-track-index="1"><span>MYSTERIOUS <b>MOUTHS</b></span></div>
+      <div class="clip cap" data-start="22.1" data-duration="1.1" data-track-index="1"><span>FAF: <b>ZIP.</b></span></div>
+      <div class="clip cap" data-start="23.26" data-duration="0.76" data-track-index="1"><span>THEN A <b>MINT.</b></span></div>
+      <div class="clip cap" data-start="24.02" data-duration="0.9" data-track-index="1"><span>FINED <b>TWICE</b></span></div>
+      <div class="clip cap" data-start="24.98" data-duration="1.1" data-track-index="1"><span><b>FRESH BREATH,</b> THOUGH</span></div>
+      <div class="clip cap" data-start="26.12" data-duration="1.4" data-track-index="1"><span>CAPE TOWN, <b>2018</b></span></div>
+      <div class="clip cap" data-start="27.6" data-duration="1.2" data-track-index="1"><span>GOD <b>UPGRADES&hellip;</b></span></div>
+      <div class="clip cap" data-start="28.86" data-duration="1.74" data-track-index="1"><span>TO <i>SANDPAPER.</i></span></div>
+      <div class="clip cap" data-start="30.66" data-duration="1.3" data-track-index="1"><span>DOWN THE <b>TROUSERS</b></span></div>
+      <div class="clip cap" data-start="32.0" data-duration="0.95" data-track-index="1"><span>ON <b>LIVE TV</b></span></div>
+      <div class="clip cap" data-start="33.02" data-duration="1.0" data-track-index="1"><span>BANCROFT <b>CLAIMS</b></span></div>
+      <div class="clip cap" data-start="34.05" data-duration="0.8" data-track-index="1"><span>THE WHOLE TEAM KNEW</span></div>
+      <div class="clip cap" data-start="34.9" data-duration="0.98" data-track-index="1"><span>PAT <b>DENIES</b></span></div>
+      <div class="clip cap" data-start="35.94" data-duration="1.0" data-track-index="1"><span>SOUNDS LIKE A <b>MYTH</b></span></div>
+      <div class="clip cap" data-start="36.96" data-duration="0.92" data-track-index="1"><span><b>IT HAPPENED</b></span></div>
+      <div class="clip cap" data-start="37.92" data-duration="1.18" data-track-index="1"><span>PAT STILL THINKS</span></div>
+      <div class="clip cap" data-start="39.1" data-duration="1.0" data-track-index="1"><span>IT WAS <b>GOD</b></span></div>
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 12; background: #C9A25E; border-left: 44px solid #A67C44; border-right: 44px solid #A67C44; }
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #143d30; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .gag { z-index: 20; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.3)); }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1280px; height: 230px; z-index: 10; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #f6f1e4; color: #1b1b1b;
+        font-size: 88px; line-height: 1.06; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.35)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -20px; width: 120px; height: 36px; margin-left: -60px; background: #e3b23c;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #c1121f; }
+      .cap i { font-style: normal; background: #e3b23c; padding: 0 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="32.84" data-width="1080" data-height="1920">
+      <div id="sA" class="clip scene" data-start="0" data-duration="3.92" data-track-index="0"><div class="cam"></div></div>
+      <div id="sB" class="clip scene" data-start="3.92" data-duration="3.92" data-track-index="0"><div class="cam"></div></div>
+      <div id="sC" class="clip scene" data-start="7.84" data-duration="6.96" data-track-index="0"><div class="cam"></div></div>
+      <div id="sD" class="clip scene" data-start="14.8" data-duration="5.2" data-track-index="0"><div class="cam"></div></div>
+      <div id="sE" class="clip scene" data-start="20.0" data-duration="2.96" data-track-index="0"><div class="cam"></div></div>
+      <div id="sF" class="clip scene" data-start="22.96" data-duration="2.88" data-track-index="0"><div class="cam"></div></div>
+      <div id="sG" class="clip scene" data-start="25.84" data-duration="4.4" data-track-index="0"><div class="cam"></div></div>
+      <div id="sH" class="clip scene" data-start="30.24" data-duration="2.6" data-track-index="0"><div class="cam"></div></div>
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="32.84" data-volume="1" data-track-index="3"></audio>
+      <div id="wipe"></div>
+      <div class="clip cap" data-start="0.05" data-duration="1.75" data-track-index="1"><span><b>MURALI</b></span></div>
+      <div class="clip cap" data-start="1.84" data-duration="2.06" data-track-index="1"><span>800 TEST <b>WICKETS</b></span></div>
+      <div class="clip cap" data-start="3.95" data-duration="1.75" data-track-index="1"><span>THE <b>SCARIER</b> NUMBER</span></div>
+      <div class="clip cap" data-start="5.76" data-duration="2.04" data-track-index="1"><span>HOW MUCH OF SL'S <b>ATTACK</b></span></div>
+      <div class="clip cap" data-start="7.9" data-duration="2.0" data-track-index="1"><span>IN HIS <b>TESTS</b></span></div>
+      <div class="clip cap" data-start="10.0" data-duration="2.85" data-track-index="1"><span><b>40%</b> OF SL'S WICKETS</span></div>
+      <div class="clip cap" data-start="12.9" data-duration="1.85" data-track-index="1"><span>IN WINS: <b>EVEN MORE</b></span></div>
+      <div class="clip cap" data-start="14.85" data-duration="2.95" data-track-index="1"><span>SHANE <b>WARNE</b>, SAME ERA</span></div>
+      <div class="clip cap" data-start="17.84" data-duration="2.1" data-track-index="1"><span><b>28%</b> OF AUSTRALIA'S</span></div>
+      <div class="clip cap" data-start="20.02" data-duration="2.9" data-track-index="1"><span>WARNE HAD <b>BACKUP</b></span></div>
+      <div class="clip cap" data-start="22.98" data-duration="2.82" data-track-index="1"><span>MURALI HAD <b>MURALI</b></span></div>
+      <div class="clip cap" data-start="25.88" data-duration="2.3" data-track-index="1"><span>SOME LED <b>STRONG</b> ATTACKS</span></div>
+      <div class="clip cap" data-start="28.24" data-duration="1.96" data-track-index="1"><span>MURALI <b>CARRIED</b> ONE</span></div>
+      <div class="clip cap" data-start="30.26" data-duration="2.55" data-track-index="1"><span>WHO CARRIED <b>THE MOST?</b></span></div>
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

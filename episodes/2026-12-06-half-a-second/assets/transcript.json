@@ -1,0 +1,704 @@
+[
+  {
+    "id": "w0",
+    "text": "At",
+    "start": 0,
+    "end": 0.32
+  },
+  {
+    "id": "w1",
+    "text": "145",
+    "start": 0.32,
+    "end": 1.44
+  },
+  {
+    "id": "w2",
+    "text": "kilometers",
+    "start": 1.44,
+    "end": 2.08
+  },
+  {
+    "id": "w3",
+    "text": "an",
+    "start": 2.08,
+    "end": 2.32
+  },
+  {
+    "id": "w4",
+    "text": "hour,",
+    "start": 2.32,
+    "end": 2.72
+  },
+  {
+    "id": "w5",
+    "text": "a",
+    "start": 2.72,
+    "end": 2.88
+  },
+  {
+    "id": "w6",
+    "text": "batter",
+    "start": 2.88,
+    "end": 3.44
+  },
+  {
+    "id": "w7",
+    "text": "gets",
+    "start": 3.44,
+    "end": 3.68
+  },
+  {
+    "id": "w8",
+    "text": "about",
+    "start": 3.68,
+    "end": 3.92
+  },
+  {
+    "id": "w9",
+    "text": "half",
+    "start": 3.92,
+    "end": 4.24
+  },
+  {
+    "id": "w10",
+    "text": "a",
+    "start": 4.24,
+    "end": 4.4
+  },
+  {
+    "id": "w11",
+    "text": "second.",
+    "start": 4.4,
+    "end": 5.12
+  },
+  {
+    "id": "w12",
+    "text": "And",
+    "start": 5.12,
+    "end": 5.28
+  },
+  {
+    "id": "w13",
+    "text": "the",
+    "start": 5.28,
+    "end": 5.44
+  },
+  {
+    "id": "w14",
+    "text": "decision",
+    "start": 5.44,
+    "end": 6
+  },
+  {
+    "id": "w15",
+    "text": "comes",
+    "start": 6,
+    "end": 6.32
+  },
+  {
+    "id": "w16",
+    "text": "even",
+    "start": 6.32,
+    "end": 6.56
+  },
+  {
+    "id": "w17",
+    "text": "sooner.",
+    "start": 6.56,
+    "end": 7.36
+  },
+  {
+    "id": "w18",
+    "text": "The",
+    "start": 7.36,
+    "end": 7.52
+  },
+  {
+    "id": "w19",
+    "text": "ball",
+    "start": 7.52,
+    "end": 7.84
+  },
+  {
+    "id": "w20",
+    "text": "leaves",
+    "start": 7.84,
+    "end": 8.24
+  },
+  {
+    "id": "w21",
+    "text": "the",
+    "start": 8.24,
+    "end": 8.4
+  },
+  {
+    "id": "w22",
+    "text": "hand.",
+    "start": 8.4,
+    "end": 8.96
+  },
+  {
+    "id": "w23",
+    "text": "Roughly",
+    "start": 8.96,
+    "end": 9.44
+  },
+  {
+    "id": "w24",
+    "text": "half",
+    "start": 9.44,
+    "end": 9.76
+  },
+  {
+    "id": "w25",
+    "text": "a",
+    "start": 9.76,
+    "end": 9.84
+  },
+  {
+    "id": "w26",
+    "text": "second",
+    "start": 9.84,
+    "end": 10.16
+  },
+  {
+    "id": "w27",
+    "text": "later,",
+    "start": 10.16,
+    "end": 10.64
+  },
+  {
+    "id": "w28",
+    "text": "it's",
+    "start": 10.64,
+    "end": 10.88
+  },
+  {
+    "id": "w29",
+    "text": "at",
+    "start": 10.88,
+    "end": 11.04
+  },
+  {
+    "id": "w30",
+    "text": "the",
+    "start": 11.04,
+    "end": 11.28
+  },
+  {
+    "id": "w31",
+    "text": "bat.",
+    "start": 11.28,
+    "end": 11.92
+  },
+  {
+    "id": "w32",
+    "text": "Remember,",
+    "start": 11.92,
+    "end": 12.56
+  },
+  {
+    "id": "w33",
+    "text": "the",
+    "start": 12.56,
+    "end": 12.8
+  },
+  {
+    "id": "w34",
+    "text": "eyes",
+    "start": 12.8,
+    "end": 13.68
+  },
+  {
+    "id": "w35",
+    "text": "to",
+    "start": 13.92,
+    "end": 14.08
+  },
+  {
+    "id": "w36",
+    "text": "the",
+    "start": 14.08,
+    "end": 14.16
+  },
+  {
+    "id": "w37",
+    "text": "bounce,",
+    "start": 14.16,
+    "end": 14.8
+  },
+  {
+    "id": "w38",
+    "text": "so",
+    "start": 14.8,
+    "end": 15.12
+  },
+  {
+    "id": "w39",
+    "text": "line",
+    "start": 15.12,
+    "end": 15.44
+  },
+  {
+    "id": "w40",
+    "text": "and",
+    "start": 15.44,
+    "end": 15.6
+  },
+  {
+    "id": "w41",
+    "text": "length",
+    "start": 15.6,
+    "end": 16.08
+  },
+  {
+    "id": "w42",
+    "text": "have",
+    "start": 16.08,
+    "end": 16.24
+  },
+  {
+    "id": "w43",
+    "text": "to",
+    "start": 16.24,
+    "end": 16.4
+  },
+  {
+    "id": "w44",
+    "text": "be",
+    "start": 16.4,
+    "end": 16.56
+  },
+  {
+    "id": "w45",
+    "text": "read",
+    "start": 16.56,
+    "end": 16.88
+  },
+  {
+    "id": "w46",
+    "text": "early",
+    "start": 16.88,
+    "end": 17.2
+  },
+  {
+    "id": "w47",
+    "text": "in",
+    "start": 17.2,
+    "end": 17.36
+  },
+  {
+    "id": "w48",
+    "text": "the",
+    "start": 17.36,
+    "end": 17.52
+  },
+  {
+    "id": "w49",
+    "text": "flight.",
+    "start": 17.52,
+    "end": 18.32
+  },
+  {
+    "id": "w50",
+    "text": "Now",
+    "start": 18.32,
+    "end": 18.56
+  },
+  {
+    "id": "w51",
+    "text": "bowl",
+    "start": 18.64,
+    "end": 19.2
+  },
+  {
+    "id": "w52",
+    "text": "just",
+    "start": 19.2,
+    "end": 19.36
+  },
+  {
+    "id": "w53",
+    "text": "outside",
+    "start": 19.36,
+    "end": 19.76
+  },
+  {
+    "id": "w54",
+    "text": "off",
+    "start": 19.76,
+    "end": 19.92
+  },
+  {
+    "id": "w55",
+    "text": "stump.",
+    "start": 20.08,
+    "end": 20.8
+  },
+  {
+    "id": "w56",
+    "text": "Too",
+    "start": 20.8,
+    "end": 21.04
+  },
+  {
+    "id": "w57",
+    "text": "close",
+    "start": 21.04,
+    "end": 21.36
+  },
+  {
+    "id": "w58",
+    "text": "to",
+    "start": 21.36,
+    "end": 21.52
+  },
+  {
+    "id": "w59",
+    "text": "leave",
+    "start": 21.52,
+    "end": 21.84
+  },
+  {
+    "id": "w60",
+    "text": "safely,",
+    "start": 21.84,
+    "end": 22.56
+  },
+  {
+    "id": "w61",
+    "text": "too",
+    "start": 22.56,
+    "end": 22.88
+  },
+  {
+    "id": "w62",
+    "text": "wide",
+    "start": 22.88,
+    "end": 23.28
+  },
+  {
+    "id": "w63",
+    "text": "to",
+    "start": 23.28,
+    "end": 23.52
+  },
+  {
+    "id": "w64",
+    "text": "hit",
+    "start": 23.52,
+    "end": 23.84
+  },
+  {
+    "id": "w65",
+    "text": "safely.",
+    "start": 23.84,
+    "end": 24.72
+  },
+  {
+    "id": "w66",
+    "text": "Leave",
+    "start": 24.72,
+    "end": 25.04
+  },
+  {
+    "id": "w67",
+    "text": "it,",
+    "start": 25.04,
+    "end": 25.36
+  },
+  {
+    "id": "w68",
+    "text": "and",
+    "start": 25.36,
+    "end": 25.52
+  },
+  {
+    "id": "w69",
+    "text": "you",
+    "start": 25.52,
+    "end": 25.68
+  },
+  {
+    "id": "w70",
+    "text": "might",
+    "start": 25.68,
+    "end": 25.92
+  },
+  {
+    "id": "w71",
+    "text": "be",
+    "start": 25.92,
+    "end": 26.08
+  },
+  {
+    "id": "w72",
+    "text": "bold.",
+    "start": 26.08,
+    "end": 26.8
+  },
+  {
+    "id": "w73",
+    "text": "Play",
+    "start": 26.8,
+    "end": 27.2
+  },
+  {
+    "id": "w74",
+    "text": "it,",
+    "start": 27.2,
+    "end": 27.52
+  },
+  {
+    "id": "w75",
+    "text": "and",
+    "start": 27.52,
+    "end": 27.76
+  },
+  {
+    "id": "w76",
+    "text": "you",
+    "start": 27.76,
+    "end": 27.92
+  },
+  {
+    "id": "w77",
+    "text": "might",
+    "start": 27.92,
+    "end": 28.16
+  },
+  {
+    "id": "w78",
+    "text": "nick",
+    "start": 28.16,
+    "end": 28.64
+  },
+  {
+    "id": "w79",
+    "text": "it.",
+    "start": 28.64,
+    "end": 29.04
+  },
+  {
+    "id": "w80",
+    "text": "That's",
+    "start": 29.04,
+    "end": 29.44
+  },
+  {
+    "id": "w81",
+    "text": "the",
+    "start": 29.44,
+    "end": 29.6
+  },
+  {
+    "id": "w82",
+    "text": "corridor",
+    "start": 29.6,
+    "end": 30.16
+  },
+  {
+    "id": "w83",
+    "text": "of",
+    "start": 30.16,
+    "end": 30.4
+  },
+  {
+    "id": "w84",
+    "text": "uncertainty.",
+    "start": 30.4,
+    "end": 31.36
+  },
+  {
+    "id": "w85",
+    "text": "It",
+    "start": 31.36,
+    "end": 31.52
+  },
+  {
+    "id": "w86",
+    "text": "isn't",
+    "start": 31.52,
+    "end": 31.84
+  },
+  {
+    "id": "w87",
+    "text": "a",
+    "start": 31.84,
+    "end": 31.92
+  },
+  {
+    "id": "w88",
+    "text": "strip",
+    "start": 31.92,
+    "end": 32.32
+  },
+  {
+    "id": "w89",
+    "text": "of",
+    "start": 32.32,
+    "end": 32.48
+  },
+  {
+    "id": "w90",
+    "text": "the",
+    "start": 32.48,
+    "end": 32.64
+  },
+  {
+    "id": "w91",
+    "text": "pitch,",
+    "start": 32.64,
+    "end": 33.2
+  },
+  {
+    "id": "w92",
+    "text": "it's",
+    "start": 33.2,
+    "end": 33.44
+  },
+  {
+    "id": "w93",
+    "text": "a",
+    "start": 33.44,
+    "end": 33.6
+  },
+  {
+    "id": "w94",
+    "text": "gap",
+    "start": 33.6,
+    "end": 33.92
+  },
+  {
+    "id": "w95",
+    "text": "in",
+    "start": 33.92,
+    "end": 34.16
+  },
+  {
+    "id": "w96",
+    "text": "decision",
+    "start": 34.16,
+    "end": 34.64
+  },
+  {
+    "id": "w97",
+    "text": "time.",
+    "start": 34.64,
+    "end": 35.2
+  },
+  {
+    "id": "w98",
+    "text": "Good",
+    "start": 35.2,
+    "end": 35.52
+  },
+  {
+    "id": "w99",
+    "text": "bowling",
+    "start": 35.52,
+    "end": 36
+  },
+  {
+    "id": "w100",
+    "text": "isn't",
+    "start": 36.08,
+    "end": 36.4
+  },
+  {
+    "id": "w101",
+    "text": "hitting",
+    "start": 36.4,
+    "end": 36.72
+  },
+  {
+    "id": "w102",
+    "text": "the",
+    "start": 36.72,
+    "end": 36.88
+  },
+  {
+    "id": "w103",
+    "text": "stumps,",
+    "start": 36.88,
+    "end": 37.6
+  },
+  {
+    "id": "w104",
+    "text": "it's",
+    "start": 37.6,
+    "end": 37.92
+  },
+  {
+    "id": "w105",
+    "text": "making",
+    "start": 37.92,
+    "end": 38.24
+  },
+  {
+    "id": "w106",
+    "text": "the",
+    "start": 38.24,
+    "end": 38.4
+  },
+  {
+    "id": "w107",
+    "text": "batter",
+    "start": 38.4,
+    "end": 38.88
+  },
+  {
+    "id": "w108",
+    "text": "guess.",
+    "start": 38.88,
+    "end": 39.6
+  },
+  {
+    "id": "w109",
+    "text": "Save",
+    "start": 39.6,
+    "end": 40
+  },
+  {
+    "id": "w110",
+    "text": "this",
+    "start": 40,
+    "end": 40.16
+  },
+  {
+    "id": "w111",
+    "text": "one",
+    "start": 40.16,
+    "end": 40.32
+  },
+  {
+    "id": "w112",
+    "text": "for",
+    "start": 40.32,
+    "end": 40.48
+  },
+  {
+    "id": "w113",
+    "text": "your",
+    "start": 40.48,
+    "end": 40.64
+  },
+  {
+    "id": "w114",
+    "text": "next",
+    "start": 40.64,
+    "end": 40.88
+  },
+  {
+    "id": "w115",
+    "text": "net",
+    "start": 40.88,
+    "end": 41.12
+  },
+  {
+    "id": "w116",
+    "text": "session.",
+    "start": 41.28,
+    "end": 41.68
+  }
+]

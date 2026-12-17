@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #F4C9A0; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; background: #F4C9A0; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(6px 8px 0 rgba(60, 30, 15, 0.26)); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 12; }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1262px; height: 220px; z-index: 10; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #F7EEDC; color: #2B1E16;
+        font-size: 84px; line-height: 1.06; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(7px 9px 0 rgba(60, 30, 15, 0.32)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -20px; width: 120px; height: 36px; margin-left: -60px; background: #E1A140;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #C8553D; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="62.28" data-width="1080" data-height="1920">
+      <div id="s1" class="clip scene" data-start="0" data-duration="4.15" data-track-index="0"><div class="cam"></div></div>
+      <div id="s2" class="clip scene" data-start="4.15" data-duration="2.8" data-track-index="0"><div class="cam"></div></div>
+      <div id="s3" class="clip scene" data-start="6.95" data-duration="1.27" data-track-index="0"><div class="cam"></div></div>
+      <div id="s4" class="clip scene" data-start="8.22" data-duration="2.23" data-track-index="0"><div class="cam"></div></div>
+      <div id="s5" class="clip scene" data-start="10.45" data-duration="2.27" data-track-index="0"><div class="cam"></div></div>
+      <div id="s6" class="clip scene" data-start="12.72" data-duration="2.88" data-track-index="0"><div class="cam"></div></div>
+      <div id="s7" class="clip scene" data-start="15.6" data-duration="2.15" data-track-index="0"><div class="cam"></div></div>
+      <div id="s8" class="clip scene" data-start="17.75" data-duration="3.67" data-track-index="0"><div class="cam"></div></div>
+      <div id="s9" class="clip scene" data-start="21.42" data-duration="1.78" data-track-index="0"><div class="cam"></div></div>
+      <div id="s10" class="clip scene" data-start="23.2" data-duration="3.02" data-track-index="0"><div class="cam"></div></div>
+      <div id="s11" class="clip scene" data-start="26.22" data-duration="2.53" data-track-index="0"><div class="cam"></div></div>
+      <div id="s12" class="clip scene" data-start="28.75" data-duration="1.8" data-track-index="0"><div class="cam"></div></div>
+      <div id="s13" class="clip scene" data-start="30.55" data-duration="3.67" data-track-index="0"><div class="cam"></div></div>
+      <div id="s14" class="clip scene" data-start="34.22" data-duration="3.43" data-track-index="0"><div class="cam"></div></div>
+      <div id="s15" class="clip scene" data-start="37.65" data-duration="3.3" data-track-index="0"><div class="cam"></div></div>
+      <div id="s16" class="clip scene" data-start="40.95" data-duration="2.47" data-track-index="0"><div class="cam"></div></div>
+      <div id="s17" class="clip scene" data-start="43.42" data-duration="2.8" data-track-index="0"><div class="cam"></div></div>
+      <div id="s18" class="clip scene" data-start="46.22" data-duration="3.6" data-track-index="0"><div class="cam"></div></div>
+      <div id="s19" class="clip scene" data-start="49.82" data-duration="2.73" data-track-index="0"><div class="cam"></div></div>
+      <div id="s20" class="clip scene" data-start="52.55" data-duration="4.4" data-track-index="0"><div class="cam"></div></div>
+      <div id="s21" class="clip scene" data-start="56.95" data-duration="3.02" data-track-index="0"><div class="cam"></div></div>
+      <div id="s22" class="clip scene" data-start="59.97" data-duration="2.31" data-track-index="0"><div class="cam"></div></div>
+
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="62.28" data-volume="1" data-track-index="3"></audio>
+
+      <div id="wipe"><svg width="1500" height="2300" viewBox="0 0 1500 2300"><rect width="1500" height="2300" fill="#D9B77E"/><polygon points="0,0 40,0 30,300 46,700 26,1200 44,1700 30,2300 0,2300" fill="#B8955C"/><polygon points="1500,0 1460,0 1470,400 1452,900 1472,1500 1456,2300 1500,2300" fill="#B8955C"/><rect x="700" y="1000" width="120" height="40" fill="#E1A140" transform="rotate(-4 760 1020)"/></svg></div>
+
+      <div id="c1" class="clip cap" data-start="0.05" data-duration="2.7" data-track-index="1"><span>THE BEST BOWLER <b>KP</b> EVER FACED</span></div>
+      <div id="c2" class="clip cap" data-start="2.8" data-duration="1.3" data-track-index="1"><span>WASN&rsquo;T EVEN <b>FAST</b></span></div>
+      <div id="c3" class="clip cap" data-start="4.15" data-duration="2.75" data-track-index="1"><span><b>MOHAMMAD ASIF</b></span></div>
+      <div id="c4" class="clip cap" data-start="6.95" data-duration="1.25" data-track-index="1"><span><b>SKINNY.</b></span></div>
+      <div id="c5" class="clip cap" data-start="8.22" data-duration="2.18" data-track-index="1"><span>NEVER <b>EXPRESS</b> PACE</span></div>
+      <div id="c6" class="clip cap" data-start="10.45" data-duration="2.25" data-track-index="1"><span>WHAT HE HAD: <b>THE SEAM</b></span></div>
+      <div id="c7" class="clip cap" data-start="12.72" data-duration="2.83" data-track-index="1"><span>BOLT <b>UPRIGHT.</b> EVERY BALL</span></div>
+      <div id="c8" class="clip cap" data-start="15.6" data-duration="2.1" data-track-index="1"><span>RIGHT ON THE <b>STITCHES</b></span></div>
+      <div id="c9" class="clip cap" data-start="17.75" data-duration="2.35" data-track-index="1"><span>COULD GO <b>EITHER WAY</b></span></div>
+      <div id="c10" class="clip cap" data-start="20.12" data-duration="1.28" data-track-index="1"><span>IN. OR <b>AWAY.</b></span></div>
+      <div id="c11" class="clip cap" data-start="21.42" data-duration="1.73" data-track-index="1"><span>SAME WRIST. <b>SAME ACTION.</b></span></div>
+      <div id="c12" class="clip cap" data-start="23.2" data-duration="3.0" data-track-index="1"><span>THE BATTER? <b>NO CLUE</b></span></div>
+      <div id="c13" class="clip cap" data-start="26.22" data-duration="2.48" data-track-index="1"><span><b>106</b> WICKETS</span></div>
+      <div id="c14" class="clip cap" data-start="28.75" data-duration="1.75" data-track-index="1"><span>IN JUST <b>23</b> TESTS</span></div>
+      <div id="c15" class="clip cap" data-start="30.55" data-duration="3.65" data-track-index="1"><span>ONLY <b>STEYN</b> RANKED ABOVE HIM</span></div>
+      <div id="c16" class="clip cap" data-start="34.22" data-duration="3.38" data-track-index="1"><span>AB: <b>&ldquo;UNPLAYABLE&rdquo;</b></span></div>
+      <div id="c17" class="clip cap" data-start="37.65" data-duration="3.25" data-track-index="1"><span>AMLA: <b>&ldquo;THE BEST I FACED&rdquo;</b></span></div>
+      <div id="c18" class="clip cap" data-start="40.95" data-duration="2.45" data-track-index="1"><span>EVEN <b>ANDERSON</b> LEARNED</span></div>
+      <div id="c19" class="clip cap" data-start="43.42" data-duration="2.78" data-track-index="1"><span>THEN&hellip; <b>LORD&rsquo;S, 2010</b></span></div>
+      <div id="c20" class="clip cap" data-start="46.22" data-duration="2.63" data-track-index="1"><span>A NO-BALL <b>ON PURPOSE</b></span></div>
+      <div id="c21" class="clip cap" data-start="48.87" data-duration="0.93" data-track-index="1"><span>FOR <b>MONEY</b></span></div>
+      <div id="c22" class="clip cap" data-start="49.82" data-duration="1.18" data-track-index="1"><span><b>JAIL.</b></span></div>
+      <div id="c23" class="clip cap" data-start="51.02" data-duration="1.48" data-track-index="1"><span>A <b>7-YEAR</b> BAN</span></div>
+      <div id="c24" class="clip cap" data-start="52.55" data-duration="3.15" data-track-index="1"><span>NEVER PLAYED <b>ANOTHER TEST</b></span></div>
+      <div id="c25" class="clip cap" data-start="55.72" data-duration="1.18" data-track-index="1"><span>HE WAS <b>27</b></span></div>
+      <div id="c26" class="clip cap" data-start="56.95" data-duration="1.75" data-track-index="1"><span>SOUNDS LIKE A <b>MYTH</b></span></div>
+      <div id="c27" class="clip cap" data-start="58.72" data-duration="1.23" data-track-index="1"><span><b>IT HAPPENED</b></span></div>
+      <div id="c28" class="clip cap" data-start="59.97" data-duration="2.28" data-track-index="1"><span>WHO HELD A SEAM <b>BETTER?</b></span></div>
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/puppets.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

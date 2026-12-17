@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #143d30; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .gag { z-index: 20; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(6px 6px 0 rgba(0, 0, 0, 0.25)); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 12; }
+      .cap { position: absolute; left: 60px; width: 900px; bottom: 500px; z-index: 10; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 900px; padding: 12px 30px 16px; background: #f6f1e4; color: #1b1b1b;
+        font-size: 82px; line-height: 1.05; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(6px 6px 0 rgba(0, 0, 0, 0.25)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -18px; width: 120px; height: 34px; margin-left: -60px; background: #e3b23c;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #c1121f; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="38.9" data-width="1080" data-height="1920">
+      <div id="sA" class="clip scene" data-start="0" data-duration="5.92" data-track-index="0"><div class="cam"></div></div>
+      <div id="sB" class="clip scene" data-start="5.92" data-duration="8.48" data-track-index="0"><div class="cam"></div></div>
+      <div id="sC" class="clip scene" data-start="14.4" data-duration="2.3" data-track-index="0"><div class="cam"></div></div>
+      <div id="sD" class="clip scene" data-start="16.7" data-duration="8.8" data-track-index="0"><div class="cam"></div></div>
+      <div id="sE" class="clip scene" data-start="25.5" data-duration="6.8" data-track-index="0"><div class="cam"></div></div>
+      <div id="sF" class="clip scene" data-start="32.3" data-duration="3.8" data-track-index="0"><div class="cam"></div></div>
+      <div id="sQ" class="clip scene" data-start="36.1" data-duration="2.5" data-track-index="0"><div class="cam"></div></div>
+      <div id="sX" class="clip scene" data-start="38.6" data-duration="0.3" data-track-index="0"><div class="cam"></div></div>
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="38.43" data-volume="1" data-track-index="3"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="38.9" data-volume="0.5" data-track-index="2"></audio>
+      <div id="wipe"><svg width="1500" height="2300" viewBox="0 0 1500 2300"><rect width="1500" height="2300" fill="#C9A25E"/><rect width="44" height="2300" fill="#A67C44"/><rect x="1456" width="44" height="2300" fill="#A67C44"/><rect x="60" y="0" width="14" height="2300" fill="#B98E52"/><rect x="1426" y="0" width="14" height="2300" fill="#B98E52"/></svg></div>
+      <div id="c0" class="clip cap" data-start="0.0" data-duration="1.62" data-track-index="1"><span>RANK <b>KOHLI</b>, SMITH,</span></div>
+      <div id="c1" class="clip cap" data-start="1.62" data-duration="1.16" data-track-index="1"><span>ROOT, <b>WILLIAMSON</b></span></div>
+      <div id="c2" class="clip cap" data-start="2.78" data-duration="1.42" data-track-index="1"><span>BY <b>AWAY</b> TESTS ONLY</span></div>
+      <div id="c3" class="clip cap" data-start="4.2" data-duration="1.72" data-track-index="1"><span>THE <b>ORDER CHANGES</b></span></div>
+      <div id="c4" class="clip cap" data-start="5.92" data-duration="1.68" data-track-index="1"><span><b>CAREER</b> AVERAGES FIRST</span></div>
+      <div id="c5" class="clip cap" data-start="7.6" data-duration="1.68" data-track-index="1"><span>SMITH <b>55</b></span></div>
+      <div id="c6" class="clip cap" data-start="9.28" data-duration="1.76" data-track-index="1"><span>WILLIAMSON <b>54</b></span></div>
+      <div id="c7" class="clip cap" data-start="11.04" data-duration="1.36" data-track-index="1"><span>ROOT <b>50</b></span></div>
+      <div id="c8" class="clip cap" data-start="12.4" data-duration="2.0" data-track-index="1"><span>KOHLI <b>47</b></span></div>
+      <div id="c9" class="clip cap" data-start="14.4" data-duration="2.3" data-track-index="1"><span>NOW REMOVE EVERY <b>HOME</b> TEST</span></div>
+      <div id="c10" class="clip cap" data-start="16.7" data-duration="2.8" data-track-index="1"><span>SMITH BARELY MOVES: <b>53</b></span></div>
+      <div id="c11" class="clip cap" data-start="19.5" data-duration="2.4" data-track-index="1"><span>ROOT HOLDS: <b>46.5</b></span></div>
+      <div id="c12" class="clip cap" data-start="21.9" data-duration="1.4" data-track-index="1"><span>AND CLIMBS TO <b>SECOND</b></span></div>
+      <div id="c13" class="clip cap" data-start="23.3" data-duration="2.2" data-track-index="1"><span>KOHLI <b>41.5</b></span></div>
+      <div id="c14" class="clip cap" data-start="25.5" data-duration="1.2" data-track-index="1"><span>AND <b>WILLIAMSON</b>?</span></div>
+      <div id="c15" class="clip cap" data-start="26.7" data-duration="1.6" data-track-index="1"><span><b>66</b> AT HOME</span></div>
+      <div id="c16" class="clip cap" data-start="28.3" data-duration="1.65" data-track-index="1"><span><b>41</b> AWAY</span></div>
+      <div id="c17" class="clip cap" data-start="29.95" data-duration="1.3" data-track-index="1"><span>FROM <b>SECOND</b></span></div>
+      <div id="c18" class="clip cap" data-start="31.25" data-duration="1.05" data-track-index="1"><span>TO <b>LAST</b></span></div>
+      <div id="c19" class="clip cap" data-start="32.3" data-duration="1.5" data-track-index="1"><span><b>HOME</b> RUNS COUNT</span></div>
+      <div id="c20" class="clip cap" data-start="33.8" data-duration="2.3" data-track-index="1"><span>BUT THE <b>HARDEST</b> RUNS ARE MADE <b>AWAY</b></span></div>
+      <div id="c21" class="clip cap" data-start="36.1" data-duration="2.5" data-track-index="1"><span>WHO'S THE BEST <b>TRAVELLER</b> OF THE FOUR?</span></div>
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/kit.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

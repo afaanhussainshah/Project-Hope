@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #143d30; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .gag { z-index: 20; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.3)); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 12; }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1280px; height: 230px; z-index: 10; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #f6f1e4; color: #1b1b1b;
+        font-size: 88px; line-height: 1.06; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.35)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -20px; width: 120px; height: 36px; margin-left: -60px; background: #e3b23c;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #c1121f; }
+      .cap i { font-style: normal; background: #e3b23c; padding: 0 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="40.44" data-width="1080" data-height="1920">
+      <div id="sA" class="clip scene" data-start="0" data-duration="3.20" data-track-index="0"><div class="cam"></div></div>
+      <div id="sB" class="clip scene" data-start="3.2" data-duration="2.60" data-track-index="0"><div class="cam"></div></div>
+      <div id="sC" class="clip scene" data-start="5.8" data-duration="1.60" data-track-index="0"><div class="cam"></div></div>
+      <div id="sD" class="clip scene" data-start="7.4" data-duration="2.90" data-track-index="0"><div class="cam"></div></div>
+      <div id="sE" class="clip scene" data-start="10.3" data-duration="2.90" data-track-index="0"><div class="cam"></div></div>
+      <div id="sF" class="clip scene" data-start="13.2" data-duration="3.50" data-track-index="0"><div class="cam"></div></div>
+      <div id="sG" class="clip scene" data-start="16.7" data-duration="2.30" data-track-index="0"><div class="cam"></div></div>
+      <div id="sH" class="clip scene" data-start="19.0" data-duration="1.90" data-track-index="0"><div class="cam"></div></div>
+      <div id="sI" class="clip scene" data-start="20.9" data-duration="2.90" data-track-index="0"><div class="cam"></div></div>
+      <div id="sJ" class="clip scene" data-start="23.8" data-duration="2.70" data-track-index="0"><div class="cam"></div></div>
+      <div id="sK" class="clip scene" data-start="26.5" data-duration="1.80" data-track-index="0"><div class="cam"></div></div>
+      <div id="sL" class="clip scene" data-start="28.3" data-duration="4.70" data-track-index="0"><div class="cam"></div></div>
+      <div id="sM" class="clip scene" data-start="33.0" data-duration="3.50" data-track-index="0"><div class="cam"></div></div>
+      <div id="sN" class="clip scene" data-start="36.5" data-duration="3.94" data-track-index="0"><div class="cam"></div></div>
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="40.44" data-volume="1" data-track-index="3"></audio>
+      <div id="wipe"><svg width="1500" height="2300" viewBox="0 0 1500 2300"><rect width="1500" height="2300" fill="#C9A25E"/><rect width="44" height="2300" fill="#A67C44"/><rect x="1456" width="44" height="2300" fill="#A67C44"/><rect x="60" y="0" width="14" height="2300" fill="#B98E52"/><rect x="1426" y="0" width="14" height="2300" fill="#B98E52"/></svg></div>
+
+      <div class="clip cap" data-start="0.05" data-duration="1.45" data-track-index="1"><span>DAY-NIGHT <b>TEST</b></span></div>
+      <div class="clip cap" data-start="1.5" data-duration="1.65" data-track-index="1"><span>SCARIEST TIME TO <b>BAT</b></span></div>
+      <div class="clip cap" data-start="3.25" data-duration="0.9" data-track-index="1"><span>NOT <b>NIGHT</b></span></div>
+      <div class="clip cap" data-start="4.2" data-duration="1.55" data-track-index="1"><span>IT'S <b>SUNSET</b></span></div>
+      <div class="clip cap" data-start="5.85" data-duration="1.45" data-track-index="1"><span>WHY <b>PINK</b>?</span></div>
+      <div class="clip cap" data-start="7.45" data-duration="1.7" data-track-index="1"><span>RED: HARD TO SEE</span></div>
+      <div class="clip cap" data-start="9.2" data-duration="1.1" data-track-index="1"><span>UNDER <b>LIGHTS</b></span></div>
+      <div class="clip cap" data-start="10.4" data-duration="1.7" data-track-index="1"><span>WHITE <b>DISAPPEARS</b></span></div>
+      <div class="clip cap" data-start="12.15" data-duration="1.05" data-track-index="1"><span>ON WHITE <b>KIT</b></span></div>
+      <div class="clip cap" data-start="13.3" data-duration="1.4" data-track-index="1"><span>PINK BALL GETS</span></div>
+      <div class="clip cap" data-start="14.75" data-duration="1.95" data-track-index="1"><span><b>EXTRA</b> LACQUER</span></div>
+      <div class="clip cap" data-start="16.8" data-duration="0.75" data-track-index="1"><span><b>PLAYERS</b> SAY</span></div>
+      <div class="clip cap" data-start="17.6" data-duration="1.35" data-track-index="1"><span>SWINGS <b>LONGER</b></span></div>
+      <div class="clip cap" data-start="19.05" data-duration="1.8" data-track-index="1"><span>THEN: <b>TWILIGHT</b></span></div>
+      <div class="clip cap" data-start="20.95" data-duration="1.2" data-track-index="1"><span>SKY <b>FADES</b></span></div>
+      <div class="clip cap" data-start="22.2" data-duration="1.55" data-track-index="1"><span>LIGHTS NOT <b>ON YET</b></span></div>
+      <div class="clip cap" data-start="23.85" data-duration="0.85" data-track-index="1"><span>BATTERS SAY</span></div>
+      <div class="clip cap" data-start="24.75" data-duration="1.7" data-track-index="1"><span>HARD TO <b>PICK UP</b></span></div>
+      <div class="clip cap" data-start="26.6" data-duration="1.6" data-track-index="1"><span>SEAMERS <b>LOVE</b> IT</span></div>
+      <div class="clip cap" data-start="28.35" data-duration="1.8" data-track-index="1"><span>CAPTAINS TIME <b>DECLARATIONS</b></span></div>
+      <div class="clip cap" data-start="30.25" data-duration="2.65" data-track-index="1"><span>TO BOWL AT <b>THAT HOUR</b></span></div>
+      <div class="clip cap" data-start="33.05" data-duration="1.1" data-track-index="1"><span><b>FIVE</b> DAYS</span></div>
+      <div class="clip cap" data-start="34.2" data-duration="2.2" data-track-index="1"><span>ONE HOUR <b>MATTERS</b> MOST</span></div>
+      <div class="clip cap" data-start="36.55" data-duration="2.4" data-track-index="1"><span>SUNSET, PINK-BALL TEST</span></div>
+      <div class="clip cap" data-start="39.0" data-duration="1.4" data-track-index="1"><span><b>BAT</b> OR BOWL?</span></div>
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

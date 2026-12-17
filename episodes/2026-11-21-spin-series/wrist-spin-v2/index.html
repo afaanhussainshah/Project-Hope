@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Anton"; src: url("assets/fonts/Anton-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      @font-face { font-family: "Special Elite"; src: url("assets/fonts/SpecialElite-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #143d30; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Anton", sans-serif; }
+      .scene { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; z-index: 1; }
+      .gag { z-index: 20; }
+      .cam, .cam svg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+      .cut { filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.3)); }
+      #wipe { position: absolute; left: 0; top: -190px; width: 1500px; height: 2300px; z-index: 12; }
+      .cap { position: absolute; left: 50px; width: 980px; top: 1420px; height: 230px; z-index: 10; text-align: center; }
+      .cap span { position: relative; display: inline-block; max-width: 960px; padding: 14px 34px 20px; background: #f6f1e4; color: #1b1b1b;
+        font-size: 88px; line-height: 1.06; letter-spacing: 1px; text-transform: uppercase; filter: drop-shadow(9px 11px 0 rgba(0, 0, 0, 0.35)); }
+      .cap span::before { content: ""; position: absolute; left: 50%; top: -20px; width: 120px; height: 36px; margin-left: -60px; background: #e3b23c;
+        transform: rotate(-3deg); clip-path: polygon(0 0, 100% 8%, 97% 100%, 3% 90%); }
+      .cap b { font-weight: 400; color: #c1121f; }
+      .cap i { font-style: normal; background: #e3b23c; padding: 0 12px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="45.5" data-width="1080" data-height="1920">
+      <div id="sI" class="clip scene" data-start="0" data-duration="6.05" data-track-index="0"><div class="cam"></div></div>
+      <div id="sS" class="clip scene" data-start="6.0" data-duration="39.5" data-track-index="0"><div class="cam"></div></div>
+      <div id="kA" class="clip scene" data-start="12.8" data-duration="3.38" data-track-index="4"><div class="cam"></div></div>
+      <div id="kB" class="clip scene" data-start="16.0" data-duration="3.45" data-track-index="4"><div class="cam"></div></div>
+      <div id="kE" class="clip scene" data-start="21.0" data-duration="3.45" data-track-index="4"><div class="cam"></div></div>
+      <div id="kC" class="clip scene" data-start="29.8" data-duration="2.65" data-track-index="4"><div class="cam"></div></div>
+      <audio id="vo" src="assets/voiceover.mp3" data-start="0" data-duration="45.32" data-volume="1" data-track-index="3"></audio>
+      <audio id="sfx" src="assets/sfx.wav" data-start="0" data-duration="45.5" data-volume="0.8" data-track-index="2"></audio>
+      <div id="wipe"><svg width="1500" height="2300" viewBox="0 0 1500 2300"><rect width="1500" height="2300" fill="#C9A25E"/><rect width="44" height="2300" fill="#A67C44"/><rect x="1456" width="44" height="2300" fill="#A67C44"/><rect x="60" y="0" width="14" height="2300" fill="#B98E52"/><rect x="1426" y="0" width="14" height="2300" fill="#B98E52"/></svg></div>
+      <div class="clip cap" data-start="0.0" data-duration="1.44" data-track-index="1"><span>EVERYONE SAYS <b>WRIST</b> SPIN</span></div>
+      <div class="clip cap" data-start="1.44" data-duration="1.44" data-track-index="1"><span>IS JUST <b>LEG SPIN</b></span></div>
+      <div class="clip cap" data-start="2.88" data-duration="0.72" data-track-index="1"><span><b>WRONG.</b></span></div>
+      <div class="clip cap" data-start="3.6" data-duration="0.96" data-track-index="1"><span>ONE <b>WRIST</b>.</span></div>
+      <div class="clip cap" data-start="4.56" data-duration="1.52" data-track-index="1"><span><b>FIVE</b> DIFFERENT BALLS</span></div>
+      <div class="clip cap" data-start="6.08" data-duration="1.6" data-track-index="1"><span>1. <b>LEG BREAK</b></span></div>
+      <div class="clip cap" data-start="7.68" data-duration="1.12" data-track-index="1"><span><b>SPUN</b> BY THE WRIST</span></div>
+      <div class="clip cap" data-start="8.8" data-duration="0.8" data-track-index="1"><span>TURNS <b>AWAY</b></span></div>
+      <div class="clip cap" data-start="9.6" data-duration="1.52" data-track-index="1"><span>RIGHT-HAND <b>BATTER</b></span></div>
+      <div class="clip cap" data-start="11.12" data-duration="1.76" data-track-index="1"><span>2. THE <b>GOOGLY</b></span></div>
+      <div class="clip cap" data-start="12.88" data-duration="0.64" data-track-index="1"><span>SAME <b>LOOK</b></span></div>
+      <div class="clip cap" data-start="13.52" data-duration="1.52" data-track-index="1"><span>TURNS THE <b>OTHER WAY</b></span></div>
+      <div class="clip cap" data-start="15.12" data-duration="0.96" data-track-index="1"><span>INTO THE <b>BATTER</b></span></div>
+      <div class="clip cap" data-start="16.08" data-duration="2.24" data-track-index="1"><span><b>BOSANQUET</b> FIRST BOWLED IT</span></div>
+      <div class="clip cap" data-start="18.32" data-duration="1.04" data-track-index="1"><span>IN <b>1900</b></span></div>
+      <div class="clip cap" data-start="19.36" data-duration="1.68" data-track-index="1"><span>3. THE <b>TOP-SPINNER</b></span></div>
+      <div class="clip cap" data-start="21.04" data-duration="1.04" data-track-index="1"><span><b>NO TURN</b> AT ALL</span></div>
+      <div class="clip cap" data-start="22.08" data-duration="0.72" data-track-index="1"><span>IT <b>DIPS</b></span></div>
+      <div class="clip cap" data-start="22.8" data-duration="1.36" data-track-index="1"><span>THEN BOUNCES <b>HIGHER</b></span></div>
+      <div class="clip cap" data-start="24.16" data-duration="1.52" data-track-index="1"><span>4. THE <b>FLIPPER</b></span></div>
+      <div class="clip cap" data-start="25.68" data-duration="1.92" data-track-index="1"><span>SQUEEZED OUT <b>BENEATH</b></span></div>
+      <div class="clip cap" data-start="27.6" data-duration="2.24" data-track-index="1"><span>SKIDS <b>LOW</b> AND STRAIGHT</span></div>
+      <div class="clip cap" data-start="29.84" data-duration="1.6" data-track-index="1"><span><b>REPUTEDLY</b> INVENTED BY</span></div>
+      <div class="clip cap" data-start="31.44" data-duration="0.88" data-track-index="1"><span>CLARRIE <b>GRIMMETT</b></span></div>
+      <div class="clip cap" data-start="32.32" data-duration="2.08" data-track-index="1"><span>5. <b>LEFT-ARM</b> WRIST SPIN</span></div>
+      <div class="clip cap" data-start="34.4" data-duration="1.44" data-track-index="1"><span>ONCE CALLED <b>CHINAMAN</b></span></div>
+      <div class="clip cap" data-start="35.84" data-duration="1.68" data-track-index="1"><span>STOCK BALL <b>TURNS IN</b></span></div>
+      <div class="clip cap" data-start="37.52" data-duration="1.76" data-track-index="1"><span>RIGHT-HAND <b>BATTER</b></span></div>
+      <div class="clip cap" data-start="39.28" data-duration="1.04" data-track-index="1"><span>SAME <b>WRIST</b></span></div>
+      <div class="clip cap" data-start="40.32" data-duration="2.24" data-track-index="1"><span><b>FIVE</b> WAYS TO LOSE STUMPS</span></div>
+      <div class="clip cap" data-start="42.56" data-duration="1.6" data-track-index="1"><span>WHICH ONE <b>SCARES</b> YOU MOST?</span></div>
+      <div class="clip cap" data-start="44.16" data-duration="1.32" data-track-index="1"><span><b>1 TO 5</b></span></div>
+    </div>
+    <script src="js/lib.js"></script>
+    <script src="js/props.js"></script>
+    <script src="js/scenes.js"></script>
+    <script src="js/timeline.js"></script>
+  </body>
+</html>

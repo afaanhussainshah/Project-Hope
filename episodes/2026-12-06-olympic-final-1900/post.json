@@ -1,0 +1,20 @@
+{
+  "video": "renders/olympic-final-1900-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "Cricket has had exactly ONE Olympic final. Paris 1900. Two teams, both basically British. Send this to the friend counting down to LA28. 🥇 #cricket #olympics #LA28 #cricketfacts"
+  },
+  "youtube": {
+    "title": "Cricket's Only Olympic Final (Paris 1900)",
+    "description": "Cricket's only Olympic final: Paris 1900, Devon and Somerset Wanderers vs a mostly British-expat 'French' side at the Vincennes velodrome. Wanderers won by 158 runs. Cricket returns at LA 2028.",
+    "tags": [
+      "cricket",
+      "olympics",
+      "LA28",
+      "cricket history",
+      "paris 1900"
+    ]
+  },
+  "pinned_comment": "Who takes gold in LA? 1 India · 2 Australia · 3 England 👇\nSources: Olympedia / ESPNcricinfo on the 1900 Paris Olympic cricket match; IOC on LA28 cricket.",
+  "publish_at": null
+}

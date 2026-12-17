@@ -1,0 +1,20 @@
+{
+  "video": "renders/clouds-dont-swing-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "Cloudy day? Bowl first, it'll swing. Scientists tested that in 2012 and the humidity did nothing to the ball. The seam does the work. Still bowling first under clouds? 1 or 2 👇\n\n#cricket #swingbowling #cricketscience #mythcheck #cricketfacts"
+  },
+  "youtube": {
+    "title": "Clouds Don't Make the Ball Swing (Science Says)",
+    "description": "2012 lab test: humidity didn't change the ball's shape and cut swing by about 5 mm. Seam angle and speed do the work. Sources in script.md.",
+    "tags": [
+      "cricket",
+      "swingbowling",
+      "cricketscience",
+      "mythcheck",
+      "cricketfacts"
+    ]
+  },
+  "pinned_comment": "Has a cloudy day ever won you a match?",
+  "publish_at": null
+}

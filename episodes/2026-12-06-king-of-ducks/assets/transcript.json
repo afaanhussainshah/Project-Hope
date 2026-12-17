@@ -1,0 +1,476 @@
+[
+  {
+    "id": "w0",
+    "text": "One",
+    "start": 0.16,
+    "end": 0.4
+  },
+  {
+    "id": "w1",
+    "text": "of",
+    "start": 0.4,
+    "end": 0.56
+  },
+  {
+    "id": "w2",
+    "text": "the",
+    "start": 0.56,
+    "end": 0.72
+  },
+  {
+    "id": "w3",
+    "text": "greatest",
+    "start": 0.72,
+    "end": 1.28
+  },
+  {
+    "id": "w4",
+    "text": "fast",
+    "start": 1.28,
+    "end": 1.52
+  },
+  {
+    "id": "w5",
+    "text": "bowlers",
+    "start": 1.68,
+    "end": 2.32
+  },
+  {
+    "id": "w6",
+    "text": "ever",
+    "start": 2.32,
+    "end": 2.48
+  },
+  {
+    "id": "w7",
+    "text": "is",
+    "start": 2.72,
+    "end": 2.96
+  },
+  {
+    "id": "w8",
+    "text": "also",
+    "start": 2.96,
+    "end": 3.28
+  },
+  {
+    "id": "w9",
+    "text": "Test",
+    "start": 3.28,
+    "end": 3.68
+  },
+  {
+    "id": "w10",
+    "text": "Cricket's",
+    "start": 3.68,
+    "end": 4.32
+  },
+  {
+    "id": "w11",
+    "text": "king",
+    "start": 4.32,
+    "end": 4.64
+  },
+  {
+    "id": "w12",
+    "text": "of",
+    "start": 4.64,
+    "end": 4.8
+  },
+  {
+    "id": "w13",
+    "text": "ducks,",
+    "start": 4.8,
+    "end": 5.52
+  },
+  {
+    "id": "w14",
+    "text": "Courtney",
+    "start": 5.52,
+    "end": 6.08
+  },
+  {
+    "id": "w15",
+    "text": "Walsh.",
+    "start": 6.08,
+    "end": 6.8
+  },
+  {
+    "id": "w16",
+    "text": "519",
+    "start": 7.04,
+    "end": 8.56
+  },
+  {
+    "id": "w17",
+    "text": "wickets.",
+    "start": 8.56,
+    "end": 9.52
+  },
+  {
+    "id": "w18",
+    "text": "And",
+    "start": 9.52,
+    "end": 9.84
+  },
+  {
+    "id": "w19",
+    "text": "43",
+    "start": 9.84,
+    "end": 10.48
+  },
+  {
+    "id": "w20",
+    "text": "Test",
+    "start": 10.72,
+    "end": 11.12
+  },
+  {
+    "id": "w21",
+    "text": "Ducks.",
+    "start": 11.12,
+    "end": 11.92
+  },
+  {
+    "id": "w22",
+    "text": "More",
+    "start": 11.92,
+    "end": 12.24
+  },
+  {
+    "id": "w23",
+    "text": "than",
+    "start": 12.24,
+    "end": 12.48
+  },
+  {
+    "id": "w24",
+    "text": "anyone.",
+    "start": 12.48,
+    "end": 13.36
+  },
+  {
+    "id": "w25",
+    "text": "But",
+    "start": 13.36,
+    "end": 13.6
+  },
+  {
+    "id": "w26",
+    "text": "totals",
+    "start": 13.6,
+    "end": 14.24
+  },
+  {
+    "id": "w27",
+    "text": "reward",
+    "start": 14.32,
+    "end": 14.72
+  },
+  {
+    "id": "w28",
+    "text": "people",
+    "start": 14.72,
+    "end": 15.04
+  },
+  {
+    "id": "w29",
+    "text": "who",
+    "start": 15.04,
+    "end": 15.2
+  },
+  {
+    "id": "w30",
+    "text": "play",
+    "start": 15.2,
+    "end": 15.52
+  },
+  {
+    "id": "w31",
+    "text": "a",
+    "start": 15.52,
+    "end": 15.68
+  },
+  {
+    "id": "w32",
+    "text": "lot.",
+    "start": 15.68,
+    "end": 16.08
+  },
+  {
+    "id": "w33",
+    "text": "Walsh",
+    "start": 16.08,
+    "end": 16.64
+  },
+  {
+    "id": "w34",
+    "text": "batted",
+    "start": 16.64,
+    "end": 17.2
+  },
+  {
+    "id": "w35",
+    "text": "185",
+    "start": 17.2,
+    "end": 18.56
+  },
+  {
+    "id": "w36",
+    "text": "times.",
+    "start": 18.56,
+    "end": 19.36
+  },
+  {
+    "id": "w37",
+    "text": "Count",
+    "start": 19.36,
+    "end": 19.76
+  },
+  {
+    "id": "w38",
+    "text": "ducks",
+    "start": 19.76,
+    "end": 20.24
+  },
+  {
+    "id": "w39",
+    "text": "per",
+    "start": 20.24,
+    "end": 20.48
+  },
+  {
+    "id": "w40",
+    "text": "innings",
+    "start": 20.48,
+    "end": 20.88
+  },
+  {
+    "id": "w41",
+    "text": "instead,",
+    "start": 20.96,
+    "end": 21.6
+  },
+  {
+    "id": "w42",
+    "text": "and",
+    "start": 21.6,
+    "end": 21.84
+  },
+  {
+    "id": "w43",
+    "text": "the",
+    "start": 21.84,
+    "end": 21.92
+  },
+  {
+    "id": "w44",
+    "text": "crown",
+    "start": 21.92,
+    "end": 22.24
+  },
+  {
+    "id": "w45",
+    "text": "moves.",
+    "start": 22.4,
+    "end": 22.88
+  },
+  {
+    "id": "w46",
+    "text": "New",
+    "start": 23.12,
+    "end": 23.28
+  },
+  {
+    "id": "w47",
+    "text": "Zealand's",
+    "start": 23.36,
+    "end": 23.92
+  },
+  {
+    "id": "w48",
+    "text": "Chris",
+    "start": 23.92,
+    "end": 24.32
+  },
+  {
+    "id": "w49",
+    "text": "Martin.",
+    "start": 24.32,
+    "end": 25.2
+  },
+  {
+    "id": "w50",
+    "text": "36",
+    "start": 25.2,
+    "end": 25.76
+  },
+  {
+    "id": "w51",
+    "text": "ducks",
+    "start": 25.92,
+    "end": 26.56
+  },
+  {
+    "id": "w52",
+    "text": "in",
+    "start": 26.56,
+    "end": 26.8
+  },
+  {
+    "id": "w53",
+    "text": "104",
+    "start": 26.8,
+    "end": 27.6
+  },
+  {
+    "id": "w54",
+    "text": "innings.",
+    "start": 27.76,
+    "end": 28.64
+  },
+  {
+    "id": "w55",
+    "text": "Martin",
+    "start": 28.64,
+    "end": 29.28
+  },
+  {
+    "id": "w56",
+    "text": "made",
+    "start": 29.28,
+    "end": 29.6
+  },
+  {
+    "id": "w57",
+    "text": "123",
+    "start": 29.6,
+    "end": 30.8
+  },
+  {
+    "id": "w58",
+    "text": "test",
+    "start": 30.8,
+    "end": 31.04
+  },
+  {
+    "id": "w59",
+    "text": "runs",
+    "start": 31.28,
+    "end": 31.76
+  },
+  {
+    "id": "w60",
+    "text": "in",
+    "start": 31.92,
+    "end": 32.08
+  },
+  {
+    "id": "w61",
+    "text": "his",
+    "start": 32.08,
+    "end": 32.32
+  },
+  {
+    "id": "w62",
+    "text": "whole",
+    "start": 32.32,
+    "end": 32.72
+  },
+  {
+    "id": "w63",
+    "text": "career.",
+    "start": 32.72,
+    "end": 33.6
+  },
+  {
+    "id": "w64",
+    "text": "Totals",
+    "start": 33.6,
+    "end": 34.24
+  },
+  {
+    "id": "w65",
+    "text": "measure",
+    "start": 34.24,
+    "end": 34.64
+  },
+  {
+    "id": "w66",
+    "text": "longevity.",
+    "start": 34.64,
+    "end": 35.76
+  },
+  {
+    "id": "w67",
+    "text": "Rates",
+    "start": 35.76,
+    "end": 36.32
+  },
+  {
+    "id": "w68",
+    "text": "tell",
+    "start": 36.32,
+    "end": 36.64
+  },
+  {
+    "id": "w69",
+    "text": "the",
+    "start": 36.64,
+    "end": 36.8
+  },
+  {
+    "id": "w70",
+    "text": "truth.",
+    "start": 36.8,
+    "end": 37.52
+  },
+  {
+    "id": "w71",
+    "text": "Who's",
+    "start": 37.52,
+    "end": 38
+  },
+  {
+    "id": "w72",
+    "text": "the",
+    "start": 38,
+    "end": 38.16
+  },
+  {
+    "id": "w73",
+    "text": "worst",
+    "start": 38.16,
+    "end": 38.48
+  },
+  {
+    "id": "w74",
+    "text": "number",
+    "start": 38.48,
+    "end": 38.88
+  },
+  {
+    "id": "w75",
+    "text": "11",
+    "start": 38.88,
+    "end": 39.36
+  },
+  {
+    "id": "w76",
+    "text": "you've",
+    "start": 39.36,
+    "end": 39.68
+  },
+  {
+    "id": "w77",
+    "text": "ever",
+    "start": 39.68,
+    "end": 39.92
+  },
+  {
+    "id": "w78",
+    "text": "watched?",
+    "start": 39.92,
+    "end": 40.48
+  }
+]

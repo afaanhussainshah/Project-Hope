@@ -1,0 +1,16 @@
+{
+  "video": "renders/eight-ball-over-1080.mp4",
+  "cover": "renders/cover.png",
+  "instagram": {
+    "caption": "An over wasn't always six balls. Australia used eight in Tests until 1979. Should T20 try it? Send this to your stats nerd friend. #cricket #soundslikeamyth"
+  },
+  "youtube": {
+    "title": "When an Over Was Eight Balls #shorts",
+    "description": "Early cricket used 4 balls, then 5, then 6. Australia played 8-ball overs in Tests until 1979. Sources: MCC Laws history; Cricinfo balls-per-over history.",
+    "tags": [
+      "cricket"
+    ]
+  },
+  "pinned_comment": "Sources: MCC Laws history; Cricinfo 'balls per over' history. Australia 8-ball Tests until 1979-80; NZ and South Africa also used 8-ball overs (SA until the early 1990s).",
+  "publish_at": null
+}

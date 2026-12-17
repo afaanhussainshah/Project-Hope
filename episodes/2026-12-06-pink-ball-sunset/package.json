@@ -1,0 +1,13 @@
+{
+  "name": "pink-ball-sunset",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render:1080": "npx --yes hyperframes@0.9.42 render --resolution portrait",
+    "render:4k": "npx --yes hyperframes@0.9.42 render --resolution portrait-4k",
+    "dev": "npx --yes hyperframes@0.9.42 preview",
+    "check": "npx --yes hyperframes@0.9.42 check",
+    "render": "npx --yes hyperframes@0.9.42 render",
+    "publish": "npx --yes hyperframes@0.9.42 publish"
+  }
+}

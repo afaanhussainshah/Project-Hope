@@ -1,0 +1,650 @@
+[
+  {
+    "id": "w0",
+    "text": "The",
+    "start": 0.16,
+    "end": 0.32
+  },
+  {
+    "id": "w1",
+    "text": "best",
+    "start": 0.32,
+    "end": 0.64
+  },
+  {
+    "id": "w2",
+    "text": "spin",
+    "start": 0.64,
+    "end": 1.12
+  },
+  {
+    "id": "w3",
+    "text": "happens",
+    "start": 1.12,
+    "end": 1.52
+  },
+  {
+    "id": "w4",
+    "text": "before",
+    "start": 1.52,
+    "end": 1.84
+  },
+  {
+    "id": "w5",
+    "text": "the",
+    "start": 1.84,
+    "end": 2
+  },
+  {
+    "id": "w6",
+    "text": "ball",
+    "start": 2,
+    "end": 2.4
+  },
+  {
+    "id": "w7",
+    "text": "even",
+    "start": 2.4,
+    "end": 2.72
+  },
+  {
+    "id": "w8",
+    "text": "lands!",
+    "start": 2.72,
+    "end": 3.52
+  },
+  {
+    "id": "w9",
+    "text": "A",
+    "start": 3.52,
+    "end": 3.68
+  },
+  {
+    "id": "w10",
+    "text": "spinner",
+    "start": 3.68,
+    "end": 4.32
+  },
+  {
+    "id": "w11",
+    "text": "rips",
+    "start": 4.32,
+    "end": 4.8
+  },
+  {
+    "id": "w12",
+    "text": "the",
+    "start": 4.8,
+    "end": 4.88
+  },
+  {
+    "id": "w13",
+    "text": "ball.",
+    "start": 4.88,
+    "end": 5.52
+  },
+  {
+    "id": "w14",
+    "text": "That",
+    "start": 5.52,
+    "end": 5.76
+  },
+  {
+    "id": "w15",
+    "text": "spin",
+    "start": 5.76,
+    "end": 6.32
+  },
+  {
+    "id": "w16",
+    "text": "pushes",
+    "start": 6.32,
+    "end": 6.72
+  },
+  {
+    "id": "w17",
+    "text": "the",
+    "start": 6.72,
+    "end": 6.88
+  },
+  {
+    "id": "w18",
+    "text": "air",
+    "start": 6.88,
+    "end": 7.2
+  },
+  {
+    "id": "w19",
+    "text": "around",
+    "start": 7.2,
+    "end": 7.52
+  },
+  {
+    "id": "w20",
+    "text": "it",
+    "start": 7.52,
+    "end": 7.68
+  },
+  {
+    "id": "w21",
+    "text": "unevenly.",
+    "start": 7.68,
+    "end": 8.64
+  },
+  {
+    "id": "w22",
+    "text": "Top",
+    "start": 8.64,
+    "end": 9.04
+  },
+  {
+    "id": "w23",
+    "text": "spin",
+    "start": 9.04,
+    "end": 9.52
+  },
+  {
+    "id": "w24",
+    "text": "drags",
+    "start": 9.52,
+    "end": 9.84
+  },
+  {
+    "id": "w25",
+    "text": "it",
+    "start": 9.92,
+    "end": 10.16
+  },
+  {
+    "id": "w26",
+    "text": "down.",
+    "start": 10.16,
+    "end": 10.72
+  },
+  {
+    "id": "w27",
+    "text": "It",
+    "start": 10.72,
+    "end": 10.96
+  },
+  {
+    "id": "w28",
+    "text": "dips",
+    "start": 10.96,
+    "end": 11.44
+  },
+  {
+    "id": "w29",
+    "text": "and",
+    "start": 11.52,
+    "end": 11.76
+  },
+  {
+    "id": "w30",
+    "text": "lands",
+    "start": 11.76,
+    "end": 12.16
+  },
+  {
+    "id": "w31",
+    "text": "shorter",
+    "start": 12.16,
+    "end": 12.56
+  },
+  {
+    "id": "w32",
+    "text": "than",
+    "start": 12.56,
+    "end": 12.72
+  },
+  {
+    "id": "w33",
+    "text": "the",
+    "start": 12.72,
+    "end": 12.8
+  },
+  {
+    "id": "w34",
+    "text": "batter",
+    "start": 12.8,
+    "end": 13.36
+  },
+  {
+    "id": "w35",
+    "text": "judged.",
+    "start": 13.36,
+    "end": 14.08
+  },
+  {
+    "id": "w36",
+    "text": "Side",
+    "start": 14.08,
+    "end": 14.4
+  },
+  {
+    "id": "w37",
+    "text": "spin",
+    "start": 14.56,
+    "end": 15.04
+  },
+  {
+    "id": "w38",
+    "text": "bends",
+    "start": 15.04,
+    "end": 15.44
+  },
+  {
+    "id": "w39",
+    "text": "it",
+    "start": 15.44,
+    "end": 15.6
+  },
+  {
+    "id": "w40",
+    "text": "sideways.",
+    "start": 15.6,
+    "end": 16.56
+  },
+  {
+    "id": "w41",
+    "text": "A",
+    "start": 16.56,
+    "end": 16.72
+  },
+  {
+    "id": "w42",
+    "text": "leg",
+    "start": 16.72,
+    "end": 17.04
+  },
+  {
+    "id": "w43",
+    "text": "break",
+    "start": 17.04,
+    "end": 17.36
+  },
+  {
+    "id": "w44",
+    "text": "drifts",
+    "start": 17.52,
+    "end": 17.92
+  },
+  {
+    "id": "w45",
+    "text": "in",
+    "start": 17.92,
+    "end": 18.16
+  },
+  {
+    "id": "w46",
+    "text": "toward",
+    "start": 18.16,
+    "end": 18.4
+  },
+  {
+    "id": "w47",
+    "text": "the",
+    "start": 18.4,
+    "end": 18.56
+  },
+  {
+    "id": "w48",
+    "text": "right",
+    "start": 18.56,
+    "end": 18.8
+  },
+  {
+    "id": "w49",
+    "text": "hander,",
+    "start": 18.8,
+    "end": 19.36
+  },
+  {
+    "id": "w50",
+    "text": "then",
+    "start": 19.36,
+    "end": 19.68
+  },
+  {
+    "id": "w51",
+    "text": "turns",
+    "start": 19.68,
+    "end": 20
+  },
+  {
+    "id": "w52",
+    "text": "away",
+    "start": 20,
+    "end": 20.32
+  },
+  {
+    "id": "w53",
+    "text": "off",
+    "start": 20.32,
+    "end": 20.56
+  },
+  {
+    "id": "w54",
+    "text": "the",
+    "start": 20.56,
+    "end": 20.72
+  },
+  {
+    "id": "w55",
+    "text": "pitch.",
+    "start": 20.72,
+    "end": 21.28
+  },
+  {
+    "id": "w56",
+    "text": "So",
+    "start": 21.28,
+    "end": 21.52
+  },
+  {
+    "id": "w57",
+    "text": "the",
+    "start": 21.52,
+    "end": 21.6
+  },
+  {
+    "id": "w58",
+    "text": "batter",
+    "start": 21.6,
+    "end": 22.08
+  },
+  {
+    "id": "w59",
+    "text": "commits",
+    "start": 22.08,
+    "end": 22.48
+  },
+  {
+    "id": "w60",
+    "text": "to",
+    "start": 22.48,
+    "end": 22.64
+  },
+  {
+    "id": "w61",
+    "text": "one",
+    "start": 22.64,
+    "end": 22.88
+  },
+  {
+    "id": "w62",
+    "text": "ball",
+    "start": 22.88,
+    "end": 23.12
+  },
+  {
+    "id": "w63",
+    "text": "in",
+    "start": 23.12,
+    "end": 23.28
+  },
+  {
+    "id": "w64",
+    "text": "the",
+    "start": 23.28,
+    "end": 23.44
+  },
+  {
+    "id": "w65",
+    "text": "air",
+    "start": 23.44,
+    "end": 23.68
+  },
+  {
+    "id": "w66",
+    "text": "and",
+    "start": 23.76,
+    "end": 24
+  },
+  {
+    "id": "w67",
+    "text": "faces",
+    "start": 24,
+    "end": 24.48
+  },
+  {
+    "id": "w68",
+    "text": "a",
+    "start": 24.48,
+    "end": 24.56
+  },
+  {
+    "id": "w69",
+    "text": "different",
+    "start": 24.56,
+    "end": 24.96
+  },
+  {
+    "id": "w70",
+    "text": "one",
+    "start": 24.96,
+    "end": 25.2
+  },
+  {
+    "id": "w71",
+    "text": "off",
+    "start": 25.2,
+    "end": 25.44
+  },
+  {
+    "id": "w72",
+    "text": "the",
+    "start": 25.44,
+    "end": 25.6
+  },
+  {
+    "id": "w73",
+    "text": "ground.",
+    "start": 25.6,
+    "end": 26.24
+  },
+  {
+    "id": "w74",
+    "text": "It's",
+    "start": 26.24,
+    "end": 26.48
+  },
+  {
+    "id": "w75",
+    "text": "the",
+    "start": 26.48,
+    "end": 26.64
+  },
+  {
+    "id": "w76",
+    "text": "Magnus",
+    "start": 26.64,
+    "end": 27.36
+  },
+  {
+    "id": "w77",
+    "text": "effect,",
+    "start": 27.36,
+    "end": 27.92
+  },
+  {
+    "id": "w78",
+    "text": "the",
+    "start": 27.92,
+    "end": 28.08
+  },
+  {
+    "id": "w79",
+    "text": "same",
+    "start": 28.08,
+    "end": 28.32
+  },
+  {
+    "id": "w80",
+    "text": "physics",
+    "start": 28.32,
+    "end": 28.8
+  },
+  {
+    "id": "w81",
+    "text": "that",
+    "start": 28.8,
+    "end": 28.96
+  },
+  {
+    "id": "w82",
+    "text": "bends",
+    "start": 28.96,
+    "end": 29.44
+  },
+  {
+    "id": "w83",
+    "text": "a",
+    "start": 29.44,
+    "end": 29.52
+  },
+  {
+    "id": "w84",
+    "text": "free",
+    "start": 29.52,
+    "end": 29.84
+  },
+  {
+    "id": "w85",
+    "text": "kick.",
+    "start": 29.84,
+    "end": 30.4
+  },
+  {
+    "id": "w86",
+    "text": "That's",
+    "start": 30.4,
+    "end": 30.64
+  },
+  {
+    "id": "w87",
+    "text": "why",
+    "start": 30.64,
+    "end": 30.96
+  },
+  {
+    "id": "w88",
+    "text": "great",
+    "start": 30.96,
+    "end": 31.28
+  },
+  {
+    "id": "w89",
+    "text": "spinners",
+    "start": 31.28,
+    "end": 31.76
+  },
+  {
+    "id": "w90",
+    "text": "say",
+    "start": 31.76,
+    "end": 32
+  },
+  {
+    "id": "w91",
+    "text": "they",
+    "start": 32,
+    "end": 32.24
+  },
+  {
+    "id": "w92",
+    "text": "beat",
+    "start": 32.24,
+    "end": 32.48
+  },
+  {
+    "id": "w93",
+    "text": "you",
+    "start": 32.48,
+    "end": 32.64
+  },
+  {
+    "id": "w94",
+    "text": "in",
+    "start": 32.64,
+    "end": 32.8
+  },
+  {
+    "id": "w95",
+    "text": "the",
+    "start": 32.8,
+    "end": 32.88
+  },
+  {
+    "id": "w96",
+    "text": "air",
+    "start": 32.88,
+    "end": 33.36
+  },
+  {
+    "id": "w97",
+    "text": "first.",
+    "start": 33.36,
+    "end": 34
+  },
+  {
+    "id": "w98",
+    "text": "Which",
+    "start": 34,
+    "end": 34.32
+  },
+  {
+    "id": "w99",
+    "text": "spinner",
+    "start": 34.32,
+    "end": 34.8
+  },
+  {
+    "id": "w100",
+    "text": "fooled",
+    "start": 34.8,
+    "end": 35.28
+  },
+  {
+    "id": "w101",
+    "text": "batters",
+    "start": 35.28,
+    "end": 35.68
+  },
+  {
+    "id": "w102",
+    "text": "in",
+    "start": 35.68,
+    "end": 35.76
+  },
+  {
+    "id": "w103",
+    "text": "the",
+    "start": 35.76,
+    "end": 35.92
+  },
+  {
+    "id": "w104",
+    "text": "air",
+    "start": 35.92,
+    "end": 36.16
+  },
+  {
+    "id": "w105",
+    "text": "better",
+    "start": 36.16,
+    "end": 36.4
+  },
+  {
+    "id": "w106",
+    "text": "than",
+    "start": 36.4,
+    "end": 36.64
+  },
+  {
+    "id": "w107",
+    "text": "anyone?",
+    "start": 36.64,
+    "end": 37.2
+  }
+]
